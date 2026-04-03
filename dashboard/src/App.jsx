@@ -1,0 +1,23 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout';
+import SpendingOverview from './components/SpendingOverview';
+import CostCenterDetail from './components/CostCenterDetail';
+import RevenueVsExpenditure from './components/RevenueVsExpenditure';
+import TrendAnalysis from './components/TrendAnalysis';
+import TransactionTable from './components/TransactionTable';
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<SpendingOverview />} />
+          <Route path="cost-centers" element={<CostCenterDetail />} />
+          <Route path="revenue-expenditure" element={<RevenueVsExpenditure />} />
+          <Route path="trends" element={<TrendAnalysis />} />
+          <Route path="transactions" element={<TransactionTable />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
+}

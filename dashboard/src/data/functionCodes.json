@@ -1,0 +1,782 @@
+{
+  "100": {
+    "code": "100",
+    "name": "Instruction",
+    "fullName": "INSTRUCTION",
+    "description": "Activities dealing directly with the teaching of students or the interaction between teacher and students."
+  },
+  "110": {
+    "code": "110",
+    "name": "General Instruction",
+    "fullName": "GENERAL INSTRUCTION",
+    "description": "Instructional activities designed primarily to prepare students for activities as citizens, family members, and workers as contrasted with\u2026"
+  },
+  "111": {
+    "code": "111",
+    "name": "Kindergarten",
+    "fullName": "Kindergarten Programs",
+    "description": "Learning experiences concerned with knowledge, skills, appreciations, attitudes, and behavioral characteristics considered to be needed by all\u2026"
+  },
+  "112": {
+    "code": "112",
+    "name": "Primary",
+    "fullName": "Primary Programs (Grades one through three)",
+    "description": "Learning experiences concerned with knowledge, skills, appreciations, attitudes, and behavioral characteristics considered to be needed by all\u2026"
+  },
+  "113": {
+    "code": "113",
+    "name": "Elementary",
+    "fullName": "Elementary Programs (Grades four through eight)",
+    "description": "Learning experiences concerned with knowledge, skills, appreciations, attitudes, and behavioral characteristics considered to be needed by all\u2026"
+  },
+  "114": {
+    "code": "114",
+    "name": "High School",
+    "fullName": "High School Programs (Grades nine through twelve)",
+    "description": "Learning experiences concerned with knowledge, skills, appreciations, attitudes, and behavioral characteristics considered to be needed by all\u2026"
+  },
+  "115": {
+    "code": "115",
+    "name": "Career & Technology Education",
+    "fullName": "Career and Technology Education (Vocational) Programs",
+    "description": "Learning experiences concerned with offering training in one or more skilled or semiskilled trades or occupations as a supplement to the high\u2026"
+  },
+  "116": {
+    "code": "116",
+    "name": "Career & Technology Education",
+    "fullName": "Career and Technology Education (Vocational) Programs \u2013 Middle School",
+    "description": "Learning experiences for middle school students with training offered in one or more skilled or semiskilled trades or occupations."
+  },
+  "117": {
+    "code": "117",
+    "name": "Driver Education",
+    "fullName": "Driver Education Program (Optional)",
+    "description": "Learning experiences concerned with offering training in the safe and efficient operation of a motor vehicle as a supplement to the high school\u2026"
+  },
+  "118": {
+    "code": "118",
+    "name": "Montessori",
+    "fullName": "Montessori Programs",
+    "description": "Learning experiences concerned with hands- on, discovery approaches to learning where students work at their own pace."
+  },
+  "120": {
+    "code": "120",
+    "name": "Exceptional",
+    "fullName": "EXCEPTIONAL PROGRAMS",
+    "description": "Instructional activities designed primarily to deal with students having special needs."
+  },
+  "121": {
+    "code": "121",
+    "name": null,
+    "fullName": null,
+    "description": "Instructional activities provided to children whose intellectual limitations require specialized instruction to enable them to function socially\u2026"
+  },
+  "122": {
+    "code": "122",
+    "name": "Trainable",
+    "fullName": "Trainable",
+    "description": "Instructional activities and training programs for children of legal school age, who have been identified as having a capacity below that of\u2026"
+  },
+  "123": {
+    "code": "123",
+    "name": "Orthopedic",
+    "fullName": "Orthopedic",
+    "description": "Instructional activities and programs provided for students who have physical impairments which interfere with normal functions of the bones,\u2026"
+  },
+  "124": {
+    "code": "124",
+    "name": "Visual",
+    "fullName": "Visual",
+    "description": "Instructional activities and learning experiences provided for students who have no vision or whose visual limitations result in educational\u2026"
+  },
+  "125": {
+    "code": "125",
+    "name": "Hearing",
+    "fullName": "Hearing",
+    "description": "Instructional activities and learning experiences provided for children four years old or older who are professionally certified as having\u2026"
+  },
+  "126": {
+    "code": "126",
+    "name": "Speech",
+    "fullName": "Speech",
+    "description": "Instructional activities and learning experiences for students with speech and language impediments which interfere with or limit the\u2026"
+  },
+  "127": {
+    "code": "127",
+    "name": "Learning Disabilities",
+    "fullName": "Learning Disabilities",
+    "description": "Instructional activities and learning experiences provided for students who exhibit a disorder in one or more of the basic psychological\u2026"
+  },
+  "128": {
+    "code": "128",
+    "name": "Emotional",
+    "fullName": "Emotional",
+    "description": "Instructional activities and learning experiences provided to students who demonstrate adequate intellectual potential, but whose learning is\u2026"
+  },
+  "129": {
+    "code": "129",
+    "name": "Coordinated Early Intervenin\u2026",
+    "fullName": "Coordinated Early Intervening Services (CEIS)",
+    "description": "This is voluntary forschool districts that choose to use a portion of their IDEA Part B funds for services to a defined group of at-risk students."
+  },
+  "130": {
+    "code": "130",
+    "name": "Preschool",
+    "fullName": "PRESCHOOL PROGRAMS",
+    "description": "Instructional activities and learning experiences provided for children from birth to five years old."
+  },
+  "131": {
+    "code": "131",
+    "name": "Preschoolspeech",
+    "fullName": "PreschoolSpeech (5-Year-Olds)",
+    "description": "Instructional activities and learning experiences provided for five-year-old preschool children with speech ."
+  },
+  "132": {
+    "code": "132",
+    "name": "Preschool Itinerant",
+    "fullName": "Preschool Itinerant (5-Year-Olds)",
+    "description": "Instructional activities and learning experiences provided by the school district to five-year-old preschool  at the school level."
+  },
+  "133": {
+    "code": "133",
+    "name": "Preschool Self-Contained",
+    "fullName": "Preschool Self-Contained (5-Year-Olds)",
+    "description": "Instructional activities and learning experiences provided at the school level for five-year-old preschool in self-contained environments."
+  },
+  "134": {
+    "code": "134",
+    "name": "Preschool Homebased",
+    "fullName": "Preschool Homebased (5-Year-Olds)",
+    "description": "Instructional activities and learning experiences provided for five-year-old preschool  in their homes."
+  },
+  "135": {
+    "code": "135",
+    "name": "Preschool Speech",
+    "fullName": "Preschool Speech (3- and 4-Year-Olds)",
+    "description": "Instructional activities and learning experiences provided for three- and four-year old preschool  speech ."
+  },
+  "136": {
+    "code": "136",
+    "name": "Preschool Itinerant",
+    "fullName": "Preschool Itinerant (3- and 4-Year-Olds)",
+    "description": "Instructional activities and learning experiences provided by the school district to three- and four-year old preschool  at the school level."
+  },
+  "137": {
+    "code": "137",
+    "name": "Preschool Self-Contained",
+    "fullName": "Preschool Self-Contained (3- and 4-Year-Olds)",
+    "description": "Instructional activities and learning experiences provided at the school level for three- and four-year old preschool handicapped children in\u2026"
+  },
+  "138": {
+    "code": "138",
+    "name": "Preschool Homebased",
+    "fullName": "Preschool Homebased (3- and 4-Year-Olds)",
+    "description": "Instructional activities and learning experiences for three- and four- year old preschool  in their homes."
+  },
+  "139": {
+    "code": "139",
+    "name": "Early Childhood",
+    "fullName": "Early Childhood Programs",
+    "description": "Early childhood development programs for children from birth to four years old who have indicated significant readiness deficiencies."
+  },
+  "140": {
+    "code": "140",
+    "name": "Special",
+    "fullName": "SPECIAL PROGRAMS",
+    "description": "Instructional activities and programs designed to meet the educational needs of exceptional students in the following areas:"
+  },
+  "141": {
+    "code": "141",
+    "name": "Gifted And Talented Academic",
+    "fullName": "Gifted and Talented Academic",
+    "description": "Instructional activities provided for students who possess demonstrated or potential abilities for high performance in academic areas."
+  },
+  "142": {
+    "code": "142",
+    "name": "Disadvantaged",
+    "fullName": "Disadvantaged",
+    "description": "Instructional activities provided for students who are classified as disadvantaged according to the guidelines established by the vocational\u2026"
+  },
+  "143": {
+    "code": "143",
+    "name": "Advanced Placement",
+    "fullName": "Advanced Placement",
+    "description": "Instructional activities required to support advanced placement courses in all secondary schools which enroll an adequate number of academically\u2026"
+  },
+  "144": {
+    "code": "144",
+    "name": "International Baccalaureate",
+    "fullName": "International Baccalaureate",
+    "description": "Expenditures for students in the IB Diploma Programme (DP) aged 16-19, in an academically challenging and balanced program of education with\u2026"
+  },
+  "145": {
+    "code": "145",
+    "name": "Homebound",
+    "fullName": "Homebound",
+    "description": "Instructional activities provided for students who cannot attend school, even with the help of transportation, wherever they may be confined."
+  },
+  "147": {
+    "code": "147",
+    "name": "Full Day 4K",
+    "fullName": "Full Day 4K",
+    "description": "Instructional Activities designed to serve at-risk 4-year-olds in a full day academic program."
+  },
+  "148": {
+    "code": "148",
+    "name": "Gifted And Talented Artistic",
+    "fullName": "Gifted and Talented Artistic",
+    "description": "Instructional activities provided for students identified as having demonstrated or potential abilities for high performance in one or more of\u2026"
+  },
+  "149": {
+    "code": "149",
+    "name": "Other Special",
+    "fullName": "Other Special Programs",
+    "description": "Other instructional activities provided for dropouts, migrants, delinquents, parentally placed private school children, and others who are not\u2026"
+  },
+  "150": {
+    "code": "150",
+    "name": "Districtwide Accounts",
+    "fullName": "DISTRICTWIDE ACCOUNTS",
+    "description": "Nominal accounts used to record expenditures in specified funds for objects not attributable to one function and which must be distributed at\u2026"
+  },
+  "151": {
+    "code": "151",
+    "name": "Districtwide General/Excepti\u2026",
+    "fullName": "Districtwide General/Exceptional",
+    "description": "A nominal account used in the General Fund to record expenditures only for Objects 300 - 600 (Purchased Services, Supplies, Capital Outlay, and\u2026"
+  },
+  "160": {
+    "code": "160",
+    "name": "Other Exceptional",
+    "fullName": "OTHER EXCEPTIONAL PROGRAMS",
+    "description": "Other instructional activities, not included in the Function 120 or 140 series, designed primarily to deal with exceptional students."
+  },
+  "161": {
+    "code": "161",
+    "name": "Autism",
+    "fullName": "Autism",
+    "description": "Instructional activities and learning experiences for students who have been diagnosed as being autistic."
+  },
+  "162": {
+    "code": "162",
+    "name": "Limited English Proficiency",
+    "fullName": "Limited English Proficiency",
+    "description": "Instructional activities and learning experience for students aged 3 through 21 enrolled in an elementary school whose native language is a\u2026"
+  },
+  "163": {
+    "code": "163",
+    "name": "Comprehensive Coordinated Ea\u2026",
+    "fullName": "Comprehensive Coordinated Early Intervening Services (CCEIS)",
+    "description": "Instructional activities and learning experiences mandatory for when they are identified as having significantdisproportionality in\u2026"
+  },
+  "170": {
+    "code": "170",
+    "name": "Summer School",
+    "fullName": "SUMMER SCHOOL PROGRAMS",
+    "description": "Instructional activities for students offered outside the regular school term."
+  },
+  "171": {
+    "code": "171",
+    "name": "Primary Summer School",
+    "fullName": "Primary Summer School",
+    "description": "Instructional activities offered outside the regular school term for students in Grades One through Three."
+  },
+  "172": {
+    "code": "172",
+    "name": "Elementary Summer School",
+    "fullName": "Elementary Summer School",
+    "description": "Instructional activities offered outside the regular school term for students in Grades Four through Eight."
+  },
+  "173": {
+    "code": "173",
+    "name": "High School Summer School",
+    "fullName": "High School Summer School",
+    "description": "Instructional activities offered outside the regular school term for students in Grades Nine through Twelve."
+  },
+  "174": {
+    "code": "174",
+    "name": "Gifted & Talented Summer",
+    "fullName": "Gifted and Talented Summer School",
+    "description": "Instructional activities offered outside the regular school term for eligible students identified as gifted and/or talented."
+  },
+  "175": {
+    "code": "175",
+    "name": "Instr. Programs Beyond Regular",
+    "fullName": "Instructional Programs Beyond Regular School Day",
+    "description": "Expenditures for instructional activities designed to provide learning experiences for students through additional educational programs offered\u2026"
+  },
+  "180": {
+    "code": "180",
+    "name": "Adult/Continuing Education",
+    "fullName": "ADULT/CONTINUING EDUCATION PROGRAMS",
+    "description": "Instructional activities designed to develop knowledge and skills to meet immediate and long-range educational objectives of adults who, having\u2026"
+  },
+  "181": {
+    "code": "181",
+    "name": "Adult Basic Education",
+    "fullName": "Adult Basic Education Programs",
+    "description": "Instructional activities concerned with the  fundamental tools of learning for adults who have never attended school, or whose formal schooling\u2026"
+  },
+  "182": {
+    "code": "182",
+    "name": "Adult Secondary Education",
+    "fullName": "Adult Secondary Education Programs",
+    "description": "Instructional activities designed to develop knowledge, skills, appreciations, attitudes, and behavioral characteristics considered necessary\u2026"
+  },
+  "183": {
+    "code": "183",
+    "name": "Adult English Literacy",
+    "fullName": "Adult English Literacy (ESL)",
+    "description": "Instructional activities specifically designed for immigrants and otherlimited English  that provide an integrated program of services\u2026"
+  },
+  "184": {
+    "code": "184",
+    "name": "Post-Secondary",
+    "fullName": "Post-Secondary Programs",
+    "description": "Instructional activities concerned with the skills and knowledge required to prepare learners for immediate employment in an occupation or\u2026"
+  },
+  "185": {
+    "code": "185",
+    "name": "Vocational Adult",
+    "fullName": "Vocational Adult Programs",
+    "description": "Vocational Instructional activities for adults who are involved in a secondary education program."
+  },
+  "186": {
+    "code": "186",
+    "name": "Integrated Education & Train\u2026",
+    "fullName": "Integrated Education and Training",
+    "description": "A service approach that provides adult education and literacy activities concurrently and contextually with workforce preparation activities and\u2026"
+  },
+  "188": {
+    "code": "188",
+    "name": "Parenting/Family Literacy",
+    "fullName": "Parenting/Family Literacy",
+    "description": "Instructional activities associated with the education of families."
+  },
+  "189": {
+    "code": "189",
+    "name": "Early Childhood Parenting",
+    "fullName": "Early Childhood Parenting Program",
+    "description": "Instructional programs for families whose children participate in the Early Childhood Education Pilot Program."
+  },
+  "190": {
+    "code": "190",
+    "name": "Pupil Activity.",
+    "fullName": "PUPIL ACTIVITY.",
+    "description": "Instructional Pupil Activity."
+  },
+  "200": {
+    "code": "200",
+    "name": "Support Services",
+    "fullName": "SUPPORT SERVICES",
+    "description": "Support services provide administrative, technical, personal (such as guidance and health), and logistical support to facilitate and enhance\u2026"
+  },
+  "210": {
+    "code": "210",
+    "name": "Support Services - Students",
+    "fullName": "SUPPORT SERVICES - STUDENTS",
+    "description": "Activities designed to assess and improve the well-being of students and supplement the teaching process."
+  },
+  "211": {
+    "code": "211",
+    "name": "Attendance & Social Work Svcs",
+    "fullName": "Attendance and Social Work Services",
+    "description": "Services and activities which are designed to improve student attendance at school and which attempt to prevent or solve student problems\u2026"
+  },
+  "212": {
+    "code": "212",
+    "name": "Guidance Services",
+    "fullName": "Guidance Services",
+    "description": "Services and activities designed to provide counseling to students and parents, provide consultation with other staff members on learning\u2026"
+  },
+  "213": {
+    "code": "213",
+    "name": "Health Services",
+    "fullName": "Health Services",
+    "description": "Physical and mental health services which are not direct instruction."
+  },
+  "214": {
+    "code": "214",
+    "name": "Psychological Services",
+    "fullName": "Psychological Services",
+    "description": "Activities include administering psychological tests and interpreting the results, gathering and interpreting information about student\u2026"
+  },
+  "215": {
+    "code": "215",
+    "name": "Exceptional Program Services",
+    "fullName": "Exceptional Program Services",
+    "description": "Activities which have as there purpose the identification, assessment, and placement of students with impairments such as speech, hearing,\u2026"
+  },
+  "216": {
+    "code": "216",
+    "name": "Career & Tech. Education",
+    "fullName": "Career and Technical Education Placement Services",
+    "description": "Activities concerned with the placement of CTE students in jobs."
+  },
+  "217": {
+    "code": "217",
+    "name": "Career Specialist Services",
+    "fullName": "Career Specialist Services",
+    "description": "Services and activities designed to assist school counselors and students in identifying and accessing career information, assist students in\u2026"
+  },
+  "220": {
+    "code": "220",
+    "name": "Support Svcs - Instr. Staff",
+    "fullName": "SUPPORT SERVICES - INSTRUCTIONAL STAFF",
+    "description": "Activities associated with assisting the instructional staff with the content and process of providing learning experiences for students."
+  },
+  "221": {
+    "code": "221",
+    "name": "Improvement Of Instruction C\u2026",
+    "fullName": "Improvement of Instruction Curriculum Development",
+    "description": "Activities designed to assist instructional staff in preparing curriculum materials and developing a curriculum which stimulates and motivates\u2026"
+  },
+  "222": {
+    "code": "222",
+    "name": "Library And Media Services",
+    "fullName": "Library and Media Services",
+    "description": "Activities such as selecting, acquiring, preparing, cataloging, and circulating books and other materials, planning the use of the library by\u2026"
+  },
+  "223": {
+    "code": "223",
+    "name": "Supervision Of Special",
+    "fullName": "Supervision of Special Programs",
+    "description": "Activities associated with the overall supervision, coordination, and direction of special programs."
+  },
+  "224": {
+    "code": "224",
+    "name": "Improvement Of Instruction I\u2026",
+    "fullName": "Improvement of Instruction Inservice and Staff Training",
+    "description": "Costs related to professional development and training of instructional staff provided internally or purchased from external vendors."
+  },
+  "230": {
+    "code": "230",
+    "name": "Support Svcs - General Admin",
+    "fullName": "SUPPORT SERVICES - GENERAL ADMINISTRATION",
+    "description": "Activities concerned with establishing and administering policy in connection with operating schools or the school district."
+  },
+  "231": {
+    "code": "231",
+    "name": "Board Of Education",
+    "fullName": "Board of Education",
+    "description": "Activities of the elected or appointed body which has been created according to state law and vested with responsibilities for educational\u2026"
+  },
+  "232": {
+    "code": "232",
+    "name": "Office Of Superintendent",
+    "fullName": "Office of Superintendent",
+    "description": "Activities performed by the superintendent and deputy, associate, or assistant superintendents, in the direction and management of all affairs\u2026"
+  },
+  "233": {
+    "code": "233",
+    "name": "School Administration",
+    "fullName": "School Administration",
+    "description": "Activities concerned with overall administrative responsibility for a single school or a group of schools."
+  },
+  "250": {
+    "code": "250",
+    "name": "Support Svcs - Finance & Ops",
+    "fullName": "SUPPORT SERVICES - FINANCE AND OPERATIONS",
+    "description": "Activities concerned with purchasing, paying, transporting, exchanging, and maintaining goods and services for the school district."
+  },
+  "251": {
+    "code": "251",
+    "name": "Student Transportation",
+    "fullName": "Student Transportation (Federal/District Mandated)",
+    "description": "Activities concerned with the conveyance of students from home to school to home or to an alternate school district facility to attend\u2026"
+  },
+  "252": {
+    "code": "252",
+    "name": "Fiscal Services",
+    "fullName": "Fiscal Services",
+    "description": "Activities concerned with the fiscal operation of the school district."
+  },
+  "253": {
+    "code": "253",
+    "name": "Facilities Acq. & Const.",
+    "fullName": "Facilities Acquisition and Construction",
+    "description": "Activities concerned with the acquisition of fixed assets including land and buildings, remodeling and construction of buildings, additions to\u2026"
+  },
+  "254": {
+    "code": "254",
+    "name": "Op. & Maintenance Of Plant",
+    "fullName": "Operation and Maintenance of Plant",
+    "description": "Activities concerned with keeping the physical plant open, comfortable, and safe for use, and the grounds, buildings, and equipment in working\u2026"
+  },
+  "255": {
+    "code": "255",
+    "name": "Student Transportation",
+    "fullName": "Student Transportation (State Mandated)",
+    "description": "Activities concerned with the conveyance of students from home to school as provided by state law."
+  },
+  "256": {
+    "code": "256",
+    "name": "Food Services",
+    "fullName": "Food Services",
+    "description": "Activities concerned with providing food to students and staff."
+  },
+  "257": {
+    "code": "257",
+    "name": "Internal Services",
+    "fullName": "Internal Services",
+    "description": "Activities concerned with buying, storing, and distributing supplies, furniture, and equipment, and those activities concerned with duplicating\u2026"
+  },
+  "258": {
+    "code": "258",
+    "name": "Security",
+    "fullName": "Security",
+    "description": "Activities concerned with maintaining order and safety, a secure environment, for students and staff in school buildings, on the grounds, in\u2026"
+  },
+  "259": {
+    "code": "259",
+    "name": "Internal Auditing Services",
+    "fullName": "Internal Auditing Services",
+    "description": "Activities concerned with verifying the account records, which includes evaluating the adequacy of the internal control system, verifying and\u2026"
+  },
+  "260": {
+    "code": "260",
+    "name": "Support Services\u2014Central",
+    "fullName": "SUPPORT SERVICES\u2014CENTRAL",
+    "description": "Activities, other than general administration, which support each of the other instructional and support services programs."
+  },
+  "262": {
+    "code": "262",
+    "name": "Planning",
+    "fullName": "Planning",
+    "description": "Includes activities on a system-wide basis associated with conducting and managing programs of planning, research, development, evaluation, and\u2026"
+  },
+  "263": {
+    "code": "263",
+    "name": "Information Services",
+    "fullName": "Information Services",
+    "description": "Activities concerned with writing, editing, and other preparations necessary to disseminate educational and administrative information to\u2026"
+  },
+  "264": {
+    "code": "264",
+    "name": "Staff Services",
+    "fullName": "Staff Services",
+    "description": "Human resource activities concerned with maintaining an efficient staff for the school system including such activities as recruiting and\u2026"
+  },
+  "265": {
+    "code": "265",
+    "name": "Subawards In Excess Of $25,000",
+    "fullName": "Subawards in Excess of $25,000",
+    "description": "A subcontract or subgrant awarded to a subrecipient in which the amount exceeds $25,000."
+  },
+  "266": {
+    "code": "266",
+    "name": "Technology & Data Processing",
+    "fullName": "Technology and Data Processing Services",
+    "description": "Activities concerned with supporting the school district\u2019s information technology systems, including processing data for administrative and\u2026"
+  },
+  "267": {
+    "code": "267",
+    "name": "Participant Support Cost",
+    "fullName": "Participant Support Cost",
+    "description": "Participant support costs (also known as training allowances) means direct costs for items such as stipends or subsistence allowances, travel\u2026"
+  },
+  "270": {
+    "code": "270",
+    "name": "Support Svcs\u2014Pupil Activity",
+    "fullName": "SUPPORT SERVICES\u2014PUPIL ACTIVITY",
+    "description": "Used to record financial transactions related to non-instructional school-sponsored student and interscholastic activities."
+  },
+  "271": {
+    "code": "271",
+    "name": "Pupil Service Activities",
+    "fullName": "Pupil Service Activities",
+    "description": "Expenditures for non-instructional school- sponsored activities, such as Athletic competitions, cheerleading activities, band activities, chorus\u2026"
+  },
+  "272": {
+    "code": "272",
+    "name": "Enterprise Activities",
+    "fullName": "Enterprise Activities",
+    "description": "Self-supporting activities operated in a manner similar to private business enterprises, where the stated intent is that the costs are financed\u2026"
+  },
+  "273": {
+    "code": "273",
+    "name": "Trust And Agency Activities",
+    "fullName": "Trust and Agency Activities",
+    "description": "Financial transactions related to funds held by the school district in a trustee capacity or as an agent for student organizations and clubs."
+  },
+  "300": {
+    "code": "300",
+    "name": "Community Services",
+    "fullName": "COMMUNITY SERVICES",
+    "description": "Activities which are not directly related to the provision of education for students."
+  },
+  "320": {
+    "code": "320",
+    "name": "Community Recreation Svcs",
+    "fullName": "Community Recreation Services",
+    "description": "Activities concerned with providing recreation for the community."
+  },
+  "330": {
+    "code": "330",
+    "name": "Civic Services",
+    "fullName": "Civic Services",
+    "description": "Activities concerned with providing services to civic organizations."
+  },
+  "340": {
+    "code": "340",
+    "name": "Public Library Services",
+    "fullName": "Public Library Services",
+    "description": "Activities pertaining to the operation of public libraries by a school district, or the provision of library services to the general public\u2026"
+  },
+  "350": {
+    "code": "350",
+    "name": "Custody And Care Of Children",
+    "fullName": "Custody and Care of Children",
+    "description": "Activities pertaining to the provision of programs for the custodial care of children in child-care centers which are not part of or directly\u2026"
+  },
+  "360": {
+    "code": "360",
+    "name": "Welfare Services",
+    "fullName": "Welfare Services",
+    "description": "Activities pertaining to the provision of personal needs of individuals who have been designated as needy by an appropriate government entity."
+  },
+  "370": {
+    "code": "370",
+    "name": "Nonpublic School Services",
+    "fullName": "Nonpublic School Services",
+    "description": "Services to a school established by an agency other than the State, subdivision of the State or the Federal Government, which usually is\u2026"
+  },
+  "390": {
+    "code": "390",
+    "name": "Other Community Services",
+    "fullName": "Other Community Services",
+    "description": "Services provided to the community which cannot be classified under the preceding areas."
+  },
+  "400": {
+    "code": "400",
+    "name": "Other Charges",
+    "fullName": "OTHER CHARGES",
+    "description": "Intergovernmental expenditures and conduit-type payments (outgoing transfers) to other school districts or administrative units in the state and\u2026"
+  },
+  "410": {
+    "code": "410",
+    "name": "Intergovernmental Expenditures",
+    "fullName": "Intergovernmental Expenditures",
+    "description": "Payments to school districts, generally for tuition and transportation, for services rendered to pupils residing in the paying school district."
+  },
+  "411": {
+    "code": "411",
+    "name": "Payments To State Department",
+    "fullName": "Payments to State Department of Education",
+    "description": "Reimbursement of unexpended funds for restricted grants, payments for local Medicaid matching funds, and payments made by school districts as\u2026"
+  },
+  "412": {
+    "code": "412",
+    "name": "Payments To Other Governmental",
+    "fullName": "Payments to Other Governmental Units",
+    "description": "Payments made for services such as tuition, transportation, and special education services rendered to students residing in the paying district."
+  },
+  "413": {
+    "code": "413",
+    "name": "Payments To Nonpublic Schools",
+    "fullName": "Payments to Nonpublic Schools",
+    "description": "Conduit-type payments made by school districts to non-public schools within the state for instructional and support services rendered to pupils."
+  },
+  "414": {
+    "code": "414",
+    "name": "Medicaid Payments To State",
+    "fullName": "Medicaid Payments to State Department of Education.",
+    "description": "Medicaid Payments To State Department Of Education.."
+  },
+  "415": {
+    "code": "415",
+    "name": "Payments To Nonprofit Entiti\u2026",
+    "fullName": "Payments to Nonprofit Entities (For First Steps).",
+    "description": "Payments To Nonprofit Entities (For First Steps).."
+  },
+  "416": {
+    "code": "416",
+    "name": "Payments To Public Charter",
+    "fullName": "Payments to Public Charter Schools",
+    "description": "Payments made by school districts to public charter schools for instructional and support services rendered to students."
+  },
+  "417": {
+    "code": "417",
+    "name": "Payments To Nonprofit Entiti\u2026",
+    "fullName": "Payments to Nonprofit Entities (Other than for First Steps).",
+    "description": "Payments To Nonprofit Entities (Other Than For First Steps).."
+  },
+  "420": {
+    "code": "420",
+    "name": "Transfer To General Fund",
+    "fullName": "Transfer to General Fund (Exclude Indirect Cost)",
+    "description": "Transfer To General Fund (Exclude Indirect Cost)."
+  },
+  "421": {
+    "code": "421",
+    "name": "Transfer To Special Revenue",
+    "fullName": "Transfer to Special Revenue Fund",
+    "description": "Transfer To Special Revenue Fund."
+  },
+  "422": {
+    "code": "422",
+    "name": "Transfer To Special Revenue",
+    "fullName": "Transfer to Special Revenue EIA Fund",
+    "description": "Transfer To Special Revenue Eia Fund."
+  },
+  "423": {
+    "code": "423",
+    "name": "Transfer To Debt Svc Fund",
+    "fullName": "Transfer to Debt Service Fund",
+    "description": "Transfer To Debt Service Fund."
+  },
+  "424": {
+    "code": "424",
+    "name": "Transfer To Capital Projects",
+    "fullName": "Transfer to Capital Projects Fund",
+    "description": "Transfer To Capital Projects Fund."
+  },
+  "425": {
+    "code": "425",
+    "name": "Transfer To Food Svc Fund",
+    "fullName": "Transfer to Food Service Fund",
+    "description": "Transfer To Food Service Fund."
+  },
+  "426": {
+    "code": "426",
+    "name": "Transfer To Pupil Activity",
+    "fullName": "Transfer to Pupil Activity Fund",
+    "description": "Transfer To Pupil Activity Fund."
+  },
+  "430": {
+    "code": "430",
+    "name": "Indirect Cost Transfers.",
+    "fullName": "INDIRECT COST TRANSFERS.",
+    "description": "Indirect Cost Transfers.."
+  },
+  "431": {
+    "code": "431",
+    "name": "Transfer\u2014Special Revenue Fun\u2026",
+    "fullName": "Transfer\u2014Special Revenue Fund Indirect Cost",
+    "description": "Transfer\u2014Special Revenue Fund Indirect Cost."
+  },
+  "432": {
+    "code": "432",
+    "name": "Transfer\u2014Food Svc Fund Indir\u2026",
+    "fullName": "Transfer\u2014Food Service Fund Indirect Cost.",
+    "description": "For an indirect cost item, the entry should be treated as a fund transfer and as an actual expenditure in the appropriate function."
+  },
+  "440": {
+    "code": "440",
+    "name": "Other Financing Sources/Uses",
+    "fullName": "OTHER FINANCING SOURCES/USES",
+    "description": "Conduit-type payments to agents other than school districts."
+  },
+  "441": {
+    "code": "441",
+    "name": "Payments To Refunded Debt",
+    "fullName": "Payments to Refunded Debt Escrow Agent",
+    "description": "Payments to an escrow agent from resources provided by new debt."
+  },
+  "500": {
+    "code": "500",
+    "name": "Debt Service",
+    "fullName": "DEBT SERVICE",
+    "description": "Transactions related to servicing the debt of a school district, including payments of both principal and interest."
+  }
+}

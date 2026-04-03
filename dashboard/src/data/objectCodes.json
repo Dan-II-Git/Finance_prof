@@ -1,0 +1,626 @@
+{
+  "100": {
+    "code": "100",
+    "name": "Salaries",
+    "fullName": "SALARIES",
+    "description": "Amounts paid to employees of the school district in permanent or temporary positions, including personnel substituting for those in permanent\u2026"
+  },
+  "110": {
+    "code": "110",
+    "name": "Regular Salaries",
+    "fullName": "Regular Salaries",
+    "description": "Full-time, part-time, and prorated portions of the cost of work performed by permanent employees of the school district."
+  },
+  "111": {
+    "code": "111",
+    "name": "Principal/Assistant Principa\u2026",
+    "fullName": "Principal/Assistant Principal Salaries",
+    "description": "Full-time, part-time, and prorated portions of the cost of work performed by principals and assistant principals."
+  },
+  "115": {
+    "code": "115",
+    "name": "Paraprofessional/Teacher Ass\u2026",
+    "fullName": "Paraprofessional/Teacher Assistant/Clerical Salaries",
+    "description": "Full-time, part- time, and prorated portions of the cost of work performed by paraprofessionals/teacher assistants and clerical employees."
+  },
+  "120": {
+    "code": "120",
+    "name": "Substitute/Temporary Salaries",
+    "fullName": "Substitute/Temporary Salaries",
+    "description": "Full-time, part-time, and prorated portions of the cost of work performed by temporary or substitute employees of the school district."
+  },
+  "130": {
+    "code": "130",
+    "name": "Overtime Salaries",
+    "fullName": "Overtime Salaries",
+    "description": "Amounts paid to employees of the school district in either temporary or permanent positions for work performed in addition to the normal work\u2026"
+  },
+  "140": {
+    "code": "140",
+    "name": "Terminal Leave",
+    "fullName": "Terminal Leave",
+    "description": "Compensation paid to employees for accumulated leave on termination of employment."
+  },
+  "180": {
+    "code": "180",
+    "name": "Head Of Org. Unit Salaries",
+    "fullName": "Head of Organizational Unit Salaries",
+    "description": "Compensation paid to the head of an organizational unit reporting directly to the Superintendent."
+  },
+  "200": {
+    "code": "200",
+    "name": "Employee Benefits",
+    "fullName": "EMPLOYEE BENEFITS",
+    "description": "Amounts paid by the school district on behalf of employees."
+  },
+  "210": {
+    "code": "210",
+    "name": "Group Health & Life Insurance",
+    "fullName": "Group Health and Life Insurance",
+    "description": "Employer's share of any insurance plan."
+  },
+  "220": {
+    "code": "220",
+    "name": "Employee Retirement",
+    "fullName": "Employee Retirement",
+    "description": "Employer's share of State or local retirement systems paid by the school district, including the amount paid for employees assigned to Federal\u2026"
+  },
+  "221": {
+    "code": "221",
+    "name": "Pension Expense",
+    "fullName": "Pension Expense",
+    "description": "Pension expense contributions paid for future expense due to GASB 68."
+  },
+  "230": {
+    "code": "230",
+    "name": "Social Security",
+    "fullName": "Social Security",
+    "description": "Employer's share of social security paid by the school district."
+  },
+  "240": {
+    "code": "240",
+    "name": "Tuition Reimbursement",
+    "fullName": "Tuition Reimbursement",
+    "description": "Amounts reimbursed by the school district to any employee qualifying for tuition reimbursement based upon school district policy."
+  },
+  "250": {
+    "code": "250",
+    "name": "Deferred Compensation",
+    "fullName": "Deferred Compensation",
+    "description": "Amounts paid by the school district as matching contributions to deferred compensation plans for eligible employees."
+  },
+  "260": {
+    "code": "260",
+    "name": "Unemploy. Comp. Tax",
+    "fullName": "Unemployment Compensation Tax",
+    "description": "Amounts paid by the school district to provide unemployment compensation for its employees."
+  },
+  "270": {
+    "code": "270",
+    "name": "Worker'S Compensation Tax",
+    "fullName": "Worker's Compensation Tax",
+    "description": "Amounts paid by the school district to provide worker's compensation for its employees."
+  },
+  "280": {
+    "code": "280",
+    "name": "Head Of Org. Unit",
+    "fullName": "Head of Organizational Unit Employee Benefits",
+    "description": "Fringe Benefits (health and life insurance, retirement, social security, tuition reimbursement, deferred compensation, etc.) paid by the school\u2026"
+  },
+  "281": {
+    "code": "281",
+    "name": "Group Health & Life Insurance",
+    "fullName": "Group Health and Life Insurance",
+    "description": "Employer's share of any insurance plan for Head of Organizational Unit."
+  },
+  "282": {
+    "code": "282",
+    "name": "Employee Retirement",
+    "fullName": "Employee Retirement",
+    "description": "Employer's share of State or local retirement systems paid by the school district, including the amount paid for employees assigned to Federal\u2026"
+  },
+  "283": {
+    "code": "283",
+    "name": "Social Security",
+    "fullName": "Social Security",
+    "description": "Employer's share of social security paid by the school district for Head of Organizational Unit."
+  },
+  "284": {
+    "code": "284",
+    "name": "Tuition Reimbursement",
+    "fullName": "Tuition Reimbursement",
+    "description": "Amounts reimbursed by the school district to any Head of Organizational Unit employee qualifying for tuition reimbursement based upon school\u2026"
+  },
+  "285": {
+    "code": "285",
+    "name": "Deferred Compensation",
+    "fullName": "Deferred Compensation",
+    "description": "Amounts paid by the school district as matching contributions to deferred compensation plans for eligible Head of Organizational Unit employees."
+  },
+  "286": {
+    "code": "286",
+    "name": "Unemploy. Comp. Tax",
+    "fullName": "Unemployment Compensation Tax",
+    "description": "Amounts paid by the school district to provide unemployment compensation for its Head of Organizational Unit employees."
+  },
+  "287": {
+    "code": "287",
+    "name": "Worker\u2019S Compensation Tax",
+    "fullName": "Worker\u2019s Compensation Tax",
+    "description": "Amounts paid by the school district to provide worker's compensation for its Head of Organizational Unit employees."
+  },
+  "289": {
+    "code": "289",
+    "name": "Other Employee Benefits",
+    "fullName": "Other Employee Benefits",
+    "description": "Head of Organizational Unit employee benefits other than those classified above."
+  },
+  "290": {
+    "code": "290",
+    "name": "Other Employee Benefits",
+    "fullName": "Other Employee Benefits",
+    "description": "Employee benefits other than those classified above."
+  },
+  "300": {
+    "code": "300",
+    "name": "Purchased Services",
+    "fullName": "PURCHASED SERVICES",
+    "description": "Amounts paid for personal services rendered by personnel who are not on the payroll of the school district and other specialized services which\u2026"
+  },
+  "310": {
+    "code": "310",
+    "name": "Prof. & Tech. Svcs",
+    "fullName": "PROFESSIONAL AND TECHNICAL SERVICES",
+    "description": "Services which by their nature can be performed only by persons or firms with specialized skills and knowledge."
+  },
+  "311": {
+    "code": "311",
+    "name": "Instructional Services",
+    "fullName": "Instructional Services",
+    "description": "Non-payroll services performed by qualified persons directly engaged in providing learning experiences for students."
+  },
+  "312": {
+    "code": "312",
+    "name": "Instr. Programs Improvement\u2026",
+    "fullName": "Instructional Programs Improvement Services",
+    "description": "Services performed by persons qualified to help teachers and supervisors enhance the quality of the teaching process."
+  },
+  "313": {
+    "code": "313",
+    "name": "Student Services",
+    "fullName": "Student Services",
+    "description": "Non-payroll services of qualified personnel to assist students and their parents in solving mental and physical problems to supplement the\u2026"
+  },
+  "314": {
+    "code": "314",
+    "name": "Staff Services",
+    "fullName": "Staff Services",
+    "description": "Services performed by qualified personnel to assist in employing and assigning staff."
+  },
+  "315": {
+    "code": "315",
+    "name": "Management Services",
+    "fullName": "Management Services",
+    "description": "Services in support of the various policy- making and managerial activities of the school district including the Board of Education."
+  },
+  "316": {
+    "code": "316",
+    "name": "Data Processing Services",
+    "fullName": "Data Processing Services",
+    "description": "Services performed by persons, organizations, or agencies qualified to process data to include data entry, formatting, and processing services\u2026"
+  },
+  "317": {
+    "code": "317",
+    "name": "Statistical Services",
+    "fullName": "Statistical Services",
+    "description": "Non-payroll services performed by persons or organizations qualified to assist in handling statistics."
+  },
+  "318": {
+    "code": "318",
+    "name": "Audit Services",
+    "fullName": "Audit Services",
+    "description": "Professional services provided by independent certified public accountants in preparing the annual school district, county board, or\u2026"
+  },
+  "319": {
+    "code": "319",
+    "name": "Legal Services",
+    "fullName": "Legal Services",
+    "description": "Specialized services provided to the school district for legal counsel."
+  },
+  "320": {
+    "code": "320",
+    "name": "Property Services",
+    "fullName": "PROPERTY SERVICES",
+    "description": "Services purchased to operate, repair, maintain, insure, and rent property owned and/or used by the school district."
+  },
+  "321": {
+    "code": "321",
+    "name": "Public Utility Services",
+    "fullName": "Public Utility Services",
+    "description": "Expenditures for utility services other than energy services supplied by public or private organizations."
+  },
+  "322": {
+    "code": "322",
+    "name": "Cleaning Services",
+    "fullName": "Cleaning Services",
+    "description": "Services purchased to clean buildings apart from services provided by school district employees."
+  },
+  "323": {
+    "code": "323",
+    "name": "Repairs & Maintenance Svcs",
+    "fullName": "Repairs and Maintenance Services",
+    "description": "Expenditures for repairs and maintenance services not provided directly by school district personnel."
+  },
+  "324": {
+    "code": "324",
+    "name": "Property Insurance",
+    "fullName": "Property Insurance",
+    "description": "Expenditures for insurance on any type property owned or leased by the school district."
+  },
+  "325": {
+    "code": "325",
+    "name": "Rentals",
+    "fullName": "Rentals",
+    "description": "Expenditures for leasing or renting land, buildings, and equipment for both temporary and long-range use of the school district."
+  },
+  "329": {
+    "code": "329",
+    "name": "Other Property Services",
+    "fullName": "Other Property Services",
+    "description": "Property services which are not classified above."
+  },
+  "330": {
+    "code": "330",
+    "name": "Transportation Services",
+    "fullName": "Transportation Services",
+    "description": "Expenditures for transporting children to and from school and official travel of school district employees."
+  },
+  "331": {
+    "code": "331",
+    "name": "Student Transportation",
+    "fullName": "Student Transportation",
+    "description": "Expenditures for transporting children to and from school as provided by state law."
+  },
+  "332": {
+    "code": "332",
+    "name": "Travel",
+    "fullName": "Travel",
+    "description": "Costs for transportation, meals, hotel, registration fees, and other expenses associated with traveling on business for the school district."
+  },
+  "339": {
+    "code": "339",
+    "name": "Other Transportation Svcs",
+    "fullName": "Other Transportation Services",
+    "description": "Transportation services other than for students or those in the above classifications."
+  },
+  "340": {
+    "code": "340",
+    "name": "Communication",
+    "fullName": "Communication",
+    "description": "Services provided by persons or businesses to assist in transmitting and receiving messages or information."
+  },
+  "345": {
+    "code": "345",
+    "name": "Technology",
+    "fullName": "Technology",
+    "description": "Expenditures for technology hardware and software services provided by persons or businesses not provided directly by school district personnel."
+  },
+  "350": {
+    "code": "350",
+    "name": "Advertising",
+    "fullName": "Advertising",
+    "description": "Expenditures for announcements in professional publications, newspapers, or broadcasts over radio and television."
+  },
+  "360": {
+    "code": "360",
+    "name": "Printing And Binding",
+    "fullName": "Printing and Binding",
+    "description": "Expenditures for printing and binding services, usually according to specifications of the school district."
+  },
+  "370": {
+    "code": "370",
+    "name": "Tuition Expenditures To Reim\u2026",
+    "fullName": "Tuition Expenditures to reimburse educational agencies within the state for services rendered to students residing in the legal boundaries of the paying school district.",
+    "description": "Tuition Expenditures To Reimburse Educational Agencies Within The State For Services Rendered To Students Residing In The Legal Boundaries Of The Paying School District.."
+  },
+  "371": {
+    "code": "371",
+    "name": "Tuition To Avc/Technology Ce\u2026",
+    "fullName": "Tuition to AVC/Technology Center",
+    "description": "Expenditures to reimburse an Independent Area Vocational/Technology Center for services rendered to students residing in the legal boundaries of\u2026"
+  },
+  "372": {
+    "code": "372",
+    "name": "Tuition To",
+    "fullName": "Tuition to",
+    "description": "Expenditures to reimburse a local school district or County Board of Education in South Carolina for services rendered to students residing in\u2026"
+  },
+  "373": {
+    "code": "373",
+    "name": "Tuition To Other Entity",
+    "fullName": "Tuition to Other Entity",
+    "description": "Expenditures to reimburse other public or private educational agencies for services rendered to students residing in the legal boundaries of the\u2026"
+  },
+  "380": {
+    "code": "380",
+    "name": "Head Of Org. Unit Travel",
+    "fullName": "Head of Organizational Unit Travel",
+    "description": "Amounts paid for the costs of transportation, meals, hotel, registration fees, and other expenses associated with traveling on business for the\u2026"
+  },
+  "390": {
+    "code": "390",
+    "name": "Other Purchased Services",
+    "fullName": "Other Purchased Services",
+    "description": "Expenditures for all other purchased services not included in the above classifications."
+  },
+  "391": {
+    "code": "391",
+    "name": "Food Svc Contracted Salaries",
+    "fullName": "Food Service Contracted Salaries",
+    "description": "Expenditures to reimburse food service management contractors for salaries of on-site (school) personnel employed by the contractor."
+  },
+  "392": {
+    "code": "392",
+    "name": "Food Svc Contracted Fringe",
+    "fullName": "Food Service Contracted Fringe Benefits",
+    "description": "Expenditures to reimburse food service management contractors for fringe benefits for on-site (school) personnel employed by the contractor."
+  },
+  "393": {
+    "code": "393",
+    "name": "Food Svc Direct Purchase Svcs",
+    "fullName": "Food Service Direct Purchase Services",
+    "description": "Expenditures charged for purchased services or contracts for food service functions that are directly charged to the food service fund and\u2026"
+  },
+  "395": {
+    "code": "395",
+    "name": "Other Prof. & Tech. Svcs",
+    "fullName": "Other Professional and Technical Services",
+    "description": "Services which are professional and/or technical in nature and are not included in the preceding Purchased Services classifications."
+  },
+  "399": {
+    "code": "399",
+    "name": "Miscellaneous Purchased Svcs",
+    "fullName": "Miscellaneous Purchased Services",
+    "description": "Expenditures for other purchased services that are not included in the preceding purchased services classifications."
+  },
+  "400": {
+    "code": "400",
+    "name": "Supplies And Materials",
+    "fullName": "SUPPLIES AND MATERIALS",
+    "description": "Amounts paid for material items of an expendable nature, including energy supplies, that are consumed, worn out, or deteriorated by use; or\u2026"
+  },
+  "410": {
+    "code": "410",
+    "name": "Supplies",
+    "fullName": "Supplies",
+    "description": "Expenditures for all supplies for the operation of a school district, including freight and cartage."
+  },
+  "420": {
+    "code": "420",
+    "name": "Textbooks",
+    "fullName": "Textbooks",
+    "description": "Expenditures for prescribed books which are purchased for pupils or groups of pupils, and resold or furnished free to them."
+  },
+  "430": {
+    "code": "430",
+    "name": "Library Books And Materials",
+    "fullName": "Library Books and Materials",
+    "description": "Expenditures for regular or incidental purchases of library books, globes, and maps available for general use by students, including any\u2026"
+  },
+  "440": {
+    "code": "440",
+    "name": "Periodicals",
+    "fullName": "Periodicals",
+    "description": "Expenditures for periodicals and newspapers for general use in the school library."
+  },
+  "445": {
+    "code": "445",
+    "name": "Technology & Software Supplies",
+    "fullName": "Technology and Software Supplies",
+    "description": "Expenditures for technology items and supplies used in conjunction with technology-related hardware or software  (not purchased as part of an\u2026"
+  },
+  "450": {
+    "code": "450",
+    "name": "Warehouse Inventory Adjustment",
+    "fullName": "Warehouse Inventory Adjustment",
+    "description": "Expenditures which are the result of a deficit usually found in an audit or count of items held in store or warehouse inventory."
+  },
+  "460": {
+    "code": "460",
+    "name": "Food",
+    "fullName": "Food",
+    "description": "Expenditures for food purchases used in the school food service program."
+  },
+  "461": {
+    "code": "461",
+    "name": "Usda Commodities",
+    "fullName": "USDA Commodities",
+    "description": "Cash value of USDA Commodities used during the period."
+  },
+  "462": {
+    "code": "462",
+    "name": "Commodity Distribution Charge",
+    "fullName": "Commodity Distribution Charge",
+    "description": "Expenditures for distributor charges for handling USDA donated commodities."
+  },
+  "470": {
+    "code": "470",
+    "name": "Energy",
+    "fullName": "Energy",
+    "description": "Expenditures for energy, including gas, oil, coal, gasoline, and services received from public or private utility companies."
+  },
+  "480": {
+    "code": "480",
+    "name": "Head Of Org. Unit Supplies",
+    "fullName": "Head of Organizational Unit Supplies",
+    "description": "Amounts paid for material items of an expendable nature for use by the head of an organizational unit reporting directly to the District\u2026"
+  },
+  "490": {
+    "code": "490",
+    "name": "Other Supplies And Materials",
+    "fullName": "Other Supplies and Materials",
+    "description": "Expenditures for all other supplies and materials not included in the above classifications."
+  },
+  "500": {
+    "code": "500",
+    "name": "Capital Outlay",
+    "fullName": "CAPITAL OUTLAY",
+    "description": "Expenditures for the acquisition of capital/fixed assets or additions to fixed assets."
+  },
+  "510": {
+    "code": "510",
+    "name": "Land",
+    "fullName": "Land",
+    "description": "Expenditures for the purchase of land and the purchase of air rights, mineral rights etc."
+  },
+  "520": {
+    "code": "520",
+    "name": "Construction Services",
+    "fullName": "Construction Services",
+    "description": "Expenditures for constructing, renovating and remodeling services paid to contractors."
+  },
+  "525": {
+    "code": "525",
+    "name": "Buildings",
+    "fullName": "Buildings",
+    "description": "Expenditures for acquiring existing buildings."
+  },
+  "530": {
+    "code": "530",
+    "name": "Improvements Excl. Buildings",
+    "fullName": "Improvements Other Than Buildings",
+    "description": "Expenditures for the initial and major additional improvement of sites and adjacent right-of-way, after acquisition by the school district,\u2026"
+  },
+  "540": {
+    "code": "540",
+    "name": "Equipment",
+    "fullName": "Equipment",
+    "description": "Expenditures for initial, additional, and replacement items of equipment, such as furniture, fixtures and machinery, excluding technology and\u2026"
+  },
+  "545": {
+    "code": "545",
+    "name": "Technology Equipment & Softw\u2026",
+    "fullName": "Technology Equipment and Software",
+    "description": "Expenditures for the initial, additional, and replacement costs for technology-related equipment and technology infrastructure and software used\u2026"
+  },
+  "550": {
+    "code": "550",
+    "name": "Vehicles",
+    "fullName": "Vehicles",
+    "description": "Expenditures for the purchase of conveyances to transport persons or objects."
+  },
+  "560": {
+    "code": "560",
+    "name": "Library Books And Materials",
+    "fullName": "Library Books and Materials",
+    "description": "Expenditures for books, maps, globes, etc."
+  },
+  "570": {
+    "code": "570",
+    "name": "Depreciation",
+    "fullName": "Depreciation",
+    "description": "The portion of the cost of a capital/fixed asset which is charged as an expense during a particular period."
+  },
+  "580": {
+    "code": "580",
+    "name": "Mobile Classrooms",
+    "fullName": "Mobile Classrooms",
+    "description": "Expenditures for the acquisition and improvements of mobile classrooms."
+  },
+  "590": {
+    "code": "590",
+    "name": "Other Capital Outlay",
+    "fullName": "Other Capital Outlay",
+    "description": "Expenditures for all other Capital Outlay excluded from the above classifications."
+  },
+  "600": {
+    "code": "600",
+    "name": "Other Objects",
+    "fullName": "OTHER OBJECTS",
+    "description": "Amounts paid for goods and services not included in the above classifications."
+  },
+  "610": {
+    "code": "610",
+    "name": "Redemption Of Principal",
+    "fullName": "Redemption of Principal",
+    "description": "Amounts paid from current funds and advance refundings to retire serial bonds and long-term notes/loans, including lease-purchase arrangements."
+  },
+  "620": {
+    "code": "620",
+    "name": "Interest",
+    "fullName": "Interest",
+    "description": "Expenditures from current funds for interest on serial bonds, lease-purchase arrangements, and notes."
+  },
+  "630": {
+    "code": "630",
+    "name": "Discount On Bonds Sold",
+    "fullName": "Discount on Bonds Sold",
+    "description": "That portion of the sales price of bonds which is under the par value of the bond."
+  },
+  "640": {
+    "code": "640",
+    "name": "Org. Membership Dues & Fees",
+    "fullName": "Organization Membership Dues and Fees",
+    "description": "Expenditures or assessments for membership in professional or other organizations and associations."
+  },
+  "650": {
+    "code": "650",
+    "name": "Liability/Tort Insurance",
+    "fullName": "Liability/Tort Insurance",
+    "description": "Insurance to protect school board members and their employees against loss due to accident or neglect."
+  },
+  "651": {
+    "code": "651",
+    "name": "Litigation And Settlements",
+    "fullName": "Litigation and Settlements",
+    "description": "Expenditures for legal settlements and judgments related to general liability situations under supervision of the Board of Education."
+  },
+  "660": {
+    "code": "660",
+    "name": "Pupil Activity",
+    "fullName": "Pupil Activity",
+    "description": "Used to record financial transactions related to school- sponsored and interscholastic student activities."
+  },
+  "670": {
+    "code": "670",
+    "name": "Sales Tax On Adult Meals",
+    "fullName": "Sales Tax on Adult Meals",
+    "description": "Expenditures for sales tax on the sale of meals to adults paid to the State Department of Revenue."
+  },
+  "680": {
+    "code": "680",
+    "name": "Head Of Org. Unit",
+    "fullName": "Head of Organizational Unit Other Objects",
+    "description": "Amounts paid for goods or services for the head of an organizational unit one level below the District Superintendent."
+  },
+  "690": {
+    "code": "690",
+    "name": "Other Objects",
+    "fullName": "Other Objects",
+    "description": "Amounts paid for all other expenses not classified above."
+  },
+  "700": {
+    "code": "700",
+    "name": "Transfers",
+    "fullName": "TRANSFERS",
+    "description": "This object category does not represent a purchase."
+  },
+  "710": {
+    "code": "710",
+    "name": "Fund Modifications",
+    "fullName": "Fund Modifications",
+    "description": "This category represents transactions conveying funds from one fund to another."
+  },
+  "720": {
+    "code": "720",
+    "name": "Transits",
+    "fullName": "Transits",
+    "description": "This category represents transactions which are transit or flow-through in nature."
+  },
+  "791": {
+    "code": "791",
+    "name": "Indirect Costs",
+    "fullName": "Indirect Costs",
+    "description": "To record the transfer of allowable expenditures for indirect costs."
+  }
+}

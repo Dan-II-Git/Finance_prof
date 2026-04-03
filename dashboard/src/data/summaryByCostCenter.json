@@ -1,0 +1,3476 @@
+[
+  {
+    "costCenter": "H630LA0010",
+    "debits": 344558468.73,
+    "credits": -1792756.54,
+    "net": 342765712.19,
+    "count": 560,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 141623.1
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 62885.58
+      },
+      {
+        "code": "1800",
+        "name": "Object 1800",
+        "amount": 342555348.43
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 3558.69
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 93.39
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 50.0
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 2153.0
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS001",
+    "debits": 9434454.86,
+    "credits": -10351.34,
+    "net": 9424103.52,
+    "count": 174,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 4099.58
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 1858.57
+      },
+      {
+        "code": "1800",
+        "name": "Object 1800",
+        "amount": 8708826.05
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 25750.89
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 90378.64
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 593189.79
+      }
+    ]
+  },
+  {
+    "costCenter": "H630HL0010",
+    "debits": 2706903.73,
+    "credits": 0,
+    "net": 2706903.73,
+    "count": 70,
+    "objectBreakdown": [
+      {
+        "code": "1800",
+        "name": "Object 1800",
+        "amount": 2706903.73
+      }
+    ]
+  },
+  {
+    "costCenter": "H630ED0010",
+    "debits": 2564260.97,
+    "credits": -3624.97,
+    "net": 2560636.0,
+    "count": 701,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 409531.02
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 174540.1
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 83364.05
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 1884051.78
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 198.82
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 8950.23
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS049",
+    "debits": 1870817.54,
+    "credits": 0,
+    "net": 1870817.54,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 1870817.54
+      }
+    ]
+  },
+  {
+    "costCenter": "H630HK0010",
+    "debits": 1002667.28,
+    "credits": 0,
+    "net": 1002667.28,
+    "count": 669,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 672343.83
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 292592.53
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 37200.2
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 530.72
+      }
+    ]
+  },
+  {
+    "costCenter": "H630HW0010",
+    "debits": 601424.38,
+    "credits": 0,
+    "net": 601424.38,
+    "count": 6,
+    "objectBreakdown": [
+      {
+        "code": "1600",
+        "name": "Object 1600",
+        "amount": 601424.38
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB001",
+    "debits": 501571.66,
+    "credits": 0,
+    "net": 501571.66,
+    "count": 10,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 501571.66
+      }
+    ]
+  },
+  {
+    "costCenter": "H630L00010",
+    "debits": 497082.3,
+    "credits": 0,
+    "net": 497082.3,
+    "count": 25,
+    "objectBreakdown": [
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 216841.5
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 28826.88
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 8357.3
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 2287.44
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 240769.18
+      }
+    ]
+  },
+  {
+    "costCenter": "H630AE0010",
+    "debits": 378986.14,
+    "credits": -303.25,
+    "net": 378682.89,
+    "count": 66,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 18698.74
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 8046.93
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 35032.47
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 3805.7
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 311050.58
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 2048.47
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS024",
+    "debits": 225140.54,
+    "credits": -32957.87,
+    "net": 192182.67,
+    "count": 239,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 47108.12
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 18730.66
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 523.75
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 4550.53
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 115000.52
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 6107.72
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 161.37
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS040",
+    "debits": 217875.87,
+    "credits": -1654.68,
+    "net": 216221.19,
+    "count": 328,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 53017.06
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 23793.9
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 1134.82
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 2957.85
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 135293.28
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 24.28
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS033",
+    "debits": 189600.34,
+    "credits": -45.29,
+    "net": 189555.05,
+    "count": 250,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 63075.49
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 27595.0
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 3419.36
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 10499.94
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 84917.26
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 48.0
+      }
+    ]
+  },
+  {
+    "costCenter": "H630AS0010",
+    "debits": 188031.26,
+    "credits": 0,
+    "net": 188031.26,
+    "count": 208,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 122554.54
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 54998.72
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 10478.0
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS043",
+    "debits": 184151.06,
+    "credits": -3760.35,
+    "net": 180390.71,
+    "count": 220,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 50871.12
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 21364.36
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 1741.03
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 7960.06
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 98452.19
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 1.95
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS022",
+    "debits": 154118.68,
+    "credits": 0,
+    "net": 154118.68,
+    "count": 206,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 49126.28
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 27070.25
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 596.73
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 3844.62
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 73444.04
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 36.76
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS026",
+    "debits": 152511.47,
+    "credits": -75.0,
+    "net": 152436.47,
+    "count": 226,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 59243.12
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 28572.35
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 2700.86
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1465.57
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 60194.37
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 82.14
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 178.06
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BU0010",
+    "debits": 148789.76,
+    "credits": 0,
+    "net": 148789.76,
+    "count": 169,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 102291.72
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 46498.04
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JB0010",
+    "debits": 145757.69,
+    "credits": 0,
+    "net": 145757.69,
+    "count": 133,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 77240.08
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 32834.39
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 34739.64
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 943.58
+      }
+    ]
+  },
+  {
+    "costCenter": "H630B00010",
+    "debits": 143607.25,
+    "credits": -1727.5,
+    "net": 141879.75,
+    "count": 116,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 49011.6
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 21018.93
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 71109.22
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 740.0
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS045",
+    "debits": 141680.08,
+    "credits": -1203.17,
+    "net": 140476.91,
+    "count": 186,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 43008.91
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 16938.32
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 727.91
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 4740.27
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 74929.36
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 132.14
+      }
+    ]
+  },
+  {
+    "costCenter": "H630EC0010",
+    "debits": 133671.62,
+    "credits": 0,
+    "net": 133671.62,
+    "count": 53,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 36287.3
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 15828.72
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 81555.6
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS003",
+    "debits": 131261.47,
+    "credits": -949.02,
+    "net": 130312.45,
+    "count": 162,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 32377.16
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 16104.75
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 1540.78
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 9748.58
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 70538.93
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 2.25
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS004",
+    "debits": 131211.77,
+    "credits": -109.46,
+    "net": 131102.31,
+    "count": 196,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 46216.94
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 24463.57
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 2133.72
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 3713.6
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 54512.63
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 61.85
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS027",
+    "debits": 125609.93,
+    "credits": -960.29,
+    "net": 124649.64,
+    "count": 216,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 39782.13
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 20505.73
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 610.09
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 4914.4
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 50795.87
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 104.98
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 7936.44
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS044",
+    "debits": 124752.64,
+    "credits": 0,
+    "net": 124752.64,
+    "count": 149,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 44451.67
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 21815.28
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 1223.57
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 2735.04
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 54503.84
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 23.24
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS047",
+    "debits": 124711.39,
+    "credits": -1204.37,
+    "net": 123507.02,
+    "count": 184,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 40131.32
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 19837.59
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 2855.42
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 60667.28
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 15.41
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS006",
+    "debits": 119168.97,
+    "credits": -10411.56,
+    "net": 108757.41,
+    "count": 154,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 30795.12
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 11598.61
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 644.19
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 5774.11
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 59677.02
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 268.36
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS013",
+    "debits": 118353.39,
+    "credits": -550.75,
+    "net": 117802.64,
+    "count": 203,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 31927.19
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 13029.73
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 731.5
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 7248.17
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 64599.29
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 119.16
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 147.6
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS005",
+    "debits": 115308.84,
+    "credits": -840.0,
+    "net": 114468.84,
+    "count": 157,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 22203.42
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 11701.95
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 358.83
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 4905.47
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 75291.29
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 7.88
+      }
+    ]
+  },
+  {
+    "costCenter": "H630AA0010",
+    "debits": 106512.6,
+    "credits": -20970.03,
+    "net": 85542.57,
+    "count": 98,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 65477.2
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 23817.01
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": -8322.51
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 1093.07
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 3477.8
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS017",
+    "debits": 105890.57,
+    "credits": -985.0,
+    "net": 104905.57,
+    "count": 165,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 38402.06
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 19444.44
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 1376.37
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 4633.88
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 40999.32
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 49.5
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS039",
+    "debits": 105041.38,
+    "credits": 0,
+    "net": 105041.38,
+    "count": 150,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 28712.33
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 15968.38
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 1169.6
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 5164.44
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 53984.79
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 41.84
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS042",
+    "debits": 100346.75,
+    "credits": 0,
+    "net": 100346.75,
+    "count": 137,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 36251.44
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 17280.8
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 693.17
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 6872.03
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 39205.85
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 43.46
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS018",
+    "debits": 96520.14,
+    "credits": 0,
+    "net": 96520.14,
+    "count": 175,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 33253.76
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 15997.45
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 987.5
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 9679.4
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 36142.4
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 41.32
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 418.31
+      }
+    ]
+  },
+  {
+    "costCenter": "H630DE0010",
+    "debits": 94677.7,
+    "credits": 0,
+    "net": 94677.7,
+    "count": 62,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 22047.02
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 10367.35
+      },
+      {
+        "code": "1800",
+        "name": "Object 1800",
+        "amount": 60965.75
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 238.89
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 1058.69
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS012",
+    "debits": 94082.1,
+    "credits": 0,
+    "net": 94082.1,
+    "count": 159,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 26817.74
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 13370.93
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 948.6
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 3139.34
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 49801.23
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 4.26
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB086",
+    "debits": 91944.86,
+    "credits": 0,
+    "net": 91944.86,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 91944.86
+      }
+    ]
+  },
+  {
+    "costCenter": "H630DC0010",
+    "debits": 88331.49,
+    "credits": 0,
+    "net": 88331.49,
+    "count": 103,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 47030.41
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 19736.49
+      },
+      {
+        "code": "1600",
+        "name": "Object 1600",
+        "amount": 14451.8
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1787.5
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 5325.29
+      }
+    ]
+  },
+  {
+    "costCenter": "H630C00010",
+    "debits": 86559.23,
+    "credits": 0,
+    "net": 86559.23,
+    "count": 114,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 59400.78
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 26366.92
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 295.2
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 496.33
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS036",
+    "debits": 81578.2,
+    "credits": 0,
+    "net": 81578.2,
+    "count": 124,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 27792.59
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 15079.67
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 774.19
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 5029.45
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 32676.89
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 4.95
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 220.46
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS046",
+    "debits": 81261.7,
+    "credits": 0,
+    "net": 81261.7,
+    "count": 120,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 33463.68
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 16734.35
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 441.55
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1019.71
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 29558.55
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 43.86
+      }
+    ]
+  },
+  {
+    "costCenter": "H630KA0010",
+    "debits": 79357.78,
+    "credits": 0,
+    "net": 79357.78,
+    "count": 144,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 46203.81
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 23800.49
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 8879.73
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 473.75
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS029",
+    "debits": 78235.86,
+    "credits": 0,
+    "net": 78235.86,
+    "count": 128,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 31239.71
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 16782.43
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 873.21
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 2089.53
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 27178.35
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 21.99
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 50.64
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS034",
+    "debits": 78119.42,
+    "credits": -425.29,
+    "net": 77694.13,
+    "count": 142,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 24688.44
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 12098.19
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 684.49
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 14412.86
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 25775.2
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 34.95
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS020",
+    "debits": 76973.92,
+    "credits": 0,
+    "net": 76973.92,
+    "count": 147,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 32124.37
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 15991.61
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 578.08
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 3494.73
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 24745.48
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 39.65
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS038",
+    "debits": 75048.72,
+    "credits": -566.03,
+    "net": 74482.69,
+    "count": 88,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 26366.04
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 12323.45
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 6649.01
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 449.14
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 28695.05
+      }
+    ]
+  },
+  {
+    "costCenter": "H630G00010",
+    "debits": 73641.67,
+    "credits": -5972.69,
+    "net": 67668.98,
+    "count": 108,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 47070.24
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 19987.04
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 221.7
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 390.0
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS011",
+    "debits": 73415.85,
+    "credits": -2694.0,
+    "net": 70721.85,
+    "count": 126,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 28487.06
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 11880.89
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 1461.7
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 6658.28
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 22228.47
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 5.45
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS037",
+    "debits": 72832.48,
+    "credits": 0,
+    "net": 72832.48,
+    "count": 122,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 23931.6
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 14087.7
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 958.89
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 6138.13
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 27702.06
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 14.1
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS019",
+    "debits": 71722.68,
+    "credits": -140.93,
+    "net": 71581.75,
+    "count": 119,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 18558.81
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 8512.83
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 354.22
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 858.44
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 34281.33
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 9.35
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 9006.77
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS025",
+    "debits": 70669.37,
+    "credits": 0,
+    "net": 70669.37,
+    "count": 126,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 23819.1
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 12247.06
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 601.77
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 3070.27
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 21995.89
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 30.17
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 8905.11
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS041",
+    "debits": 70369.55,
+    "credits": 0,
+    "net": 70369.55,
+    "count": 132,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 29896.79
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 13603.86
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 899.06
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1171.73
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 24772.65
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 25.46
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS030",
+    "debits": 68958.89,
+    "credits": 0,
+    "net": 68958.89,
+    "count": 157,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 26274.84
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 15777.47
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 669.45
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 2458.2
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 23759.2
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 19.73
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS009",
+    "debits": 65193.95,
+    "credits": 0,
+    "net": 65193.95,
+    "count": 81,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 8229.82
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 3195.18
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 2105.58
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 4126.47
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 37098.87
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 16.4
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 10421.63
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS023",
+    "debits": 62212.01,
+    "credits": -1203.75,
+    "net": 61008.26,
+    "count": 120,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 27665.25
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 12415.83
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 2346.0
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 3679.95
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 14452.52
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 448.71
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS002",
+    "debits": 57798.88,
+    "credits": 0,
+    "net": 57798.88,
+    "count": 123,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 20683.62
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 9397.66
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 3363.37
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1387.43
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 8799.68
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 9.66
+      },
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 14157.46
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS028",
+    "debits": 56703.0,
+    "credits": 0,
+    "net": 56703.0,
+    "count": 94,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 21499.96
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 9660.21
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 1270.38
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1047.99
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 23208.62
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 15.84
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS014",
+    "debits": 53242.05,
+    "credits": -1112.09,
+    "net": 52129.96,
+    "count": 104,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 24355.83
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 10293.87
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 454.95
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 491.19
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 16520.79
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 13.33
+      }
+    ]
+  },
+  {
+    "costCenter": "H630DF0010",
+    "debits": 51474.3,
+    "credits": -678.37,
+    "net": 50795.93,
+    "count": 63,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 35585.32
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 15815.63
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 73.35
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": -678.37
+      }
+    ]
+  },
+  {
+    "costCenter": "H630H00010",
+    "debits": 51213.24,
+    "credits": -738.37,
+    "net": 50474.87,
+    "count": 57,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 36247.48
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 14518.37
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 276.03
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": -567.01
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS021",
+    "debits": 51030.59,
+    "credits": 0,
+    "net": 51030.59,
+    "count": 89,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 15670.11
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 7162.36
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 799.98
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1301.7
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 26072.84
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 23.6
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BP0010",
+    "debits": 48846.58,
+    "credits": -1371.7,
+    "net": 47474.88,
+    "count": 71,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 32492.64
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 14416.29
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 260.73
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 68.82
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 595.0
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": -358.6
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS035",
+    "debits": 48260.28,
+    "credits": -105.56,
+    "net": 48154.72,
+    "count": 119,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 17159.16
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 8616.92
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 600.46
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 2839.79
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 18169.49
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 768.9
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BA0010",
+    "debits": 47825.51,
+    "credits": -274.73,
+    "net": 47550.78,
+    "count": 45,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 29166.98
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 13648.79
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 97.8
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 3099.0
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 1538.21
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS008",
+    "debits": 46495.27,
+    "credits": 0,
+    "net": 46495.27,
+    "count": 90,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 16731.85
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 9510.8
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 611.48
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1411.44
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 18210.08
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 19.62
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS031",
+    "debits": 45409.02,
+    "credits": 0,
+    "net": 45409.02,
+    "count": 92,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 11730.4
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 6293.05
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 785.62
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 3555.95
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 23044.0
+      }
+    ]
+  },
+  {
+    "costCenter": "H630HM0010",
+    "debits": 42963.34,
+    "credits": 0,
+    "net": 42963.34,
+    "count": 44,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 29371.66
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 13591.68
+      }
+    ]
+  },
+  {
+    "costCenter": "H630VA0010",
+    "debits": 36566.61,
+    "credits": 0,
+    "net": 36566.61,
+    "count": 92,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 25917.48
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 10649.13
+      }
+    ]
+  },
+  {
+    "costCenter": "H630DD0010",
+    "debits": 33177.31,
+    "credits": 0,
+    "net": 33177.31,
+    "count": 37,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 23147.24
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 9456.72
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 73.35
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 500.0
+      }
+    ]
+  },
+  {
+    "costCenter": "H630HG0010",
+    "debits": 33048.3,
+    "credits": 0,
+    "net": 33048.3,
+    "count": 49,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 18174.65
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 8219.86
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 97.8
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 6107.4
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 448.59
+      }
+    ]
+  },
+  {
+    "costCenter": "H630M00010",
+    "debits": 31592.63,
+    "credits": -372.54,
+    "net": 31220.09,
+    "count": 62,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 19283.82
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 7600.04
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 2115.0
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 277.56
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 1943.67
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BG0010",
+    "debits": 31520.93,
+    "credits": 0,
+    "net": 31520.93,
+    "count": 45,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 22060.96
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 8728.63
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 174.74
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 50.0
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 506.6
+      }
+    ]
+  },
+  {
+    "costCenter": "H630DB0010",
+    "debits": 31383.06,
+    "credits": 0,
+    "net": 31383.06,
+    "count": 40,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 22514.74
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 8868.32
+      }
+    ]
+  },
+  {
+    "costCenter": "H630HN0010",
+    "debits": 28378.18,
+    "credits": -377.73,
+    "net": 28000.45,
+    "count": 35,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 18066.4
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 7288.27
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 24.45
+      },
+      {
+        "code": "500",
+        "name": "Capital Outlay",
+        "amount": 2621.33
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JC0010",
+    "debits": 27651.28,
+    "credits": 0,
+    "net": 27651.28,
+    "count": 26,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 19797.34
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 7829.49
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 24.45
+      }
+    ]
+  },
+  {
+    "costCenter": "H630J00010",
+    "debits": 27007.79,
+    "credits": -190.0,
+    "net": 26817.79,
+    "count": 29,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 19247.64
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 7291.6
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 73.35
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 205.2
+      }
+    ]
+  },
+  {
+    "costCenter": "H630DA0010",
+    "debits": 24601.58,
+    "credits": 0,
+    "net": 24601.58,
+    "count": 24,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 17530.24
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 7071.34
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS032",
+    "debits": 21752.11,
+    "credits": 0,
+    "net": 21752.11,
+    "count": 72,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 7926.3
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 4545.86
+      },
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 486.94
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 1744.55
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 7040.51
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 7.95
+      }
+    ]
+  },
+  {
+    "costCenter": "H630AG0010",
+    "debits": 19440.06,
+    "credits": 0,
+    "net": 19440.06,
+    "count": 6,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 13609.66
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 5830.4
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB085",
+    "debits": 16919.05,
+    "credits": 0,
+    "net": 16919.05,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 16919.05
+      }
+    ]
+  },
+  {
+    "costCenter": "H630HF0010",
+    "debits": 14063.62,
+    "credits": 0,
+    "net": 14063.62,
+    "count": 12,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 9528.82
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 4534.8
+      }
+    ]
+  },
+  {
+    "costCenter": "H630F00010",
+    "debits": 8819.89,
+    "credits": 0,
+    "net": 8819.89,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 8819.89
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS016",
+    "debits": 6278.25,
+    "credits": 0,
+    "net": 6278.25,
+    "count": 13,
+    "objectBreakdown": [
+      {
+        "code": "100",
+        "name": "Salaries",
+        "amount": 3894.14
+      },
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": 2384.11
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB073",
+    "debits": 5100.38,
+    "credits": 0,
+    "net": 5100.38,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 5100.38
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB047",
+    "debits": 3677.64,
+    "credits": 0,
+    "net": 3677.64,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 3677.64
+      }
+    ]
+  },
+  {
+    "costCenter": "H630W00010",
+    "debits": 3646.94,
+    "credits": 0,
+    "net": 3646.94,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 3646.94
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB070",
+    "debits": 1182.23,
+    "credits": 0,
+    "net": 1182.23,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 1182.23
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB056",
+    "debits": 1077.27,
+    "credits": 0,
+    "net": 1077.27,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 1077.27
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS015",
+    "debits": 878.69,
+    "credits": 0,
+    "net": 878.69,
+    "count": 4,
+    "objectBreakdown": [
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 222.24
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 317.21
+      },
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": 322.66
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 16.58
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB040",
+    "debits": 807.23,
+    "credits": 0,
+    "net": 807.23,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 807.23
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB041",
+    "debits": 719.2,
+    "credits": 0,
+    "net": 719.2,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 719.2
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB046",
+    "debits": 696.63,
+    "credits": 0,
+    "net": 696.63,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 696.63
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB080",
+    "debits": 684.63,
+    "credits": 0,
+    "net": 684.63,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 684.63
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB036",
+    "debits": 631.04,
+    "credits": 0,
+    "net": 631.04,
+    "count": 4,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 631.04
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS007",
+    "debits": 627.18,
+    "credits": -123.87,
+    "net": 503.31,
+    "count": 8,
+    "objectBreakdown": [
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 249.59
+      },
+      {
+        "code": "200",
+        "name": "Employee Benefits",
+        "amount": 250.02
+      },
+      {
+        "code": "400",
+        "name": "Supplies And Materials",
+        "amount": 3.7
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB006",
+    "debits": 614.48,
+    "credits": 0,
+    "net": 614.48,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 614.48
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB020",
+    "debits": 569.04,
+    "credits": 0,
+    "net": 569.04,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 569.04
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB016",
+    "debits": 549.33,
+    "credits": 0,
+    "net": 549.33,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 549.33
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB004",
+    "debits": 517.17,
+    "credits": 0,
+    "net": 517.17,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 517.17
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB062",
+    "debits": 468.28,
+    "credits": 0,
+    "net": 468.28,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 468.28
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB028",
+    "debits": 381.59,
+    "credits": 0,
+    "net": 381.59,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 381.59
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB050",
+    "debits": 304.5,
+    "credits": 0,
+    "net": 304.5,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 304.5
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB030",
+    "debits": 300.88,
+    "credits": 0,
+    "net": 300.88,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 300.88
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB082",
+    "debits": 267.0,
+    "credits": 0,
+    "net": 267.0,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 267.0
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB074",
+    "debits": 254.94,
+    "credits": 0,
+    "net": 254.94,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 254.94
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB018",
+    "debits": 252.89,
+    "credits": 0,
+    "net": 252.89,
+    "count": 3,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 252.89
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB010",
+    "debits": 241.17,
+    "credits": 0,
+    "net": 241.17,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 241.17
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS010",
+    "debits": 240.77,
+    "credits": 0,
+    "net": 240.77,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "1500",
+        "name": "Object 1500",
+        "amount": 240.77
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB058",
+    "debits": 207.28,
+    "credits": 0,
+    "net": 207.28,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 207.28
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB012",
+    "debits": 205.04,
+    "credits": 0,
+    "net": 205.04,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 205.04
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB042",
+    "debits": 193.74,
+    "credits": 0,
+    "net": 193.74,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 193.74
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB072",
+    "debits": 178.19,
+    "credits": 0,
+    "net": 178.19,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 178.19
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB071",
+    "debits": 176.66,
+    "credits": 0,
+    "net": 176.66,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 176.66
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB032",
+    "debits": 176.47,
+    "credits": 0,
+    "net": 176.47,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 176.47
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB022",
+    "debits": 170.73,
+    "credits": 0,
+    "net": 170.73,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 170.73
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB002",
+    "debits": 170.61,
+    "credits": 0,
+    "net": 170.61,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 170.61
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB014",
+    "debits": 145.05,
+    "credits": 0,
+    "net": 145.05,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 145.05
+      }
+    ]
+  },
+  {
+    "costCenter": "H630AC0010",
+    "debits": 138.7,
+    "credits": 0,
+    "net": 138.7,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 138.7
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB048",
+    "debits": 133.01,
+    "credits": 0,
+    "net": 133.01,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 133.01
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB054",
+    "debits": 133.01,
+    "credits": 0,
+    "net": 133.01,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 133.01
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB026",
+    "debits": 129.85,
+    "credits": 0,
+    "net": 129.85,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 129.85
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB064",
+    "debits": 124.42,
+    "credits": 0,
+    "net": 124.42,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 124.42
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB044",
+    "debits": 97.46,
+    "credits": 0,
+    "net": 97.46,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 97.46
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB066",
+    "debits": 97.46,
+    "credits": 0,
+    "net": 97.46,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 97.46
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB052",
+    "debits": 93.68,
+    "credits": 0,
+    "net": 93.68,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 93.68
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB060",
+    "debits": 58.59,
+    "credits": 0,
+    "net": 58.59,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 58.59
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB038",
+    "debits": 51.76,
+    "credits": 0,
+    "net": 51.76,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 51.76
+      }
+    ]
+  },
+  {
+    "costCenter": "H630JGB078",
+    "debits": 46.84,
+    "credits": 0,
+    "net": 46.84,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "600",
+        "name": "Other Objects",
+        "amount": 46.84
+      }
+    ]
+  },
+  {
+    "costCenter": "H630000010",
+    "debits": 0,
+    "credits": -487970.46,
+    "net": -487970.46,
+    "count": 1,
+    "objectBreakdown": [
+      {
+        "code": "1300",
+        "name": "Object 1300",
+        "amount": -487970.46
+      }
+    ]
+  },
+  {
+    "costCenter": "H630BUS048",
+    "debits": 0,
+    "credits": -1706.19,
+    "net": -1706.19,
+    "count": 2,
+    "objectBreakdown": [
+      {
+        "code": "300",
+        "name": "Purchased Services",
+        "amount": -1706.19
+      }
+    ]
+  }
+]

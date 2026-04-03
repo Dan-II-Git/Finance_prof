@@ -1,0 +1,82 @@
+[
+  {
+    "code": "100",
+    "name": "Salaries",
+    "debits": 3642948.04,
+    "credits": -11332.15,
+    "net": 3631615.89,
+    "count": 1375
+  },
+  {
+    "code": "1300",
+    "name": "Object 1300",
+    "debits": 1855840.74,
+    "credits": -492653.12,
+    "net": 1363187.62,
+    "count": 5464
+  },
+  {
+    "code": "1500",
+    "name": "Object 1500",
+    "debits": 80572.24,
+    "credits": 0,
+    "net": 80572.24,
+    "count": 127
+  },
+  {
+    "code": "1600",
+    "name": "Object 1600",
+    "debits": 615876.18,
+    "credits": 0,
+    "net": 615876.18,
+    "count": 8
+  },
+  {
+    "code": "1800",
+    "name": "Object 1800",
+    "debits": 355824800.5,
+    "credits": -1792756.54,
+    "net": 354032043.96,
+    "count": 457
+  },
+  {
+    "code": "200",
+    "name": "Employee Benefits",
+    "debits": 610911.47,
+    "credits": -36966.97,
+    "net": 573944.5,
+    "count": 2078
+  },
+  {
+    "code": "300",
+    "name": "Purchased Services",
+    "debits": 3913486.59,
+    "credits": -50396.27,
+    "net": 3863090.32,
+    "count": 925
+  },
+  {
+    "code": "400",
+    "name": "Supplies And Materials",
+    "debits": 324292.57,
+    "credits": -120.28,
+    "net": 324172.29,
+    "count": 109
+  },
+  {
+    "code": "500",
+    "name": "Capital Outlay",
+    "debits": 30247.21,
+    "credits": -7239.41,
+    "net": 23007.8,
+    "count": 155
+  },
+  {
+    "code": "600",
+    "name": "Other Objects",
+    "debits": 3403357.3,
+    "credits": 0,
+    "net": 3403357.3,
+    "count": 118
+  }
+]
