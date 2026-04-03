@@ -1,0 +1,128 @@
+[
+  {
+    "code": "6100",
+    "name": "Distribution/Allocation",
+    "originalBudget": 3956807444.0,
+    "revisedBudget": 4427591822.46,
+    "actualDebits": 0,
+    "variance": 4427591822.46,
+    "pctUsed": 0.0
+  },
+  {
+    "code": "1700",
+    "name": "Fund Modifications",
+    "originalBudget": 1802178344.0,
+    "revisedBudget": 1511387570.81,
+    "actualDebits": 0,
+    "variance": 1511387570.81,
+    "pctUsed": 0.0
+  },
+  {
+    "code": "1600",
+    "name": "Debt Service",
+    "originalBudget": 1130612635.0,
+    "revisedBudget": 1128377181.06,
+    "actualDebits": 615876.18,
+    "variance": 1127761304.88,
+    "pctUsed": 0.05
+  },
+  {
+    "code": "1800",
+    "name": "Asset/Liability",
+    "originalBudget": 462925327.0,
+    "revisedBudget": 492668763.72,
+    "actualDebits": 355824800.5,
+    "variance": 136843963.22,
+    "pctUsed": 72.22
+  },
+  {
+    "code": "1200",
+    "name": "Interfund Transfers In",
+    "originalBudget": 166506417.0,
+    "revisedBudget": 374213099.53,
+    "actualDebits": 0,
+    "variance": 374213099.53,
+    "pctUsed": 0.0
+  },
+  {
+    "code": "100",
+    "name": "Salaries",
+    "originalBudget": 66730163.0,
+    "revisedBudget": 167712952.05,
+    "actualDebits": 3642948.04,
+    "variance": 164070004.01,
+    "pctUsed": 2.17
+  },
+  {
+    "code": "1300",
+    "name": "Interfund Transfers Out",
+    "originalBudget": 25308192.0,
+    "revisedBudget": 130090064.95,
+    "actualDebits": 1855840.74,
+    "variance": 128234224.21,
+    "pctUsed": 1.43
+  },
+  {
+    "code": "600",
+    "name": "Other Objects",
+    "originalBudget": 0,
+    "revisedBudget": 38407800.0,
+    "actualDebits": 3403357.3,
+    "variance": 35004442.7,
+    "pctUsed": 8.86
+  },
+  {
+    "code": "200",
+    "name": "Benefits",
+    "originalBudget": 0,
+    "revisedBudget": 11201250.0,
+    "actualDebits": 610911.47,
+    "variance": 10590338.53,
+    "pctUsed": 5.45
+  },
+  {
+    "code": "2100",
+    "name": "Accrued Liabilities",
+    "originalBudget": 0,
+    "revisedBudget": 64000.0,
+    "actualDebits": 0,
+    "variance": 64000.0,
+    "pctUsed": 0.0
+  },
+  {
+    "code": "500",
+    "name": "Capital Outlay",
+    "originalBudget": 0,
+    "revisedBudget": 3000.0,
+    "actualDebits": 30247.21,
+    "variance": -27247.21,
+    "pctUsed": 1008.24
+  },
+  {
+    "code": "300",
+    "name": "Purchased Services",
+    "originalBudget": 0,
+    "revisedBudget": 3000.0,
+    "actualDebits": 3913486.59,
+    "variance": -3910486.59,
+    "pctUsed": 130449.55
+  },
+  {
+    "code": "400",
+    "name": "Supplies",
+    "originalBudget": 0,
+    "revisedBudget": 0.0,
+    "actualDebits": 324292.57,
+    "variance": -324292.57,
+    "pctUsed": 0
+  },
+  {
+    "code": "2000",
+    "name": "Liabilities",
+    "originalBudget": 0,
+    "revisedBudget": 0.0,
+    "actualDebits": 0,
+    "variance": 0.0,
+    "pctUsed": 0
+  }
+]

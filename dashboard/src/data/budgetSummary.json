@@ -1,0 +1,25 @@
+{
+  "totalRevisedBudget": 9444478278.58,
+  "totalExpenditureBudget": 8281720504.58,
+  "totalActualDebits": 370158976.03,
+  "totalVariance": 7911561528.55,
+  "totalPctUsed": 4.47,
+  "costCenterCount": 98,
+  "fiscalYear": 2026,
+  "periodCovered": "December 2025 (Period 6)",
+  "expectedPctUsed": 50.0,
+  "budgetByType": {
+    "ORIGINAL APPROPRIATIONS": 7611068522.0,
+    "ESTIMATED REVENUE": 1160917006.0,
+    "Carryforward Special Items": 401893629.86,
+    "TRANSFER OF APPROPRIATIONS": -203503583.0,
+    "TRANSFER OF SALARY/FRINGE": 203503583.0,
+    "BUDGET ADJUSTMENTS": 143633766.0,
+    "ALLOCATIONS-TRSFRS FR EMPL BEN": 83530783.0,
+    "SUPPLEMENTAL APPROPRIATIONS": 70426239.0,
+    "INTER-AGENCY TRANSFER": -52058423.0,
+    "Carryforward Gen Fund": 23225987.72,
+    "2% APPROPRIATION BUDGET": 1840768.0,
+    "GM Budget Doc Type": -0.0
+  }
+}
