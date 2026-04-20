@@ -8,11 +8,13 @@ import TransactionTable from './components/TransactionTable';
 import ChartOfAccounts from './components/ChartOfAccounts';
 import Subledger from './components/Subledger';
 import BudgetVsActual from './components/BudgetVsActual';
+import LongitudinalApp from './components/longitudinal/LongitudinalApp';
 
 export default function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="/longitudinal" element={<LongitudinalApp />} />
         <Route element={<Layout />}>
           <Route index element={<SpendingOverview />} />
           <Route path="budget" element={<BudgetVsActual />} />

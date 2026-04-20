@@ -210,6 +210,34 @@ def process_budget():
     for r in rows:
         type_totals[r[9]] += float(r[17] or 0)
 
+    # Determine period range from summaryByPeriod
+    try:
+        with open(f"{DATA_DIR}/summaryByPeriod.json") as f:
+            periods = json.load(f)
+        dates = sorted([p['date'] for p in periods if p.get('date')])
+        first_date = dates[0] if dates else ''
+        last_date = dates[-1] if dates else ''
+        # Posting periods in fiscal year: July = Period 1, August = Period 2, ...
+        def posting_period(date_str):
+            if not date_str:
+                return 0
+            month = int(date_str.split('-')[1])
+            # FY starts in July
+            return ((month - 7) % 12) + 1
+        first_p = posting_period(first_date)
+        last_p = posting_period(last_date)
+        # Month names in short form
+        from datetime import datetime as _dt
+        def month_name(date_str):
+            if not date_str:
+                return ''
+            return _dt.strptime(date_str, '%Y-%m-%d').strftime('%b %Y')
+        period_desc = f'{month_name(first_date)} - {month_name(last_date)} (Periods {first_p}-{last_p})'
+        expected_pct = (last_p / 12.0) * 100 if last_p else 50.0
+    except Exception:
+        period_desc = 'Full YTD'
+        expected_pct = 50.0
+
     budget_summary = {
         'totalRevisedBudget': round(total_revised, 2),
         'totalExpenditureBudget': round(total_exp_budget, 2),
@@ -218,8 +246,8 @@ def process_budget():
         'totalPctUsed': round(total_pct, 2),
         'costCenterCount': len(budget_cc_list),
         'fiscalYear': 2026,
-        'periodCovered': 'December 2025 (Period 6)',
-        'expectedPctUsed': 50.0,
+        'periodCovered': period_desc,
+        'expectedPctUsed': round(expected_pct, 1),
         'budgetByType': {k: round(v, 2) for k, v in sorted(type_totals.items(), key=lambda x: -abs(x[1]))},
     }
 

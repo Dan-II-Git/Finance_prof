@@ -50,7 +50,7 @@ export default function SpendingOverview() {
     <div>
       <div className="page-header">
         <h2>Spending Overview</h2>
-        <p>Expenditure breakdown by object code and functional area — December 2025</p>
+        <p>Expenditure breakdown by object code and functional area — FY 2026 YTD (Jul 2025 – Apr 2026)</p>
       </div>
 
       <div className="stats-grid">

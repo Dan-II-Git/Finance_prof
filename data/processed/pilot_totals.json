@@ -1,0 +1,282 @@
+[
+  {
+    "district": "Abbeville 60",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "expenditure",
+    "total": 63459779.0,
+    "total_source_cell": "Expenditures!C144"
+  },
+  {
+    "district": "Abbeville 60",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "expenditure",
+    "total": 58075216.0,
+    "total_source_cell": "Expenditures!C144"
+  },
+  {
+    "district": "Abbeville 60",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "expenditure",
+    "total": 80893372.0,
+    "total_source_cell": "Expenditures!C144"
+  },
+  {
+    "district": "Abbeville 60",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "expenditure",
+    "total": 60197423.0,
+    "total_source_cell": "Expenditures!C144"
+  },
+  {
+    "district": "Abbeville 60",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "revenue",
+    "total": 70576055.0,
+    "total_source_cell": "Revenues!C273"
+  },
+  {
+    "district": "Abbeville 60",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "revenue",
+    "total": 51957954.0,
+    "total_source_cell": "Revenues!C273"
+  },
+  {
+    "district": "Abbeville 60",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "revenue",
+    "total": 87088201.0,
+    "total_source_cell": "Revenues!C273"
+  },
+  {
+    "district": "Abbeville 60",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "revenue",
+    "total": 56935908.0,
+    "total_source_cell": "Revenues!C273"
+  },
+  {
+    "district": "Charleston 01",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "expenditure",
+    "total": 1097440763.0,
+    "total_source_cell": "Expenditures!AB144"
+  },
+  {
+    "district": "Charleston 01",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "expenditure",
+    "total": 1214541221.0,
+    "total_source_cell": "Expenditures!AB144"
+  },
+  {
+    "district": "Charleston 01",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "expenditure",
+    "total": 1597677758.0,
+    "total_source_cell": "Expenditures!AB144"
+  },
+  {
+    "district": "Charleston 01",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "expenditure",
+    "total": 94218561.0,
+    "total_source_cell": "Expenditures!AB144"
+  },
+  {
+    "district": "Charleston 01",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "revenue",
+    "total": 1217546608.0,
+    "total_source_cell": "Revenues!AB273"
+  },
+  {
+    "district": "Charleston 01",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "revenue",
+    "total": 1357834821.0,
+    "total_source_cell": "Revenues!AB273"
+  },
+  {
+    "district": "Charleston 01",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "revenue",
+    "total": 1702716695.0,
+    "total_source_cell": "Revenues!AB273"
+  },
+  {
+    "district": "Charleston 01",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "revenue",
+    "total": 41605188.0,
+    "total_source_cell": "Revenues!AB273"
+  },
+  {
+    "district": "Greenville 01",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "expenditure",
+    "total": 1375944996.0,
+    "total_source_cell": "Expenditures!BC144"
+  },
+  {
+    "district": "Greenville 01",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "expenditure",
+    "total": 1440137706.0,
+    "total_source_cell": "Expenditures!BC144"
+  },
+  {
+    "district": "Greenville 01",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "expenditure",
+    "total": 1894779198.0,
+    "total_source_cell": "Expenditures!BC144"
+  },
+  {
+    "district": "Greenville 01",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "expenditure",
+    "total": 1666046760.0,
+    "total_source_cell": "Expenditures!BC144"
+  },
+  {
+    "district": "Greenville 01",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "revenue",
+    "total": 1455497849.0,
+    "total_source_cell": "Revenues!BC273"
+  },
+  {
+    "district": "Greenville 01",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "revenue",
+    "total": 1561488985.0,
+    "total_source_cell": "Revenues!BC273"
+  },
+  {
+    "district": "Greenville 01",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "revenue",
+    "total": 1978874390.0,
+    "total_source_cell": "Revenues!BC273"
+  },
+  {
+    "district": "Greenville 01",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "revenue",
+    "total": 1674454523.0,
+    "total_source_cell": "Revenues!BC273"
+  },
+  {
+    "district": "Richland 01",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "expenditure",
+    "total": 560302070.0,
+    "total_source_cell": "Expenditures!CI144"
+  },
+  {
+    "district": "Richland 01",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "expenditure",
+    "total": 596000806.0,
+    "total_source_cell": "Expenditures!CI144"
+  },
+  {
+    "district": "Richland 01",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "expenditure",
+    "total": 599932364.0,
+    "total_source_cell": "Expenditures!CI144"
+  },
+  {
+    "district": "Richland 01",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "expenditure",
+    "total": 2460701.0,
+    "total_source_cell": "Expenditures!CI144"
+  },
+  {
+    "district": "Richland 01",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "revenue",
+    "total": 558560207.0,
+    "total_source_cell": "Revenues!CI273"
+  },
+  {
+    "district": "Richland 01",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "revenue",
+    "total": 602191320.0,
+    "total_source_cell": "Revenues!CI273"
+  },
+  {
+    "district": "Richland 01",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "revenue",
+    "total": 621727053.0,
+    "total_source_cell": "Revenues!CI273"
+  },
+  {
+    "district": "Richland 01",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "revenue",
+    "total": 195191.0,
+    "total_source_cell": "Revenues!CI273"
+  },
+  {
+    "district": "SC Public Charter School District",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "expenditure",
+    "total": 413447051.0,
+    "total_source_cell": "Expenditures!DC144"
+  },
+  {
+    "district": "SC Public Charter School District",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "expenditure",
+    "total": 266391643.0,
+    "total_source_cell": "Expenditures!DC144"
+  },
+  {
+    "district": "SC Public Charter School District",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "expenditure",
+    "total": 338195033.0,
+    "total_source_cell": "Expenditures!DC144"
+  },
+  {
+    "district": "SC Public Charter School District",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "expenditure",
+    "total": 317264786.0,
+    "total_source_cell": "Expenditures!DC144"
+  },
+  {
+    "district": "SC Public Charter School District",
+    "fiscal_year": "FY2021-22",
+    "statement_type": "revenue",
+    "total": 420940929.0,
+    "total_source_cell": "Revenues!DC273"
+  },
+  {
+    "district": "SC Public Charter School District",
+    "fiscal_year": "FY2022-23",
+    "statement_type": "revenue",
+    "total": 265359452.0,
+    "total_source_cell": "Revenues!DC273"
+  },
+  {
+    "district": "SC Public Charter School District",
+    "fiscal_year": "FY2023-24",
+    "statement_type": "revenue",
+    "total": 352872084.0,
+    "total_source_cell": "Revenues!DC273"
+  },
+  {
+    "district": "SC Public Charter School District",
+    "fiscal_year": "FY2024-25",
+    "statement_type": "revenue",
+    "total": 88695957.0,
+    "total_source_cell": "Revenues!DC273"
+  }
+]

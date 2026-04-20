@@ -1,0 +1,97 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SCDE District Longitudinal Financial Record",
+  "description": "Canonical long-format schema for district-level revenue and expenditure records extracted from SCDE annual Statement-of-Revenues / Statement-of-Expenditures workbooks (FY2021-22 through FY2024-25). One row = one (district, fiscal_year, statement_type, code) observation.",
+  "type": "object",
+  "required": [
+    "district",
+    "fiscal_year",
+    "statement_type",
+    "code",
+    "code_description",
+    "amount",
+    "source_file",
+    "source_sheet",
+    "source_cell"
+  ],
+  "properties": {
+    "district": {
+      "type": "string",
+      "description": "District display name taken verbatim from row 3 of the source workbook (e.g., 'Greenville 01', 'SC Public Charter School District'). Whitespace is stripped but casing is preserved."
+    },
+    "fiscal_year": {
+      "type": "string",
+      "pattern": "^FY20[0-9]{2}-[0-9]{2}$",
+      "description": "Fiscal year label of form FYYYYY-YY matching the source filename (e.g., 'FY2024-25')."
+    },
+    "statement_type": {
+      "type": "string",
+      "enum": ["revenue", "expenditure"],
+      "description": "Which SCDE statement the row originated from."
+    },
+    "code": {
+      "type": "string",
+      "description": "Primary row code from column A of the source sheet. For subtotal rows the source uses '****' (revenue) or '***' (expenditure); those sentinel rows are excluded from the main dataset and surfaced separately in pilot_totals.json."
+    },
+    "code_description": {
+      "type": "string",
+      "description": "Row description from column B of the source sheet. Verbatim, whitespace stripped."
+    },
+    "object_code": {
+      "type": ["string", "null"],
+      "description": "Object (expenditure natural-class) code, when derivable from the row. The FY21-FY25 SCDE Statements used here are function-summary reports, so object_code is null for every row. The field is retained for forward compatibility with detail-transaction extracts (e.g., 'Detail Transaction Report SCDE YTD 4-16-26.xlsx')."
+    },
+    "function_code": {
+      "type": ["string", "null"],
+      "description": "Expenditure function code. For expenditure rows this equals `code`. Null for revenue rows."
+    },
+    "revenue_source": {
+      "type": ["string", "null"],
+      "description": "Revenue source code. For revenue rows this equals `code`. Null for expenditure rows."
+    },
+    "cost_center": {
+      "type": ["string", "null"],
+      "description": "Cost center identifier. Always null from these annual Statements workbooks (they report district-aggregate totals, not cost-center-level detail). Cost-center breakdown must be sourced elsewhere (see docs/discovery/requirements.md open item)."
+    },
+    "amount": {
+      "type": ["number", "null"],
+      "description": "Numeric amount from the cell at (row, district-column). Blank cells are null (zero has accounting meaning in these reports). Values are stored as-is in dollars (whole-dollar integers in source)."
+    },
+    "source_file": {
+      "type": "string",
+      "description": "Relative path to the source workbook (POSIX form)."
+    },
+    "source_sheet": {
+      "type": "string",
+      "description": "Sheet name within the source workbook ('Revenues' or 'Expenditures')."
+    },
+    "source_cell": {
+      "type": "string",
+      "pattern": "^[A-Za-z]+![A-Z]+[0-9]+$",
+      "description": "Excel-style A1 reference including the sheet name, e.g., 'Revenues!D15'. Allows any auditor to open the source workbook and verify the value."
+    }
+  },
+  "additionalProperties": false,
+
+  "column_drift": {
+    "description": "Row-3 header diff across all four FY workbooks for both statement types. All eight workbooks had 113 columns with 111 non-null district headers in identical alphabetical order. No districts were added, removed, or renamed between FY2021-22 and FY2024-25 for either Revenue or Expenditure statements.",
+    "revenue": {
+      "baseline_fy": "FY2024-25",
+      "baseline_header_count": 111,
+      "added_by_year": {"FY2021-22": [], "FY2022-23": [], "FY2023-24": [], "FY2024-25": []},
+      "removed_by_year": {"FY2021-22": [], "FY2022-23": [], "FY2023-24": [], "FY2024-25": []}
+    },
+    "expenditure": {
+      "baseline_fy": "FY2024-25",
+      "baseline_header_count": 111,
+      "added_by_year": {"FY2021-22": [], "FY2022-23": [], "FY2023-24": [], "FY2024-25": []},
+      "removed_by_year": {"FY2021-22": [], "FY2022-23": [], "FY2023-24": [], "FY2024-25": []}
+    }
+  },
+
+  "notes": [
+    "Codes with sentinel '****' (revenue) or '***' (expenditure) in column A are subtotal / total rows. They are excluded from the long-format emission to avoid double-counting and are instead summarized in pilot_totals.json.",
+    "Amounts are reported as whole dollars in the source; no currency conversion applied.",
+    "Pilot districts (phase-1 scope): Greenville 01, Charleston 01, Richland 01, Abbeville 60, SC Public Charter School District. --districts flag controls emission scope."
+  ]
+}

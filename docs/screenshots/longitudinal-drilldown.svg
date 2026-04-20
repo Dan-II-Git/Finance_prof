@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440">
+  <title>SCDE Longitudinal — Greenville 01 Line-item Drilldown (top 10 by dollar impact)</title>
+  <desc>Phase 5 Longitudinal dashboard drilldown table capture. Captured 2026-04-19.</desc>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <foreignObject x="0" y="0" width="1100" height="440">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: Poppins, Segoe UI, system-ui, sans-serif; color:#2F3D4C; font-size:14px;">
+      <div style="padding:16px;background:#fff;border:1px solid #CBD5E0;border-radius:8px;box-shadow:0 4px 8px rgba(47,61,76,0.08);">
+        <h3 style="margin:0 0 4px 0; font-size:22px; font-weight:700;">Line-item drilldown</h3>
+        <div style="font-size:12px; color:#43718B; margin-bottom:10px;">Greenville 01 — expenditure — projected FY2025-26 with 80% confidence band. Top 10 by projected dollar impact.</div>
+        <table style="width:100%;border-collapse:collapse;font-size:13px;">
+          <thead>
+            <tr style="border-bottom:2px solid #7E8C9E; color:#43718B; text-transform:uppercase; font-size:11px; letter-spacing:0.5px;">
+              <th style="text-align:left;padding:8px 10px;">Description</th>
+              <th style="text-align:right;padding:8px 10px;">Latest FY actual</th>
+              <th style="text-align:right;padding:8px 10px;">FY25-26 projected</th>
+              <th style="text-align:left;padding:8px 10px;">Flag</th>
+            </tr>
+          </thead>
+          <tbody style="font-family: 'JetBrains Mono', Consolas, Menlo, monospace;">
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Transfer to School Building Fund</td><td style="text-align:right;padding:8px 10px;">$188.6M</td><td style="text-align:right;padding:8px 10px;">$187.8M<div style="font-size:11px;color:#43718B;">($167.2M – $211.1M)</div></td><td></td></tr>
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Facilities Acquisition and Construction</td><td style="text-align:right;padding:8px 10px;">$150.7M</td><td style="text-align:right;padding:8px 10px;">$182.5M<div style="font-size:11px;color:#43718B;">($166.0M – $199.0M)</div></td><td></td></tr>
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Elementary Programs</td><td style="text-align:right;padding:8px 10px;">$152.7M</td><td style="text-align:right;padding:8px 10px;">$158.3M<div style="font-size:11px;color:#43718B;">($155.3M – $161.2M)</div></td><td></td></tr>
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Payment to Refunded Debt Escrow Agent</td><td style="text-align:right;padding:8px 10px;">$0</td><td style="text-align:right;padding:8px 10px;">$143.5M<div style="font-size:11px;color:#43718B;">(-$34.0M – $321.0M)</div></td><td></td></tr>
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">High School Programs</td><td style="text-align:right;padding:8px 10px;">$115.7M</td><td style="text-align:right;padding:8px 10px;">$122.4M<div style="font-size:11px;color:#43718B;">($120.6M – $124.2M)</div></td><td></td></tr>
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Primary Programs</td><td style="text-align:right;padding:8px 10px;">$118.8M</td><td style="text-align:right;padding:8px 10px;">$117.4M<div style="font-size:11px;color:#43718B;">($110.9M – $123.9M)</div></td><td></td></tr>
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Operation and Maintenance of Plant</td><td style="text-align:right;padding:8px 10px;">$93.8M</td><td style="text-align:right;padding:8px 10px;">$100.3M<div style="font-size:11px;color:#43718B;">($99.3M – $101.4M)</div></td><td></td></tr>
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Transfer to General Fund (EXCLUDE Indirect Cost)</td><td style="text-align:right;padding:8px 10px;">$69.0M</td><td style="text-align:right;padding:8px 10px;">$92.7M<div style="font-size:11px;color:#43718B;">($80.5M – $104.9M)</div></td><td></td></tr>
+            <tr style="border-bottom:1px solid #CBD5E0;"><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Debt Services</td><td style="text-align:right;padding:8px 10px;">$93.0M</td><td style="text-align:right;padding:8px 10px;">$90.8M<div style="font-size:11px;color:#43718B;">($78.3M – $105.4M)</div></td><td></td></tr>
+            <tr><td style="padding:8px 10px;font-family:Poppins,sans-serif;font-weight:500;">Transfer to Debt Service Fund</td><td style="text-align:right;padding:8px 10px;">$72.0M</td><td style="text-align:right;padding:8px 10px;">$81.6M<div style="font-size:11px;color:#43718B;">($73.4M – $89.8M)</div></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </foreignObject>
+</svg>

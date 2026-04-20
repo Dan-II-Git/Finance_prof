@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { AreaChart, Area, XAxis, YAxis, Tooltip, ResponsiveContainer, BarChart, Bar, CartesianGrid } from 'recharts';
 import summaryByPeriod from '../data/summaryByPeriod.json';
-import transactions from '../data/transactions.json';
+import { useTransactions } from '../data/useTransactions';
 import { chartColors, formatCurrency, formatCurrencyFull } from '../theme';
 
 const OBJECT_LABELS = {
@@ -32,6 +32,7 @@ const CustomTooltip = ({ active, payload, label }) => {
 };
 
 export default function TrendAnalysis() {
+  const { transactions } = useTransactions();
   const [category, setCategory] = useState('all');
 
   const filteredTrend = useMemo(() => {
@@ -58,7 +59,7 @@ export default function TrendAnalysis() {
         net: vals.debits + vals.credits,
         count: vals.count,
       }));
-  }, [category]);
+  }, [category, transactions]);
 
   const cumulativeData = useMemo(() => {
     let cum = 0;
@@ -72,7 +73,7 @@ export default function TrendAnalysis() {
     <div>
       <div className="page-header">
         <h2>Trend Analysis</h2>
-        <p>Daily spending patterns across December 2025</p>
+        <p>Daily spending patterns across FY 2026 YTD (Jul 2025 – Apr 2026)</p>
       </div>
 
       <div className="stats-grid">

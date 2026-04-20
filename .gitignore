@@ -3,3 +3,35 @@ dist/
 .claude/
 *.zip
 ~$*
+
+# Build / coverage
+dashboard/dist/
+dashboard/coverage/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local env
+.env
+.env.local
+
+# Raw xlsx at repo root (source data already captured under Auditing/Statements/)
+/Revenue FY*.xlsx
+/Expenditure FY*.xlsx
+
+# Not-in-scope large binaries (leave out of public repo; include only what docs reference)
+/Accounting Primer.zip
+/SCEIS Extracts/
+/4-3 FMEDDW.xlsx
+/Detail Transaction Report*.xlsx
+/Agency Master Data.XLSX
+/SC_Accounting_Codes_FY2526.xlsx

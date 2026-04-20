@@ -1,11 +1,12 @@
 import { useState, useMemo } from 'react';
-import transactions from '../data/transactions.json';
+import { useTransactions } from '../data/useTransactions';
 import docTypes from '../data/docTypes.json';
 import { formatCurrencyFull } from '../theme';
 
 const PAGE_SIZE = 50;
 
 export default function TransactionTable() {
+  const { transactions, loading } = useTransactions();
   const [search, setSearch] = useState('');
   const [docTypeFilter, setDocTypeFilter] = useState('all');
   const [costCenterFilter, setCostCenterFilter] = useState('all');
@@ -78,6 +79,21 @@ export default function TransactionTable() {
     if (sortField !== field) return '';
     return sortDir === 'asc' ? ' \u2191' : ' \u2193';
   };
+
+  if (loading) {
+    return (
+      <div>
+        <div className="page-header">
+          <h2>Transaction Detail</h2>
+          <p>Loading transactions…</p>
+        </div>
+        <div className="card" style={{ textAlign: 'center', padding: '60px 24px', color: '#5A6B7D' }}>
+          <div style={{ fontSize: 16, fontWeight: 500 }}>Loading transaction data…</div>
+          <div style={{ fontSize: 13, marginTop: 8 }}>531,004 transactions</div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div>

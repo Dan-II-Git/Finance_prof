@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell } from 'recharts';
-import transactions from '../data/transactions.json';
+import { useTransactions } from '../data/useTransactions';
 import coaCombinations from '../data/coaCombinations.json';
 import chartOfAccounts from '../data/chartOfAccounts.json';
 import { chartColors, formatCurrency, formatCurrencyFull, colors } from '../theme';
@@ -32,8 +32,9 @@ chartOfAccounts.forEach(a => {
   };
 });
 
-// Get sorted list of cost centers with names
-const costCenterList = [...new Set(transactions.map(t => t.costCenter))]
+// Get sorted list of cost centers with names (derived from coaCombinations,
+// which has all cost centers that have any transaction activity)
+const costCenterList = [...new Set(coaCombinations.map(c => c.costCenter))]
   .filter(Boolean)
   .map(cc => ({ code: cc, name: ccNameMap[cc] || cc }))
   .sort((a, b) => a.name.localeCompare(b.name));
@@ -50,6 +51,7 @@ const CustomTooltip = ({ active, payload }) => {
 };
 
 export default function Subledger() {
+  const { transactions, loading } = useTransactions();
   const [selectedCC, setSelectedCC] = useState('');
   const [txSearch, setTxSearch] = useState('');
   const [txSortField, setTxSortField] = useState('postingDate');
@@ -62,7 +64,7 @@ export default function Subledger() {
   const ccTransactions = useMemo(() => {
     if (!selectedCC) return [];
     return transactions.filter(t => t.costCenter === selectedCC);
-  }, [selectedCC]);
+  }, [selectedCC, transactions]);
 
   // Summary: aggregate by GL account
   const glSummary = useMemo(() => {

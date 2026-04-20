@@ -163,7 +163,7 @@ export default function BudgetVsActual() {
         <div className="stat-card">
           <div className="label">Actual Spending</div>
           <div className="value">{formatCurrency(budgetSummary.totalActualDebits)}</div>
-          <div className="subtext">Through Dec 2025</div>
+          <div className="subtext">{budgetSummary.periodCovered}</div>
         </div>
         <div className="stat-card">
           <div className="label">Remaining Budget</div>

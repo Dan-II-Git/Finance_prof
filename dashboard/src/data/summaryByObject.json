@@ -2,81 +2,113 @@
   {
     "code": "100",
     "name": "Salaries",
-    "debits": 3642948.04,
-    "credits": -11332.15,
-    "net": 3631615.89,
-    "count": 1375
+    "debits": 65518655.19,
+    "credits": -2337148.32,
+    "net": 63181506.87,
+    "count": 22052
   },
   {
     "code": "1300",
     "name": "Object 1300",
-    "debits": 1855840.74,
-    "credits": -492653.12,
-    "net": 1363187.62,
-    "count": 5464
+    "debits": 31134715.71,
+    "credits": -2444212.55,
+    "net": 28690503.16,
+    "count": 91612
   },
   {
     "code": "1500",
     "name": "Object 1500",
-    "debits": 80572.24,
+    "debits": 932064.6,
     "credits": 0,
-    "net": 80572.24,
-    "count": 127
+    "net": 932064.6,
+    "count": 1120
   },
   {
     "code": "1600",
     "name": "Object 1600",
-    "debits": 615876.18,
-    "credits": 0,
-    "net": 615876.18,
-    "count": 8
+    "debits": 802201016.23,
+    "credits": -1345500.0,
+    "net": 800855516.23,
+    "count": 3965
+  },
+  {
+    "code": "1700",
+    "name": "Object 1700",
+    "debits": 923467108.59,
+    "credits": -20349474.48,
+    "net": 903117634.11,
+    "count": 28710
   },
   {
     "code": "1800",
     "name": "Object 1800",
-    "debits": 355824800.5,
-    "credits": -1792756.54,
-    "net": 354032043.96,
-    "count": 457
+    "debits": 3284158371.33,
+    "credits": -10540453.84,
+    "net": 3273617917.49,
+    "count": 3835
   },
   {
     "code": "200",
     "name": "Employee Benefits",
-    "debits": 610911.47,
-    "credits": -36966.97,
-    "net": 573944.5,
-    "count": 2078
+    "debits": 98347340.37,
+    "credits": -19142508.0,
+    "net": 79204832.37,
+    "count": 34429
+  },
+  {
+    "code": "2100",
+    "name": "Object 2100",
+    "debits": 594803.62,
+    "credits": -38724.26,
+    "net": 556079.36,
+    "count": 320
   },
   {
     "code": "300",
     "name": "Purchased Services",
-    "debits": 3913486.59,
-    "credits": -50396.27,
-    "net": 3863090.32,
-    "count": 925
+    "debits": 409900383.43,
+    "credits": -236654185.88,
+    "net": 173246197.55,
+    "count": 12327
   },
   {
     "code": "400",
     "name": "Supplies And Materials",
-    "debits": 324292.57,
-    "credits": -120.28,
-    "net": 324172.29,
-    "count": 109
+    "debits": 12027428.03,
+    "credits": -832554.83,
+    "net": 11194873.2,
+    "count": 1112
   },
   {
     "code": "500",
     "name": "Capital Outlay",
-    "debits": 30247.21,
-    "credits": -7239.41,
-    "net": 23007.8,
-    "count": 155
+    "debits": 1652790.3,
+    "credits": -146022.63,
+    "net": 1506767.67,
+    "count": 5517
   },
   {
     "code": "600",
     "name": "Other Objects",
-    "debits": 3403357.3,
+    "debits": 65743146.76,
+    "credits": -17822476.96,
+    "net": 47920669.8,
+    "count": 1311
+  },
+  {
+    "code": "700",
+    "name": "Transfers",
+    "debits": 4800847.03,
+    "credits": -590817.35,
+    "net": 4210029.68,
+    "count": 10
+  },
+  {
+    "code": "800",
+    "name": "Object 800",
+    "debits": 4699835.21,
     "credits": 0,
-    "net": 3403357.3,
-    "count": 118
+    "net": 4699835.21,
+    "count": 3
   }
 ]

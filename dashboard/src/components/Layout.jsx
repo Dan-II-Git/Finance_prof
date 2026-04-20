@@ -1,8 +1,9 @@
 import { NavLink, Outlet } from 'react-router-dom';
-import { BarChart3, Building2, ArrowLeftRight, TrendingUp, Table2, BookOpen, Layers, Target } from 'lucide-react';
+import { BarChart3, Building2, ArrowLeftRight, TrendingUp, Table2, BookOpen, Layers, Target, LineChart } from 'lucide-react';
 
 const navItems = [
   { to: '/', icon: BarChart3, label: 'Spending Overview' },
+  { to: '/longitudinal', icon: LineChart, label: 'Longitudinal' },
   { to: '/budget', icon: Target, label: 'Budget vs Actual' },
   { to: '/cost-centers', icon: Building2, label: 'Cost Centers' },
   { to: '/revenue-expenditure', icon: ArrowLeftRight, label: 'Revenue vs Expenditure' },

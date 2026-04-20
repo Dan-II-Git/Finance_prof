@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from 'recharts';
 import summaryByCostCenter from '../data/summaryByCostCenter.json';
-import transactions from '../data/transactions.json';
+import { useTransactions } from '../data/useTransactions';
 import { chartColors, formatCurrency, formatCurrencyFull } from '../theme';
 
 const OBJECT_LABELS = {
@@ -22,6 +22,7 @@ const CustomTooltip = ({ active, payload }) => {
 };
 
 export default function CostCenterDetail() {
+  const { transactions } = useTransactions();
   const [selected, setSelected] = useState(summaryByCostCenter[0]?.costCenter || '');
   const [page, setPage] = useState(0);
   const pageSize = 25;
@@ -41,7 +42,7 @@ export default function CostCenterDetail() {
 
   const ccTransactions = useMemo(() =>
     transactions.filter(t => t.costCenter === selected && t.accountType === 'Expenditure'),
-    [selected]
+    [selected, transactions]
   );
 
   const pagedTx = ccTransactions.slice(page * pageSize, (page + 1) * pageSize);

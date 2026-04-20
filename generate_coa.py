@@ -18,6 +18,7 @@ from datetime import datetime
 
 BASE = "."
 TRANSACTION_FILE = f"{BASE}/Detail Transaction Report.xlsx"
+YTD_TRANSACTION_FILE = f"{BASE}/Detail Transaction Report SCDE YTD 4-16-26.xlsx"
 CODES_FILE = f"{BASE}/SC_Accounting_Codes_FY2526.xlsx"
 AGENCY_FILE = f"{BASE}/Agency Master Data.XLSX"
 OUTPUT_XLSX = f"{BASE}/Chart of Accounts.xlsx"
@@ -116,37 +117,80 @@ def derive_account_name(gl_str, obj_cat_name, account_type):
     return account_type
 
 
-def load_transactions(object_codes):
-    """Load transactions and aggregate by GL and by GL+CC+FA."""
-    wb = openpyxl.load_workbook(TRANSACTION_FILE, read_only=True)
-    ws = wb["Detail GL Transaction Report"]
+def _process_row(row, gl_agg, combo_agg, seen):
+    """Process a single Excel row with dedup. Returns True if added."""
+    if row[0] is None:
+        return False
+    gl = str(row[16]) if row[16] else ""
+    cc = str(row[2]) if row[2] else ""
+    fa = str(row[6]) if row[6] else ""
+    amount = float(row[19]) if row[19] not in (None, "") else 0.0
+    dc = str(row[18]) if row[18] else ""
+    doc_num = str(row[12]) if row[12] else ""
+    doc_item = str(row[13]) if row[13] else ""
 
+    if not gl:
+        return False
+
+    # Normalize posting date for dedup key
+    from datetime import datetime as _dt
+    posting_date = row[10]
+    if isinstance(posting_date, _dt):
+        date_key = posting_date.strftime("%Y-%m-%d")
+    elif isinstance(posting_date, str) and posting_date.strip():
+        try:
+            date_key = _dt.strptime(posting_date.strip(), "%m/%d/%Y").strftime("%Y-%m-%d")
+        except ValueError:
+            date_key = posting_date
+    else:
+        date_key = ""
+
+    key = (doc_num, doc_item, gl, date_key, round(amount, 2), dc)
+    if key in seen:
+        return False
+    seen.add(key)
+
+    gl_agg[gl]["count"] += 1
+    combo_agg[(gl, cc, fa)]["count"] += 1
+
+    if dc == "S":
+        gl_agg[gl]["debits"] += amount
+        combo_agg[(gl, cc, fa)]["debits"] += amount
+    else:
+        gl_agg[gl]["credits"] += amount
+        combo_agg[(gl, cc, fa)]["credits"] += amount
+    return True
+
+
+def load_transactions(object_codes):
+    """Load transactions from YTD file + original, dedupe, aggregate."""
     gl_agg = defaultdict(lambda: {"count": 0, "debits": 0.0, "credits": 0.0})
     combo_agg = defaultdict(lambda: {"count": 0, "debits": 0.0, "credits": 0.0})
+    seen = set()
 
-    for row in ws.iter_rows(min_row=2, values_only=True):
-        if row[0] is None:
-            continue
-        gl = str(row[16]) if row[16] else ""
-        cc = str(row[2]) if row[2] else ""
-        fa = str(row[6]) if row[6] else ""
-        amount = float(row[19]) if row[19] else 0.0
-        dc = str(row[18])
-
-        if not gl:
-            continue
-
-        gl_agg[gl]["count"] += 1
-        combo_agg[(gl, cc, fa)]["count"] += 1
-
-        if dc == "S":
-            gl_agg[gl]["debits"] += amount
-            combo_agg[(gl, cc, fa)]["debits"] += amount
-        else:
-            gl_agg[gl]["credits"] += amount
-            combo_agg[(gl, cc, fa)]["credits"] += amount
-
+    # YTD workbook: 10 monthly tabs
+    print("  Loading YTD workbook (Jul 2025 - Apr 2026)...")
+    wb = openpyxl.load_workbook(YTD_TRANSACTION_FILE, read_only=True)
+    for sheet_name in wb.sheetnames:
+        ws = wb[sheet_name]
+        n = 0
+        for row in ws.iter_rows(min_row=2, values_only=True):
+            if _process_row(row, gl_agg, combo_agg, seen):
+                n += 1
+        print(f"    {sheet_name}: {n} rows")
     wb.close()
+
+    # Original Dec file (dedupe against YTD)
+    print("  Loading original Dec file and deduping...")
+    wb = openpyxl.load_workbook(TRANSACTION_FILE, read_only=True)
+    ws = wb["Detail GL Transaction Report"]
+    added = 0
+    for row in ws.iter_rows(min_row=2, values_only=True):
+        if _process_row(row, gl_agg, combo_agg, seen):
+            added += 1
+    print(f"    Added {added} new (rest were duplicates)")
+    wb.close()
+
     return gl_agg, combo_agg
 
 

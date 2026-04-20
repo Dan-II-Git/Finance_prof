@@ -1,429 +1,1598 @@
 [
   {
     "functionalArea": "H630X2034",
-    "debits": 315055088.14,
-    "credits": -1792756.54,
-    "net": 313262331.6,
-    "count": 227
-  },
-  {
-    "functionalArea": "H630_0004",
-    "debits": 29293016.83,
-    "credits": 0,
-    "net": 29293016.83,
-    "count": 81
-  },
-  {
-    "functionalArea": "H630_0036",
-    "debits": 14017944.22,
-    "credits": -74135.86,
-    "net": 13943808.36,
-    "count": 6659
+    "debits": 2853816351.24,
+    "credits": -10084603.84,
+    "net": 2843731747.4,
+    "count": 1876
   },
   {
     "functionalArea": "H630_0219",
-    "debits": 3308328.11,
+    "debits": 836773176.38,
+    "credits": -18585557.84,
+    "net": 818187618.54,
+    "count": 26700
+  },
+  {
+    "functionalArea": "H630_0209",
+    "debits": 578119825.7,
     "credits": 0,
-    "net": 3308328.11,
+    "net": 578119825.7,
+    "count": 702
+  },
+  {
+    "functionalArea": "H630_0004",
+    "debits": 245052489.58,
+    "credits": -455850.0,
+    "net": 244596639.58,
+    "count": 790
+  },
+  {
+    "functionalArea": "H630X0060",
+    "debits": 170885476.5,
+    "credits": -110910750.53,
+    "net": 59974725.97,
+    "count": 130
+  },
+  {
+    "functionalArea": "H630_0036",
+    "debits": 151832517.28,
+    "credits": -27203900.95,
+    "net": 124628616.33,
+    "count": 66767
+  },
+  {
+    "functionalArea": "H630X2502",
+    "debits": 143939218.22,
+    "credits": -10524313.85,
+    "net": 133414904.37,
+    "count": 196
+  },
+  {
+    "functionalArea": "H630_2419",
+    "debits": 108171232.45,
+    "credits": -72013671.09,
+    "net": 36157561.36,
+    "count": 23
+  },
+  {
+    "functionalArea": "H630X0S03",
+    "debits": 51473654.77,
+    "credits": -31751076.29,
+    "net": 19722578.48,
+    "count": 36
+  },
+  {
+    "functionalArea": "H630_0012",
+    "debits": 50053474.95,
+    "credits": 0,
+    "net": 50053474.95,
+    "count": 458
+  },
+  {
+    "functionalArea": "H630_0016",
+    "debits": 47884721.87,
+    "credits": -826000.0,
+    "net": 47058721.87,
+    "count": 654
+  },
+  {
+    "functionalArea": "H630_2420",
+    "debits": 27469875.0,
+    "credits": 0,
+    "net": 27469875.0,
+    "count": 12
+  },
+  {
+    "functionalArea": "H630_0540",
+    "debits": 24851821.37,
+    "credits": -2168282.57,
+    "net": 22683538.8,
+    "count": 1735
+  },
+  {
+    "functionalArea": "H630_2304",
+    "debits": 21080188.5,
+    "credits": 0,
+    "net": 21080188.5,
+    "count": 806
+  },
+  {
+    "functionalArea": "H630X0534",
+    "debits": 17248624.13,
+    "credits": -7955102.24,
+    "net": 9293521.89,
+    "count": 1239
+  },
+  {
+    "functionalArea": "H630X0547",
+    "debits": 15812272.71,
+    "credits": 0,
+    "net": 15812272.71,
+    "count": 18
+  },
+  {
+    "functionalArea": "H630_2625",
+    "debits": 15385287.0,
+    "credits": 0,
+    "net": 15385287.0,
+    "count": 56
+  },
+  {
+    "functionalArea": "H630X2609",
+    "debits": 15000000.0,
+    "credits": 0,
+    "net": 15000000.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630X0059",
+    "debits": 14497763.75,
+    "credits": -36665.45,
+    "net": 14461098.3,
+    "count": 572
+  },
+  {
+    "functionalArea": "H630_639Z",
+    "debits": 14416330.45,
+    "credits": -510538.62,
+    "net": 13905791.83,
+    "count": 2110
+  },
+  {
+    "functionalArea": "H630_0658",
+    "debits": 13851375.0,
+    "credits": 0,
+    "net": 13851375.0,
     "count": 76
   },
   {
-    "functionalArea": "H630X0043",
-    "debits": 1962762.4,
-    "credits": 0,
-    "net": 1962762.4,
-    "count": 4
+    "functionalArea": "H630_S219",
+    "debits": 13256179.26,
+    "credits": -423086.19,
+    "net": 12833093.07,
+    "count": 276
   },
   {
-    "functionalArea": "H630_2601",
-    "debits": 1935407.76,
+    "functionalArea": "H630X2504",
+    "debits": 12733914.0,
     "credits": 0,
-    "net": 1935407.76,
-    "count": 7
-  },
-  {
-    "functionalArea": "H630_K206",
-    "debits": 802867.48,
-    "credits": 0,
-    "net": 802867.48,
-    "count": 590
-  },
-  {
-    "functionalArea": "H630_2637",
-    "debits": 310921.88,
-    "credits": 0,
-    "net": 310921.88,
+    "net": 12733914.0,
     "count": 2
   },
   {
-    "functionalArea": "H630_640Z",
-    "debits": 296194.71,
-    "credits": -3624.97,
-    "net": 292569.74,
-    "count": 318
-  },
-  {
-    "functionalArea": "H630_566Z",
-    "debits": 282967.16,
+    "functionalArea": "H630_0207",
+    "debits": 11215987.38,
     "credits": 0,
-    "net": 282967.16,
+    "net": 11215987.38,
     "count": 324
   },
   {
-    "functionalArea": "H630_191Z",
-    "debits": 256656.19,
+    "functionalArea": "H630_2056",
+    "debits": 9800053.0,
     "credits": 0,
-    "net": 256656.19,
-    "count": 24
+    "net": 9800053.0,
+    "count": 13
+  },
+  {
+    "functionalArea": "H630_K206",
+    "debits": 9259253.26,
+    "credits": -14391.61,
+    "net": 9244861.65,
+    "count": 5916
+  },
+  {
+    "functionalArea": "H630_0TSI",
+    "debits": 8849776.68,
+    "credits": -667132.48,
+    "net": 8182644.2,
+    "count": 1076
+  },
+  {
+    "functionalArea": "H630X2401",
+    "debits": 7882425.61,
+    "credits": -204474.86,
+    "net": 7677950.75,
+    "count": 734
+  },
+  {
+    "functionalArea": "H630_2626",
+    "debits": 7799481.81,
+    "credits": 0,
+    "net": 7799481.81,
+    "count": 75
+  },
+  {
+    "functionalArea": "H630_0476",
+    "debits": 7670494.88,
+    "credits": -3581.61,
+    "net": 7666913.27,
+    "count": 8812
+  },
+  {
+    "functionalArea": "H630X0043",
+    "debits": 7248809.77,
+    "credits": 0,
+    "net": 7248809.77,
+    "count": 27
+  },
+  {
+    "functionalArea": "H630_640Z",
+    "debits": 7016173.02,
+    "credits": -1597242.33,
+    "net": 5418930.69,
+    "count": 2733
+  },
+  {
+    "functionalArea": "H630X0077",
+    "debits": 6932243.73,
+    "credits": -26069.36,
+    "net": 6906174.37,
+    "count": 3551
+  },
+  {
+    "functionalArea": "H630_0656",
+    "debits": 6849744.97,
+    "credits": 0,
+    "net": 6849744.97,
+    "count": 34
+  },
+  {
+    "functionalArea": "H630X0567",
+    "debits": 6588115.14,
+    "credits": -480.74,
+    "net": 6587634.4,
+    "count": 246
+  },
+  {
+    "functionalArea": "H630_L21Z",
+    "debits": 5956763.12,
+    "credits": -8596.51,
+    "net": 5948166.61,
+    "count": 5
+  },
+  {
+    "functionalArea": "H630_619Z",
+    "debits": 5694872.79,
+    "credits": -931693.14,
+    "net": 4763179.65,
+    "count": 1123
+  },
+  {
+    "functionalArea": "H630_2423",
+    "debits": 5455505.0,
+    "credits": -2516356.06,
+    "net": 2939148.94,
+    "count": 12
+  },
+  {
+    "functionalArea": "H630_2418",
+    "debits": 5444420.0,
+    "credits": -17000.0,
+    "net": 5427420.0,
+    "count": 8558
   },
   {
     "functionalArea": "H630_342Z",
-    "debits": 240426.11,
+    "debits": 4527971.52,
+    "credits": -328302.93,
+    "net": 4199668.59,
+    "count": 40
+  },
+  {
+    "functionalArea": "H630_ESEA",
+    "debits": 4260662.63,
+    "credits": -2792349.32,
+    "net": 1468313.31,
+    "count": 2930
+  },
+  {
+    "functionalArea": "H630_198Z",
+    "debits": 3817459.07,
+    "credits": -53254.87,
+    "net": 3764204.2,
+    "count": 2696
+  },
+  {
+    "functionalArea": "H630_0474",
+    "debits": 3761909.77,
+    "credits": -611439.19,
+    "net": 3150470.58,
+    "count": 39
+  },
+  {
+    "functionalArea": "H630_566Z",
+    "debits": 3721976.63,
+    "credits": -26075.93,
+    "net": 3695900.7,
+    "count": 3284
+  },
+  {
+    "functionalArea": "H630X9501",
+    "debits": 3698541.0,
     "credits": 0,
-    "net": 240426.11,
+    "net": 3698541.0,
+    "count": 3
+  },
+  {
+    "functionalArea": "H630_2401",
+    "debits": 3300000.0,
+    "credits": 0,
+    "net": 3300000.0,
+    "count": 2
+  },
+  {
+    "functionalArea": "H630_191Z",
+    "debits": 3174775.64,
+    "credits": -678261.63,
+    "net": 2496514.01,
+    "count": 166
+  },
+  {
+    "functionalArea": "H630_2303",
+    "debits": 3000000.0,
+    "credits": 0,
+    "net": 3000000.0,
+    "count": 165
+  },
+  {
+    "functionalArea": "H630X0037",
+    "debits": 2998737.59,
+    "credits": 0,
+    "net": 2998737.59,
+    "count": 10
+  },
+  {
+    "functionalArea": "H630X0166",
+    "debits": 2978584.54,
+    "credits": -141211.46,
+    "net": 2837373.08,
+    "count": 2058
+  },
+  {
+    "functionalArea": "H630_AREZ",
+    "debits": 2960829.46,
+    "credits": -739058.09,
+    "net": 2221771.37,
+    "count": 21
+  },
+  {
+    "functionalArea": "H630_0222",
+    "debits": 2884458.76,
+    "credits": -396577.35,
+    "net": 2487881.41,
+    "count": 400
+  },
+  {
+    "functionalArea": "H630_638Z",
+    "debits": 2857156.66,
+    "credits": -2531.25,
+    "net": 2854625.41,
+    "count": 3067
+  },
+  {
+    "functionalArea": "H630X0204",
+    "debits": 2800000.0,
+    "credits": -1400000.0,
+    "net": 1400000.0,
+    "count": 3
+  },
+  {
+    "functionalArea": "H630_K209",
+    "debits": 2736477.72,
+    "credits": -1467.15,
+    "net": 2735010.57,
+    "count": 801
+  },
+  {
+    "functionalArea": "H630_0204",
+    "debits": 2547878.37,
+    "credits": 0,
+    "net": 2547878.37,
+    "count": 11
+  },
+  {
+    "functionalArea": "H630_2308",
+    "debits": 2500000.0,
+    "credits": 0,
+    "net": 2500000.0,
     "count": 1
   },
   {
     "functionalArea": "H630_034Z",
-    "debits": 210363.76,
-    "credits": 0,
-    "net": 210363.76,
-    "count": 252
-  },
-  {
-    "functionalArea": "H630_K209",
-    "debits": 199799.8,
-    "credits": 0,
-    "net": 199799.8,
-    "count": 79
-  },
-  {
-    "functionalArea": "H630_1ASZ",
-    "debits": 161617.76,
-    "credits": 0,
-    "net": 161617.76,
-    "count": 180
-  },
-  {
-    "functionalArea": "H630_35ZZ",
-    "debits": 148789.76,
-    "credits": 0,
-    "net": 148789.76,
-    "count": 169
-  },
-  {
-    "functionalArea": "H630_197Z",
-    "debits": 145757.69,
-    "credits": 0,
-    "net": 145757.69,
-    "count": 133
-  },
-  {
-    "functionalArea": "H630_0161",
-    "debits": 143607.25,
-    "credits": -1727.5,
-    "net": 141879.75,
-    "count": 116
-  },
-  {
-    "functionalArea": "H630_2511",
-    "debits": 133671.62,
-    "credits": 0,
-    "net": 133671.62,
-    "count": 53
-  },
-  {
-    "functionalArea": "H630_0028",
-    "debits": 106512.6,
-    "credits": -20970.03,
-    "net": 85542.57,
-    "count": 98
-  },
-  {
-    "functionalArea": "H630_0162",
-    "debits": 86559.23,
-    "credits": 0,
-    "net": 86559.23,
-    "count": 114
-  },
-  {
-    "functionalArea": "H630_0043",
-    "debits": 74018.39,
-    "credits": 0,
-    "net": 74018.39,
-    "count": 103
-  },
-  {
-    "functionalArea": "H630_201Z",
-    "debits": 71060.28,
-    "credits": 0,
-    "net": 71060.28,
-    "count": 141
-  },
-  {
-    "functionalArea": "H630_562Z",
-    "debits": 70863.69,
-    "credits": 0,
-    "net": 70863.69,
-    "count": 89
-  },
-  {
-    "functionalArea": "H630_2507",
-    "debits": 68064.26,
-    "credits": -303.25,
-    "net": 67761.01,
-    "count": 64
-  },
-  {
-    "functionalArea": "H630_2603",
-    "debits": 58511.23,
-    "credits": 0,
-    "net": 58511.23,
-    "count": 54
-  },
-  {
-    "functionalArea": "H630X1510",
-    "debits": 52824.16,
-    "credits": 0,
-    "net": 52824.16,
-    "count": 4
-  },
-  {
-    "functionalArea": "H630_2609",
-    "debits": 51474.3,
-    "credits": -678.37,
-    "net": 50795.93,
-    "count": 63
-  },
-  {
-    "functionalArea": "H630_569Z",
-    "debits": 51213.24,
-    "credits": -738.37,
-    "net": 50474.87,
-    "count": 57
-  },
-  {
-    "functionalArea": "H630_564Z",
-    "debits": 48846.58,
-    "credits": -1371.7,
-    "net": 47474.88,
-    "count": 71
-  },
-  {
-    "functionalArea": "H630_0490",
-    "debits": 47825.51,
-    "credits": -274.73,
-    "net": 47550.78,
-    "count": 45
-  },
-  {
-    "functionalArea": "H630_478Z",
-    "debits": 42963.34,
-    "credits": 0,
-    "net": 42963.34,
-    "count": 44
-  },
-  {
-    "functionalArea": "H630_SPEC",
-    "debits": 40695.7,
-    "credits": 0,
-    "net": 40695.7,
-    "count": 1
-  },
-  {
-    "functionalArea": "H630X0037",
-    "debits": 40650.58,
-    "credits": 0,
-    "net": 40650.58,
-    "count": 1
-  },
-  {
-    "functionalArea": "H630_614Z",
-    "debits": 36566.61,
-    "credits": 0,
-    "net": 36566.61,
-    "count": 92
-  },
-  {
-    "functionalArea": "H630_631Z",
-    "debits": 33711.95,
-    "credits": 0,
-    "net": 33711.95,
-    "count": 55
-  },
-  {
-    "functionalArea": "H630_2607",
-    "debits": 33177.31,
-    "credits": 0,
-    "net": 33177.31,
-    "count": 37
-  },
-  {
-    "functionalArea": "H630_0395",
-    "debits": 31520.93,
-    "credits": 0,
-    "net": 31520.93,
-    "count": 45
-  },
-  {
-    "functionalArea": "H630_2605",
-    "debits": 31383.06,
-    "credits": 0,
-    "net": 31383.06,
-    "count": 40
-  },
-  {
-    "functionalArea": "H630_0027",
-    "debits": 29477.63,
-    "credits": -372.54,
-    "net": 29105.09,
-    "count": 61
-  },
-  {
-    "functionalArea": "H630_205Z",
-    "debits": 28018.3,
-    "credits": -17.85,
-    "net": 28000.45,
-    "count": 29
-  },
-  {
-    "functionalArea": "H630_198Z",
-    "debits": 27651.28,
-    "credits": 0,
-    "net": 27651.28,
-    "count": 26
-  },
-  {
-    "functionalArea": "H630_193Z",
-    "debits": 27007.79,
-    "credits": -190.0,
-    "net": 26817.79,
-    "count": 29
-  },
-  {
-    "functionalArea": "H630_2403",
-    "debits": 24601.58,
-    "credits": 0,
-    "net": 24601.58,
-    "count": 24
-  },
-  {
-    "functionalArea": "H630_2635",
-    "debits": 19440.06,
-    "credits": 0,
-    "net": 19440.06,
-    "count": 6
-  },
-  {
-    "functionalArea": "H630XNR01",
-    "debits": 19417.73,
-    "credits": 0,
-    "net": 19417.73,
-    "count": 1
-  },
-  {
-    "functionalArea": "H630_622Z",
-    "debits": 18888.75,
-    "credits": 0,
-    "net": 18888.75,
-    "count": 12
-  },
-  {
-    "functionalArea": "H630X0372",
-    "debits": 16919.05,
-    "credits": 0,
-    "net": 16919.05,
-    "count": 1
-  },
-  {
-    "functionalArea": "H630_633Z",
-    "debits": 15935.5,
-    "credits": 0,
-    "net": 15935.5,
-    "count": 24
-  },
-  {
-    "functionalArea": "H630_2633",
-    "debits": 14451.8,
-    "credits": 0,
-    "net": 14451.8,
-    "count": 2
-  },
-  {
-    "functionalArea": "H630_649Z",
-    "debits": 14159.55,
-    "credits": 0,
-    "net": 14159.55,
-    "count": 37
-  },
-  {
-    "functionalArea": "H630_620Z",
-    "debits": 14063.62,
-    "credits": 0,
-    "net": 14063.62,
-    "count": 12
+    "debits": 2438082.28,
+    "credits": -72604.16,
+    "net": 2365478.12,
+    "count": 3278
   },
   {
     "functionalArea": "H630X1938",
-    "debits": 11851.73,
+    "debits": 2173618.63,
     "credits": 0,
-    "net": 11851.73,
-    "count": 1
+    "net": 2173618.63,
+    "count": 11
+  },
+  {
+    "functionalArea": "H630X2503",
+    "debits": 2119948.8,
+    "credits": 0,
+    "net": 2119948.8,
+    "count": 30
+  },
+  {
+    "functionalArea": "H630_S21Z",
+    "debits": 2000000.0,
+    "credits": 0,
+    "net": 2000000.0,
+    "count": 2
+  },
+  {
+    "functionalArea": "H630_2601",
+    "debits": 1954907.76,
+    "credits": -72750.0,
+    "net": 1882157.76,
+    "count": 11
+  },
+  {
+    "functionalArea": "H630_0CSI",
+    "debits": 1767992.95,
+    "credits": -297041.99,
+    "net": 1470950.96,
+    "count": 415
+  },
+  {
+    "functionalArea": "H630_623Z",
+    "debits": 1766248.75,
+    "credits": -248409.74,
+    "net": 1517839.01,
+    "count": 1668
+  },
+  {
+    "functionalArea": "H630_1ASZ",
+    "debits": 1626842.72,
+    "credits": -346.06,
+    "net": 1626496.66,
+    "count": 1768
+  },
+  {
+    "functionalArea": "H630_ALTF",
+    "debits": 1587531.04,
+    "credits": 0,
+    "net": 1587531.04,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_2502",
+    "debits": 1500000.0,
+    "credits": 0,
+    "net": 1500000.0,
+    "count": 2
+  },
+  {
+    "functionalArea": "H630_P221",
+    "debits": 1495276.69,
+    "credits": 0,
+    "net": 1495276.69,
+    "count": 14
+  },
+  {
+    "functionalArea": "H630_2637",
+    "debits": 1486558.18,
+    "credits": -242870.66,
+    "net": 1243687.52,
+    "count": 10
+  },
+  {
+    "functionalArea": "H630_35ZZ",
+    "debits": 1483792.28,
+    "credits": 0,
+    "net": 1483792.28,
+    "count": 1644
+  },
+  {
+    "functionalArea": "H630_622Z",
+    "debits": 1474380.22,
+    "credits": -347946.78,
+    "net": 1126433.44,
+    "count": 1492
   },
   {
     "functionalArea": "H630_0039",
-    "debits": 10478.0,
+    "debits": 1425603.0,
     "credits": 0,
-    "net": 10478.0,
+    "net": 1425603.0,
+    "count": 6
+  },
+  {
+    "functionalArea": "H630_2410",
+    "debits": 1425565.36,
+    "credits": -499500.0,
+    "net": 926065.36,
+    "count": 11
+  },
+  {
+    "functionalArea": "H630_2631",
+    "debits": 1420864.0,
+    "credits": 0,
+    "net": 1420864.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_401Z",
+    "debits": 1387423.74,
+    "credits": -203262.32,
+    "net": 1184161.42,
+    "count": 1961
+  },
+  {
+    "functionalArea": "H630_0132",
+    "debits": 1353054.63,
+    "credits": -33770.41,
+    "net": 1319284.22,
+    "count": 785
+  },
+  {
+    "functionalArea": "H630_P90Z",
+    "debits": 1327502.95,
+    "credits": -23404.92,
+    "net": 1304098.03,
+    "count": 59
+  },
+  {
+    "functionalArea": "H630_618Z",
+    "debits": 1293138.69,
+    "credits": -37180.03,
+    "net": 1255958.66,
+    "count": 183
+  },
+  {
+    "functionalArea": "H630_404Z",
+    "debits": 1290341.48,
+    "credits": -15912.53,
+    "net": 1274428.95,
+    "count": 1547
+  },
+  {
+    "functionalArea": "H630_2504",
+    "debits": 1287500.0,
+    "credits": -1067500.0,
+    "net": 220000.0,
+    "count": 2548
+  },
+  {
+    "functionalArea": "H630_4ASZ",
+    "debits": 1250368.84,
+    "credits": -156.36,
+    "net": 1250212.48,
+    "count": 1340
+  },
+  {
+    "functionalArea": "H630_197Z",
+    "debits": 1152692.5,
+    "credits": -20.0,
+    "net": 1152672.5,
+    "count": 1268
+  },
+  {
+    "functionalArea": "H630_616Z",
+    "debits": 1100328.42,
+    "credits": -168971.36,
+    "net": 931357.06,
+    "count": 628
+  },
+  {
+    "functionalArea": "H630_0028",
+    "debits": 1085095.71,
+    "credits": -44180.5,
+    "net": 1040915.21,
+    "count": 882
+  },
+  {
+    "functionalArea": "H630_614Z",
+    "debits": 1049575.03,
+    "credits": 0,
+    "net": 1049575.03,
+    "count": 933
+  },
+  {
+    "functionalArea": "H630_645Z",
+    "debits": 1033135.54,
+    "credits": -103161.23,
+    "net": 929974.31,
+    "count": 1235
+  },
+  {
+    "functionalArea": "H630_0454",
+    "debits": 1011648.66,
+    "credits": 0,
+    "net": 1011648.66,
+    "count": 78
+  },
+  {
+    "functionalArea": "H630X0492",
+    "debits": 995278.75,
+    "credits": -8278.04,
+    "net": 987000.71,
+    "count": 755
+  },
+  {
+    "functionalArea": "H630_2409",
+    "debits": 986160.0,
+    "credits": 0,
+    "net": 986160.0,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_EIPA",
+    "debits": 982083.49,
+    "credits": -37721.7,
+    "net": 944361.79,
+    "count": 281
+  },
+  {
+    "functionalArea": "H630_L40Z",
+    "debits": 975856.61,
+    "credits": -2032.89,
+    "net": 973823.72,
+    "count": 1182
+  },
+  {
+    "functionalArea": "H630_2307",
+    "debits": 950000.0,
+    "credits": 0,
+    "net": 950000.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_201Z",
+    "debits": 942565.47,
+    "credits": -9.25,
+    "net": 942556.22,
+    "count": 1303
+  },
+  {
+    "functionalArea": "H630_0161",
+    "debits": 909518.79,
+    "credits": -13754.34,
+    "net": 895764.45,
+    "count": 1085
+  },
+  {
+    "functionalArea": "H630_2602",
+    "debits": 904946.32,
+    "credits": 0,
+    "net": 904946.32,
     "count": 4
   },
   {
-    "functionalArea": "H630_129Z",
-    "debits": 8297.5,
+    "functionalArea": "H630_0162",
+    "debits": 874377.21,
+    "credits": -892.0,
+    "net": 873485.21,
+    "count": 1176
+  },
+  {
+    "functionalArea": "H630X0535",
+    "debits": 873909.0,
     "credits": 0,
-    "net": 8297.5,
+    "net": 873909.0,
+    "count": 76
+  },
+  {
+    "functionalArea": "H630_0214",
+    "debits": 833105.92,
+    "credits": 0,
+    "net": 833105.92,
+    "count": 166
+  },
+  {
+    "functionalArea": "H630XNR01",
+    "debits": 829147.25,
+    "credits": 0,
+    "net": 829147.25,
+    "count": 28
+  },
+  {
+    "functionalArea": "H630_F61Z",
+    "debits": 810006.86,
+    "credits": 0,
+    "net": 810006.86,
+    "count": 6
+  },
+  {
+    "functionalArea": "H630_2507",
+    "debits": 771360.3,
+    "credits": -72577.62,
+    "net": 698782.68,
+    "count": 636
+  },
+  {
+    "functionalArea": "H630_0043",
+    "debits": 770887.43,
+    "credits": -17878.5,
+    "net": 753008.93,
+    "count": 993
+  },
+  {
+    "functionalArea": "H630_359Z",
+    "debits": 768183.08,
+    "credits": -45169.14,
+    "net": 723013.94,
+    "count": 1156
+  },
+  {
+    "functionalArea": "H630_2628",
+    "debits": 750000.0,
+    "credits": 0,
+    "net": 750000.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_562Z",
+    "debits": 741140.05,
+    "credits": -2528.77,
+    "net": 738611.28,
+    "count": 867
+  },
+  {
+    "functionalArea": "H630_2511",
+    "debits": 738838.82,
+    "credits": -662.16,
+    "net": 738176.66,
+    "count": 630
+  },
+  {
+    "functionalArea": "H630_413Z",
+    "debits": 725084.03,
+    "credits": 0,
+    "net": 725084.03,
+    "count": 744
+  },
+  {
+    "functionalArea": "H630_634Z",
+    "debits": 723387.06,
+    "credits": 0,
+    "net": 723387.06,
+    "count": 4
+  },
+  {
+    "functionalArea": "H630_2428",
+    "debits": 722978.03,
+    "credits": -201151.18,
+    "net": 521826.85,
+    "count": 113
+  },
+  {
+    "functionalArea": "H630_2505",
+    "debits": 693000.0,
+    "credits": 0,
+    "net": 693000.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_S61Z",
+    "debits": 687764.73,
+    "credits": -77607.1,
+    "net": 610157.63,
+    "count": 685
+  },
+  {
+    "functionalArea": "H630_F62Z",
+    "debits": 682082.15,
+    "credits": -102416.0,
+    "net": 579666.15,
+    "count": 40
+  },
+  {
+    "functionalArea": "H630_478Z",
+    "debits": 620598.89,
+    "credits": 0,
+    "net": 620598.89,
+    "count": 775
+  },
+  {
+    "functionalArea": "H630_2614",
+    "debits": 614703.33,
+    "credits": -103098.24,
+    "net": 511605.09,
+    "count": 72
+  },
+  {
+    "functionalArea": "H630X3601",
+    "debits": 596098.17,
+    "credits": -96598.17,
+    "net": 499500.0,
     "count": 3
+  },
+  {
+    "functionalArea": "H630_K479",
+    "debits": 575851.12,
+    "credits": 0,
+    "net": 575851.12,
+    "count": 439
+  },
+  {
+    "functionalArea": "H630_569Z",
+    "debits": 569713.33,
+    "credits": -8834.0,
+    "net": 560879.33,
+    "count": 566
+  },
+  {
+    "functionalArea": "H630_S19Z",
+    "debits": 563968.66,
+    "credits": -226705.86,
+    "net": 337262.8,
+    "count": 888
+  },
+  {
+    "functionalArea": "H630_2603",
+    "debits": 543203.06,
+    "credits": 0,
+    "net": 543203.06,
+    "count": 479
+  },
+  {
+    "functionalArea": "H630_2609",
+    "debits": 518548.62,
+    "credits": -969.15,
+    "net": 517579.47,
+    "count": 610
+  },
+  {
+    "functionalArea": "H630_660Z",
+    "debits": 498375.44,
+    "credits": -23225.68,
+    "net": 475149.76,
+    "count": 88
+  },
+  {
+    "functionalArea": "H630_564Z",
+    "debits": 488839.67,
+    "credits": -2384.8,
+    "net": 486454.87,
+    "count": 626
+  },
+  {
+    "functionalArea": "H630_0490",
+    "debits": 476278.75,
+    "credits": -26450.2,
+    "net": 449828.55,
+    "count": 492
+  },
+  {
+    "functionalArea": "H630_2302",
+    "debits": 465728.88,
+    "credits": -107300.41,
+    "net": 358428.47,
+    "count": 351
+  },
+  {
+    "functionalArea": "H630_466Z",
+    "debits": 462726.37,
+    "credits": -905.22,
+    "net": 461821.15,
+    "count": 652
+  },
+  {
+    "functionalArea": "H630_0024",
+    "debits": 450000.0,
+    "credits": 0,
+    "net": 450000.0,
+    "count": 3
+  },
+  {
+    "functionalArea": "H630_620Z",
+    "debits": 445782.69,
+    "credits": -27939.87,
+    "net": 417842.82,
+    "count": 213
+  },
+  {
+    "functionalArea": "H630X1510",
+    "debits": 384457.77,
+    "credits": 0,
+    "net": 384457.77,
+    "count": 46
+  },
+  {
+    "functionalArea": "H630_SPEC",
+    "debits": 366261.86,
+    "credits": 0,
+    "net": 366261.86,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_631Z",
+    "debits": 343328.25,
+    "credits": 0,
+    "net": 343328.25,
+    "count": 494
+  },
+  {
+    "functionalArea": "H630_2607",
+    "debits": 333404.39,
+    "credits": 0,
+    "net": 333404.39,
+    "count": 379
+  },
+  {
+    "functionalArea": "H630_0395",
+    "debits": 310034.84,
+    "credits": -50.0,
+    "net": 309984.84,
+    "count": 393
+  },
+  {
+    "functionalArea": "H630_2605",
+    "debits": 304117.33,
+    "credits": 0,
+    "net": 304117.33,
+    "count": 375
+  },
+  {
+    "functionalArea": "H630_358Z",
+    "debits": 302925.2,
+    "credits": 0,
+    "net": 302925.2,
+    "count": 732
+  },
+  {
+    "functionalArea": "H630_0027",
+    "debits": 269686.7,
+    "credits": -1596.95,
+    "net": 268089.75,
+    "count": 568
+  },
+  {
+    "functionalArea": "H630_193Z",
+    "debits": 268941.57,
+    "credits": -190.0,
+    "net": 268751.57,
+    "count": 259
+  },
+  {
+    "functionalArea": "H630_574Z",
+    "debits": 268765.39,
+    "credits": -12572.41,
+    "net": 256192.98,
+    "count": 387
+  },
+  {
+    "functionalArea": "H630_121Z",
+    "debits": 259364.22,
+    "credits": -1460.17,
+    "net": 257904.05,
+    "count": 94
+  },
+  {
+    "functionalArea": "H630_205Z",
+    "debits": 248419.9,
+    "credits": -641.23,
+    "net": 247778.67,
+    "count": 283
+  },
+  {
+    "functionalArea": "H630_2403",
+    "debits": 246763.96,
+    "credits": 0,
+    "net": 246763.96,
+    "count": 225
+  },
+  {
+    "functionalArea": "H630_L219",
+    "debits": 237346.04,
+    "credits": 0,
+    "net": 237346.04,
+    "count": 92
+  },
+  {
+    "functionalArea": "H630_633Z",
+    "debits": 229381.6,
+    "credits": 0,
+    "net": 229381.6,
+    "count": 300
+  },
+  {
+    "functionalArea": "H630_2613",
+    "debits": 221446.97,
+    "credits": -66.17,
+    "net": 221380.8,
+    "count": 432
+  },
+  {
+    "functionalArea": "H630_195Z",
+    "debits": 206302.47,
+    "credits": -2082.91,
+    "net": 204219.56,
+    "count": 297
+  },
+  {
+    "functionalArea": "H630_0226",
+    "debits": 202063.64,
+    "credits": -78.63,
+    "net": 201985.01,
+    "count": 72
+  },
+  {
+    "functionalArea": "H630_I219",
+    "debits": 201800.62,
+    "credits": 0,
+    "net": 201800.62,
+    "count": 33
+  },
+  {
+    "functionalArea": "H630X0589",
+    "debits": 199309.43,
+    "credits": 0,
+    "net": 199309.43,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_2638",
+    "debits": 195875.5,
+    "credits": -5912.27,
+    "net": 189963.23,
+    "count": 71
+  },
+  {
+    "functionalArea": "H630_2508",
+    "debits": 194330.9,
+    "credits": 0,
+    "net": 194330.9,
+    "count": 79
+  },
+  {
+    "functionalArea": "H630_0K12",
+    "debits": 192068.82,
+    "credits": -733.6,
+    "net": 191335.22,
+    "count": 215
+  },
+  {
+    "functionalArea": "H630X0273",
+    "debits": 184443.0,
+    "credits": 0,
+    "net": 184443.0,
+    "count": 3
+  },
+  {
+    "functionalArea": "H630X4601",
+    "debits": 183232.87,
+    "credits": -86369.91,
+    "net": 96862.96,
+    "count": 31
+  },
+  {
+    "functionalArea": "H630_644Z",
+    "debits": 177585.67,
+    "credits": 0,
+    "net": 177585.67,
+    "count": 287
+  },
+  {
+    "functionalArea": "H630_120Z",
+    "debits": 176502.23,
+    "credits": -23217.6,
+    "net": 153284.63,
+    "count": 67
+  },
+  {
+    "functionalArea": "H630_0477",
+    "debits": 176067.32,
+    "credits": 0,
+    "net": 176067.32,
+    "count": 18
+  },
+  {
+    "functionalArea": "H630_004Z",
+    "debits": 164777.47,
+    "credits": -38107.41,
+    "net": 126670.06,
+    "count": 150
+  },
+  {
+    "functionalArea": "H630X6801",
+    "debits": 155246.62,
+    "credits": 0,
+    "net": 155246.62,
+    "count": 8
+  },
+  {
+    "functionalArea": "H630X0372",
+    "debits": 152271.4,
+    "credits": 0,
+    "net": 152271.4,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_573Z",
+    "debits": 151891.88,
+    "credits": 0,
+    "net": 151891.88,
+    "count": 86
+  },
+  {
+    "functionalArea": "H630_SCPP",
+    "debits": 143504.1,
+    "credits": -2.17,
+    "net": 143501.93,
+    "count": 304
+  },
+  {
+    "functionalArea": "H630_0300",
+    "debits": 143211.95,
+    "credits": -21341.5,
+    "net": 121870.45,
+    "count": 160
+  },
+  {
+    "functionalArea": "H630_626Z",
+    "debits": 125481.07,
+    "credits": 0,
+    "net": 125481.07,
+    "count": 136
+  },
+  {
+    "functionalArea": "H630_SRAE",
+    "debits": 112719.2,
+    "credits": -10130.97,
+    "net": 102588.23,
+    "count": 259
+  },
+  {
+    "functionalArea": "H630_SCAD",
+    "debits": 105971.34,
+    "credits": -42521.67,
+    "net": 63449.67,
+    "count": 476
+  },
+  {
+    "functionalArea": "H630X2002",
+    "debits": 103250.0,
+    "credits": 0,
+    "net": 103250.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630X2801",
+    "debits": 100751.51,
+    "credits": -22772.99,
+    "net": 77978.52,
+    "count": 39
+  },
+  {
+    "functionalArea": "H630_2415",
+    "debits": 100000.0,
+    "credits": 0,
+    "net": 100000.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_2635",
+    "debits": 97638.44,
+    "credits": 0,
+    "net": 97638.44,
+    "count": 56
+  },
+  {
+    "functionalArea": "H630X0015",
+    "debits": 97180.48,
+    "credits": -659.26,
+    "net": 96521.22,
+    "count": 59
+  },
+  {
+    "functionalArea": "H630_649Z",
+    "debits": 97010.72,
+    "credits": 0,
+    "net": 97010.72,
+    "count": 332
+  },
+  {
+    "functionalArea": "H630_2309",
+    "debits": 84000.0,
+    "credits": 0,
+    "net": 84000.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_624Z",
+    "debits": 76460.2,
+    "credits": -1650.77,
+    "net": 74809.43,
+    "count": 59
+  },
+  {
+    "functionalArea": "H630_1920",
+    "debits": 70843.2,
+    "credits": 0,
+    "net": 70843.2,
+    "count": 155
+  },
+  {
+    "functionalArea": "H630_2421",
+    "debits": 68996.27,
+    "credits": -7581.99,
+    "net": 61414.28,
+    "count": 86
+  },
+  {
+    "functionalArea": "H630_2001",
+    "debits": 68698.64,
+    "credits": -24.99,
+    "net": 68673.65,
+    "count": 147
+  },
+  {
+    "functionalArea": "H630_129Z",
+    "debits": 66911.86,
+    "credits": 0,
+    "net": 66911.86,
+    "count": 42
+  },
+  {
+    "functionalArea": "H630_2633",
+    "debits": 57878.96,
+    "credits": 0,
+    "net": 57878.96,
+    "count": 8
+  },
+  {
+    "functionalArea": "H630_K431",
+    "debits": 56761.4,
+    "credits": 0,
+    "net": 56761.4,
+    "count": 9
   },
   {
     "functionalArea": "H630X1515",
-    "debits": 8141.59,
+    "debits": 53805.35,
     "credits": 0,
-    "net": 8141.59,
-    "count": 3
+    "net": 53805.35,
+    "count": 21
+  },
+  {
+    "functionalArea": "H630_454Z",
+    "debits": 53771.13,
+    "credits": -655.28,
+    "net": 53115.85,
+    "count": 131
+  },
+  {
+    "functionalArea": "H630X4720",
+    "debits": 51170.0,
+    "credits": 0,
+    "net": 51170.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_2632",
+    "debits": 50000.0,
+    "credits": 0,
+    "net": 50000.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_641Z",
+    "debits": 49902.8,
+    "credits": 0,
+    "net": 49902.8,
+    "count": 7
+  },
+  {
+    "functionalArea": "H630_0233",
+    "debits": 42400.0,
+    "credits": 0,
+    "net": 42400.0,
+    "count": 8
+  },
+  {
+    "functionalArea": "H630_ABCD",
+    "debits": 38877.89,
+    "credits": -715.35,
+    "net": 38162.54,
+    "count": 66
+  },
+  {
+    "functionalArea": "HRPAY",
+    "debits": 31894.47,
+    "credits": -31894.47,
+    "net": 0.0,
+    "count": 62
   },
   {
     "functionalArea": "H630_S11Z",
-    "debits": 3646.94,
+    "debits": 31342.68,
     "credits": 0,
-    "net": 3646.94,
-    "count": 1
+    "net": 31342.68,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_628Z",
+    "debits": 30606.06,
+    "credits": 0,
+    "net": 30606.06,
+    "count": 78
+  },
+  {
+    "functionalArea": "H630_2424",
+    "debits": 27787.14,
+    "credits": -5606.08,
+    "net": 22181.06,
+    "count": 69
+  },
+  {
+    "functionalArea": "H630_415Z",
+    "debits": 27520.45,
+    "credits": -27520.45,
+    "net": 0.0,
+    "count": 42
+  },
+  {
+    "functionalArea": "H630_C574",
+    "debits": 27207.51,
+    "credits": -27207.51,
+    "net": 0.0,
+    "count": 66
+  },
+  {
+    "functionalArea": "H630_615Z",
+    "debits": 25785.22,
+    "credits": -12804.43,
+    "net": 12980.79,
+    "count": 44
+  },
+  {
+    "functionalArea": "H630_647Z",
+    "debits": 22544.36,
+    "credits": 0,
+    "net": 22544.36,
+    "count": 49
+  },
+  {
+    "functionalArea": "H630X0017",
+    "debits": 22184.7,
+    "credits": -2167.02,
+    "net": 20017.68,
+    "count": 90
+  },
+  {
+    "functionalArea": "H630_146Z",
+    "debits": 21196.98,
+    "credits": -6579.42,
+    "net": 14617.56,
+    "count": 56
   },
   {
     "functionalArea": "H630_2617",
-    "debits": 2777.98,
-    "credits": -5972.69,
-    "net": -3194.71,
+    "debits": 20489.35,
+    "credits": -20489.35,
+    "net": -0.0,
+    "count": 98
+  },
+  {
+    "functionalArea": "H630_ARP2",
+    "debits": 20126.0,
+    "credits": 0,
+    "net": 20126.0,
+    "count": 3
+  },
+  {
+    "functionalArea": "H630_IPAZ",
+    "debits": 19361.34,
+    "credits": -9628.0,
+    "net": 9733.34,
+    "count": 43
+  },
+  {
+    "functionalArea": "H630_CI92",
+    "debits": 16354.78,
+    "credits": -16354.78,
+    "net": 0.0,
+    "count": 2
+  },
+  {
+    "functionalArea": "H630_2509",
+    "debits": 11904.99,
+    "credits": -365.94,
+    "net": 11539.05,
+    "count": 56
+  },
+  {
+    "functionalArea": "H630_309Z",
+    "debits": 10590.74,
+    "credits": 0,
+    "net": 10590.74,
     "count": 19
   },
   {
-    "functionalArea": "H630_EC19",
-    "debits": 2115.0,
+    "functionalArea": "H630_020Z",
+    "debits": 10582.08,
     "credits": 0,
-    "net": 2115.0,
+    "net": 10582.08,
+    "count": 22
+  },
+  {
+    "functionalArea": "H630X0184",
+    "debits": 8498.52,
+    "credits": 0,
+    "net": 8498.52,
+    "count": 16
+  },
+  {
+    "functionalArea": "H630_CARE",
+    "debits": 7000.0,
+    "credits": -7759.0,
+    "net": -759.0,
+    "count": 3
+  },
+  {
+    "functionalArea": "H630_E221",
+    "debits": 6971.07,
+    "credits": 0,
+    "net": 6971.07,
     "count": 1
   },
   {
-    "functionalArea": "H630_2417",
-    "debits": 359.88,
-    "credits": -359.88,
-    "net": 0.0,
+    "functionalArea": "H630_2510",
+    "debits": 6398.31,
+    "credits": 0,
+    "net": 6398.31,
+    "count": 20
+  },
+  {
+    "functionalArea": "H630_629Z",
+    "debits": 5638.46,
+    "credits": -5638.46,
+    "net": -0.0,
+    "count": 39
+  },
+  {
+    "functionalArea": "H630_0041",
+    "debits": 5617.0,
+    "credits": 0,
+    "net": 5617.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630X0014",
+    "debits": 5470.09,
+    "credits": -486.57,
+    "net": 4983.52,
+    "count": 8
+  },
+  {
+    "functionalArea": "H630_2616",
+    "debits": 5000.0,
+    "credits": 0,
+    "net": 5000.0,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_EC19",
+    "debits": 4402.33,
+    "credits": 0,
+    "net": 4402.33,
+    "count": 4
+  },
+  {
+    "functionalArea": "H630X0588",
+    "debits": 3337.85,
+    "credits": 0,
+    "net": 3337.85,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_0652",
+    "debits": 3244.05,
+    "credits": 0,
+    "net": 3244.05,
+    "count": 12
+  },
+  {
+    "functionalArea": "H630_K401",
+    "debits": 3181.35,
+    "credits": 0,
+    "net": 3181.35,
     "count": 6
+  },
+  {
+    "functionalArea": "H630_2639",
+    "debits": 2553.82,
+    "credits": 0,
+    "net": 2553.82,
+    "count": 7
+  },
+  {
+    "functionalArea": "H630_N070",
+    "debits": 2381.58,
+    "credits": -2381.58,
+    "net": -0.0,
+    "count": 8
+  },
+  {
+    "functionalArea": "H630_2417",
+    "debits": 2107.43,
+    "credits": -2107.43,
+    "net": 0.0,
+    "count": 36
+  },
+  {
+    "functionalArea": "H630_565Z",
+    "debits": 1517.95,
+    "credits": 0,
+    "net": 1517.95,
+    "count": 4
+  },
+  {
+    "functionalArea": "H630_2425",
+    "debits": 1517.44,
+    "credits": 0,
+    "net": 1517.44,
+    "count": 3
+  },
+  {
+    "functionalArea": "H630_2301",
+    "debits": 898.81,
+    "credits": 0,
+    "net": 898.81,
+    "count": 32
+  },
+  {
+    "functionalArea": "H630_646Z",
+    "debits": 457.62,
+    "credits": 0,
+    "net": 457.62,
+    "count": 1
+  },
+  {
+    "functionalArea": "H630_425Z",
+    "debits": 333.75,
+    "credits": 0,
+    "net": 333.75,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_115Z",
+    "debits": 201.41,
+    "credits": -201.41,
+    "net": -0.0,
+    "count": 12
+  },
+  {
+    "functionalArea": "H630_455Z",
+    "debits": 111.25,
+    "credits": 0,
+    "net": 111.25,
+    "count": 9
+  },
+  {
+    "functionalArea": "H630_I92Z",
+    "debits": 81.9,
+    "credits": -81.9,
+    "net": 0.0,
+    "count": 2
+  },
+  {
+    "functionalArea": "H630_2612",
+    "debits": 62.11,
+    "credits": 0,
+    "net": 62.11,
+    "count": 3
+  },
+  {
+    "functionalArea": "H630_0626",
+    "debits": 24.3,
+    "credits": -24.3,
+    "net": 0.0,
+    "count": 10
   },
   {
     "functionalArea": "H630_0001",
     "debits": 0,
-    "credits": -487970.46,
-    "net": -487970.46,
-    "count": 1
+    "credits": -490618.13,
+    "net": -490618.13,
+    "count": 2
   }
 ]

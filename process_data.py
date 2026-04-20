@@ -9,8 +9,10 @@ from datetime import datetime
 
 BASE = "."
 TRANSACTION_FILE = f"{BASE}/Detail Transaction Report.xlsx"
+YTD_TRANSACTION_FILE = f"{BASE}/Detail Transaction Report SCDE YTD 4-16-26.xlsx"
 CODES_FILE = f"{BASE}/SC_Accounting_Codes_FY2526.xlsx"
 OUTPUT_DIR = f"{BASE}/dashboard/src/data"
+PUBLIC_DIR = f"{BASE}/dashboard/public"
 
 def load_accounting_codes():
     wb = openpyxl.load_workbook(CODES_FILE, read_only=True)
@@ -99,75 +101,141 @@ def load_doc_types():
     return doc_types
 
 
+def _normalize_date(posting_date):
+    """Handle both datetime objects and string dates (M/D/YYYY)."""
+    if isinstance(posting_date, datetime):
+        return posting_date.strftime("%Y-%m-%d")
+    if isinstance(posting_date, str) and posting_date.strip():
+        # Try M/D/YYYY format
+        try:
+            dt = datetime.strptime(posting_date.strip(), "%m/%d/%Y")
+            return dt.strftime("%Y-%m-%d")
+        except ValueError:
+            pass
+        # Try M/D/YY format
+        try:
+            dt = datetime.strptime(posting_date.strip(), "%m/%d/%y")
+            return dt.strftime("%Y-%m-%d")
+        except ValueError:
+            pass
+    return ""
+
+
+def _normalize_int(val):
+    """Convert '1' or 1 to int 1, or 0 if empty."""
+    if val is None or val == "":
+        return 0
+    try:
+        return int(val)
+    except (ValueError, TypeError):
+        return 0
+
+
+def _row_to_transaction(row, object_codes, doc_types):
+    """Convert a raw Excel row to a transaction dict."""
+    (biz_area, fund, cost_center, grant, state_approp, agency_approp,
+     func_area, cost_element, posting_period, fiscal_year, posting_date,
+     doc_type, doc_number, doc_item, ref_doc_number, ref_doc_item,
+     gl_account, posting_key, debit_credit_ind, amount) = row
+
+    if biz_area is None:
+        return None
+
+    gl_str = str(gl_account) if gl_account else ""
+    amount_val = float(amount) if amount not in (None, "") else 0.0
+
+    # Map to object code category
+    obj_cat_code = gl_to_object_category(gl_str)
+    obj_cat_name = ""
+    if obj_cat_code and obj_cat_code in object_codes:
+        obj_cat_name = object_codes[obj_cat_code]["name"]
+
+    # More detailed object code
+    obj_detail_code = gl_to_object_detail(gl_str)
+    obj_detail_name = ""
+    if obj_detail_code and obj_detail_code in object_codes:
+        obj_detail_name = object_codes[obj_detail_code]["name"]
+
+    # Determine account type from GL prefix
+    account_type = "Other"
+    if gl_str.startswith("5"):
+        account_type = "Expenditure"
+    elif gl_str.startswith("1") or gl_str.startswith("4"):
+        account_type = "Revenue"
+    elif gl_str.startswith("2") or gl_str.startswith("3"):
+        account_type = "Balance Sheet"
+
+    date_str = _normalize_date(posting_date)
+
+    # Minimal schema — names/descriptions looked up at render time
+    # from docTypes.json, objectCodes.json, chartOfAccounts.json
+    return {
+        "costCenter": str(cost_center) if cost_center else "",
+        "functionalArea": str(func_area) if func_area else "",
+        "glAccount": gl_str,
+        "amount": amount_val,
+        "debitCredit": str(debit_credit_ind) if debit_credit_ind else "",
+        "postingDate": date_str,
+        "postingPeriod": _normalize_int(posting_period),
+        "docType": str(doc_type) if doc_type else "",
+        "docNumber": str(doc_number) if doc_number else "",
+        "docItem": str(doc_item) if doc_item else "",
+        "objectCategory": obj_cat_code or "",
+        "accountType": account_type,
+        "grant": str(grant) if grant and grant != "NOT RELEVANT" else "",
+    }
+
+
+def _dedup_key(t):
+    """Build a unique key for deduplication."""
+    return (t["docNumber"], t["docItem"], t["glAccount"],
+            t["postingDate"], round(t["amount"], 2), t["debitCredit"])
+
+
 def load_transactions(object_codes, function_codes, doc_types):
+    """Load from both the YTD file (Jul-Apr) and the original Dec file, deduping."""
+    transactions = []
+    seen = set()
+
+    # Load YTD file first (10 monthly tabs)
+    print("  Loading YTD workbook (Jul 2025 - Apr 2026)...")
+    wb = openpyxl.load_workbook(YTD_TRANSACTION_FILE, read_only=True)
+    for sheet_name in wb.sheetnames:
+        ws = wb[sheet_name]
+        sheet_count = 0
+        for row in ws.iter_rows(min_row=2, values_only=True):
+            t = _row_to_transaction(row, object_codes, doc_types)
+            if t is None:
+                continue
+            k = _dedup_key(t)
+            if k in seen:
+                continue
+            seen.add(k)
+            transactions.append(t)
+            sheet_count += 1
+        print(f"    {sheet_name}: {sheet_count} rows")
+    wb.close()
+
+    # Load original file and add non-duplicates
+    print("  Loading original Dec file and deduping...")
     wb = openpyxl.load_workbook(TRANSACTION_FILE, read_only=True)
     ws = wb["Detail GL Transaction Report"]
-
-    transactions = []
+    added = 0
+    skipped = 0
     for row in ws.iter_rows(min_row=2, values_only=True):
-        (biz_area, fund, cost_center, grant, state_approp, agency_approp,
-         func_area, cost_element, posting_period, fiscal_year, posting_date,
-         doc_type, doc_number, doc_item, ref_doc_number, ref_doc_item,
-         gl_account, posting_key, debit_credit_ind, amount) = row
-
-        if biz_area is None:
+        t = _row_to_transaction(row, object_codes, doc_types)
+        if t is None:
             continue
-
-        gl_str = str(gl_account) if gl_account else ""
-        amount_val = float(amount) if amount else 0.0
-
-        # Map to object code category
-        obj_cat_code = gl_to_object_category(gl_str)
-        obj_cat_name = ""
-        if obj_cat_code and obj_cat_code in object_codes:
-            obj_cat_name = object_codes[obj_cat_code]["name"]
-
-        # More detailed object code
-        obj_detail_code = gl_to_object_detail(gl_str)
-        obj_detail_name = ""
-        if obj_detail_code and obj_detail_code in object_codes:
-            obj_detail_name = object_codes[obj_detail_code]["name"]
-
-        # Determine if revenue or expenditure based on GL prefix
-        is_expenditure = gl_str.startswith("5")
-        is_revenue = gl_str.startswith("1") or gl_str.startswith("4")
-        is_balance_sheet = gl_str.startswith("2") or gl_str.startswith("3")
-
-        account_type = "Other"
-        if is_expenditure:
-            account_type = "Expenditure"
-        elif is_revenue:
-            account_type = "Revenue"
-        elif is_balance_sheet:
-            account_type = "Balance Sheet"
-
-        # Format posting date
-        date_str = ""
-        if isinstance(posting_date, datetime):
-            date_str = posting_date.strftime("%Y-%m-%d")
-
-        doc_type_desc = doc_types.get(str(doc_type), "") if doc_type else ""
-
-        transactions.append({
-            "costCenter": str(cost_center) if cost_center else "",
-            "functionalArea": str(func_area) if func_area else "",
-            "glAccount": gl_str,
-            "amount": amount_val,
-            "debitCredit": str(debit_credit_ind),
-            "postingDate": date_str,
-            "postingPeriod": int(posting_period) if posting_period else 0,
-            "docType": str(doc_type) if doc_type else "",
-            "docTypeDesc": doc_type_desc,
-            "docNumber": str(doc_number) if doc_number else "",
-            "objectCategory": obj_cat_code or "",
-            "objectCategoryName": obj_cat_name,
-            "objectDetail": obj_detail_code or "",
-            "objectDetailName": obj_detail_name,
-            "accountType": account_type,
-            "grant": str(grant) if grant and grant != "NOT RELEVANT" else "",
-        })
-
+        k = _dedup_key(t)
+        if k in seen:
+            skipped += 1
+            continue
+        seen.add(k)
+        transactions.append(t)
+        added += 1
+    print(f"    Added {added} new, skipped {skipped} duplicates")
     wb.close()
+
     return transactions
 
 
@@ -332,7 +400,22 @@ def main():
             json.dump(data, f, indent=2)
         print(f"  Wrote {path}")
 
-    write_json("transactions.json", transactions)
+    # Transactions: use compact columnar format (schema + rows as arrays)
+    # and write to /public so Vite serves it as a static asset rather than
+    # trying to transform/bundle the 57MB file as a JS module.
+    os.makedirs(PUBLIC_DIR, exist_ok=True)
+    tx_schema = [
+        "costCenter", "functionalArea", "glAccount", "amount", "debitCredit",
+        "postingDate", "postingPeriod", "docType", "docNumber", "docItem",
+        "objectCategory", "accountType", "grant",
+    ]
+    tx_rows = [[t[k] for k in tx_schema] for t in transactions]
+    tx_compact = {"schema": tx_schema, "rows": tx_rows}
+    tx_path = f"{PUBLIC_DIR}/transactions.json"
+    with open(tx_path, "w") as f:
+        # No indent for transactions — keeps file small
+        json.dump(tx_compact, f, separators=(",", ":"))
+    print(f"  Wrote {tx_path}")
     write_json("summaryByObject.json", summary_by_object)
     write_json("summaryByFunction.json", summary_by_function)
     write_json("summaryByCostCenter.json", summary_by_cost_center)

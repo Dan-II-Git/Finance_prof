@@ -1,0 +1,12 @@
+@media print {
+  @page { size: letter landscape; margin: 0.5in; }
+  body { background: #FFFFFF !important; }
+  .sidebar, .longitudinal-export-bar, .longitudinal-audience-toggle,
+  .longitudinal-district-selector, .longitudinal-no-print { display: none !important; }
+  .main-content { margin-left: 0 !important; padding: 0 !important; }
+  .longitudinal-root { background: #FFFFFF !important; }
+  .longitudinal-card { box-shadow: none !important; border: 1px solid #7E8C9E; page-break-inside: avoid; }
+  .longitudinal-chart-wrap { page-break-inside: avoid; }
+  .longitudinal-drilldown table { page-break-inside: auto; }
+  .longitudinal-drilldown tr { page-break-inside: avoid; }
+}

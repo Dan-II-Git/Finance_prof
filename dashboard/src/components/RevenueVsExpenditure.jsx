@@ -37,7 +37,7 @@ export default function RevenueVsExpenditure() {
     <div>
       <div className="page-header">
         <h2>Revenue vs Expenditure</h2>
-        <p>Comparison of revenue sources against expenditure categories — December 2025</p>
+        <p>Comparison of revenue sources against expenditure categories — FY 2026 YTD (Jul 2025 – Apr 2026)</p>
       </div>
 
       <div className="stats-grid">
