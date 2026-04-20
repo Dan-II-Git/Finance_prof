@@ -1,12 +1,12 @@
 # Modeling
 
-How the dashboard generates three-year projections with 80% confidence bands from four years of fiscal history. All logic lives in `models/projection.py` (pure NumPy + stdlib) and is driven by `scripts/run_projections.py`.
+How the dashboard generates three-year projections with 80% confidence bands from the active three-year window of fiscal history (FY2022-23 – FY2024-25; FY2021-22 is excluded from the active dataset — see [discovery/requirements.md](discovery/requirements.md) decision record). All logic lives in `models/projection.py` (pure NumPy + stdlib) and is driven by `scripts/run_projections.py`.
 
 ## Candidate models
 
 For every (district, statement_type, code) series, three candidates are fit on the available training window:
 
-1. **Linear OLS** — least-squares fit of `amount = a + b · year_index`. Works well on steady growth or decline; robust to modest noise when only 3-4 training points are available.
+1. **Linear OLS** — least-squares fit of `amount = a + b · year_index`. Works well on steady growth or decline; robust to modest noise when only 2-3 training points are available (the current regime after FY2021-22 was excluded).
 2. **CAGR** (Compound Annual Growth Rate) — fits a constant-growth multiplier. Useful when revenue grows proportionally rather than additively.
 3. **Exponential smoothing** — simple or Holt's linear-trend form, depending on whether the series shows a clear trend. Damped; useful when recent observations should weigh more heavily.
 

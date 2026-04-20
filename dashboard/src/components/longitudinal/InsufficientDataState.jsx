@@ -1,5 +1,5 @@
 export default function InsufficientDataState({ message }) {
-  const msg = message || 'No projection — insufficient historical data (need 4 FYs).';
+  const msg = message || 'No projection — insufficient historical data (need at least 2 non-null FYs).';
   return (
     <div
       role="status"

@@ -13,7 +13,7 @@ Finance/
 ├── VERIFICATION.md                      Per-phase verifier record
 │
 ├── Auditing/                            Raw SCDE workbooks (input)
-│   └── Statements/                        8 xlsx files: 4 FYs × {Revenue, Expenditure}
+│   └── Statements/                        8 xlsx files: 4 FYs × {Revenue, Expenditure} (FY21-22 retained on disk, excluded from active dataset)
 ├── Chart of Accounts.xlsx               Authoritative accounting code catalog
 ├── SC_Accounting_Codes_FY2526.xlsx      FY25-26 accounting codes
 ├── SCDE Brand Guidelines (1).pdf        Brand reference for design tokens

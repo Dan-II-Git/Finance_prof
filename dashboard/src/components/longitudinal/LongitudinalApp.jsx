@@ -74,7 +74,7 @@ export default function LongitudinalApp() {
             margin: 0,
             fontSize: 'var(--fs-sm)',
             color: 'var(--color-brand-tertiary)',
-          }}>Four fiscal years of history and three years of projections with 80% confidence bands.</p>
+          }}>Three fiscal years of history (FY2022-23 – FY2024-25) and three years of projections with 80% confidence bands.</p>
         </div>
         <AudienceToggle value={audience} onChange={setAudience} />
       </header>
@@ -101,7 +101,7 @@ export default function LongitudinalApp() {
         color: 'var(--color-brand-tertiary)',
         marginTop: 'var(--space-6)',
       }}>
-        Data through FY2024-25. Projections generated 2026-04-19. No projection = insufficient historical data (need 4 FYs).
+        Data FY2022-23 through FY2024-25. Projections generated 2026-04-19. No projection = insufficient historical data (fewer than 2 non-null FYs).
       </footer>
     </div>
   );

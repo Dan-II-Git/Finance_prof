@@ -6,6 +6,8 @@ Snapshot of files considered input to this project. Captured 2026-04-19.
 
 Eight workbooks covering four fiscal years × two statement types. Shape is consistent across years (111 district columns; 144 expenditure rows; 274 revenue rows). Each workbook has two sheets: a detail sheet keyed on district, and a `… - Districts` summary sheet with Regular / Special / State totals (used for reconciliation).
 
+> **Active dataset scope (updated 2026-04-19):** FY2021-22 workbooks are retained on disk for auditability but **excluded** from the active extract. The pipeline runs on FY2022-23, FY2023-24, FY2024-25 only. See the decision record in [requirements.md](requirements.md).
+
 | File                                    | Sheets                                  | Districts | Rows |
 |-----------------------------------------|-----------------------------------------|-----------|------|
 | `Revenue FY2021-22.xlsx`                | `Revenues`, `Revenues - Districts`      | 111       | 274  |

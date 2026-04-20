@@ -1,12 +1,12 @@
 # User Guide
 
-This dashboard shows how a South Carolina public school district's **revenue** and **expenditure** totals have changed over the past four fiscal years, and projects them three fiscal years forward with a confidence band. It is aimed at two audiences: the general public (default) and budget/finance analysts (via a toggle).
+This dashboard shows how a South Carolina public school district's **revenue** and **expenditure** totals have changed over the past three fiscal years (FY2022-23 – FY2024-25) and projects them three fiscal years forward with a confidence band. It is aimed at two audiences: the general public (default) and budget/finance analysts (via a toggle).
 
 If you're a member of the public: you can safely ignore the analyst toggle. Everything you need is visible on the default view.
 
 ## What the dashboard shows
 
-- **Today:** Revenue and expenditure totals for five pilot districts (Greenville 01, Charleston 01, Richland 01, Abbeville 60, SC Public Charter School District) across FY2021-22 through FY2024-25, plus a 3-year projection (FY2025-26, FY2026-27, FY2027-28).
+- **Today:** Revenue and expenditure totals for five pilot districts (Greenville 01, Charleston 01, Richland 01, Abbeville 60, SC Public Charter School District) across FY2022-23 through FY2024-25, plus a 3-year projection (FY2025-26, FY2026-27, FY2027-28). FY2021-22 workbooks remain on disk but are excluded from the active dataset.
 - **Eventually:** Same treatment for all 111 SC districts. The pipeline supports this already — see [data-pipeline.md](data-pipeline.md).
 
 ## Picking a district

@@ -1,10 +1,10 @@
 # SCDE District Financial Longitudinal Dashboard
 
-A prototype dashboard that turns eight years of South Carolina Department of Education (SCDE) district-level Revenue and Expenditure statements into a longitudinal, projected view of district finances. Five pilot districts are wired end-to-end today; the architecture scales to all 111 statewide.
+A prototype dashboard that turns the most recent three years of South Carolina Department of Education (SCDE) district-level Revenue and Expenditure statements into a longitudinal, projected view of district finances. Five pilot districts are wired end-to-end today; the architecture scales to all 111 statewide. (FY2021-22 data is retained in the repo but excluded from the active dataset — see `docs/discovery/requirements.md`.)
 
 ## Features
 
-- **Pilot district coverage** — Greenville 01, Charleston 01, Richland 01, Abbeville 60, and SC Public Charter School District across FY2021-22 through FY2024-25.
+- **Pilot district coverage** — Greenville 01, Charleston 01, Richland 01, Abbeville 60, and SC Public Charter School District across FY2022-23 through FY2024-25.
 - **Longitudinal view** — Revenue and expenditure history aligned on one timeline, with the most recent year clearly distinguished from prior actuals.
 - **3-year projection** — FY2025-26, FY2026-27, FY2027-28 with 80% confidence bands. Projection method (linear / CAGR / exp-smoothing) is auto-selected per series via leave-last-out MAPE; band widens with horizon year; partial-FY series get a 25% band pad.
 - **Tiered views** — Public view (plain-language labels, jargon in tooltips) and an analyst toggle that exposes raw object/function codes, per-series method, and backtest MAPE.

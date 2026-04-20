@@ -61,6 +61,20 @@
 - **Cost-center source-of-truth:** The Revenue/Expenditure workbooks key on object+function codes; cost-center mapping may need to come from `Chart of Accounts.xlsx` or the existing `dashboard/src/data/coaCombinations.json`. Phase 2 Schema Worker to resolve.
 - **Exact repo name** for Phase 7 — deferred to Phase 7 gate.
 
+## Post-Discovery Decisions
+
+### 2026-04-19 — Exclude FY2021-22 from the active dataset
+
+- **Decision:** The pipeline and app run on FY2022-23, FY2023-24, FY2024-25 only. FY2021-22 workbooks remain on disk in `Auditing/Statements/` for auditability and future re-enablement, but are skipped by the extractor via `--exclude-fy FY2021-22` by default.
+- **Rationale:** User directive (no reason recorded in this rerun). Orchestrator proceeded without further reason-gathering to respect a terse directive.
+- **Impact:**
+  - Long-format row count: 7,940 → **5,955**.
+  - Pilot-totals records: 40 → **30**.
+  - Backtest training window (non-partial series): FY2022-23..FY2023-24 only — 2 points, which means **exp-smoothing is no longer eligible in the backtest window** (needs ≥3). Linear and CAGR only.
+  - Method mix shifted: CAGR competitiveness up; exp-smoothing share down.
+  - Headline backtest error metrics changed (see `docs/modeling/backtest_report.md`). The MAPE caveat still applies.
+- **Reversibility:** Drop the `--exclude-fy FY2021-22` flag from the recipe in `docs/data-pipeline.md` and re-run the pipeline. No schema change required.
+
 ## Non-Goals (for the prototype)
 
 - Individual-student or school-level data. District-level aggregates only.
