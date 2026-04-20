@@ -516,3 +516,71 @@ All three template acceptance criteria met:
 - `docs/contributing.md` §"Repo layout" calls out `SCDE Brand Guidelines (1).pdf` and `SC_Accounting_Codes_FY2526.xlsx` at the root — both present. It omits a few transient files (`4-3 FMEDDW.xlsx`, `Agency Master Data.XLSX`, `Detail Transaction Report*.xlsx`) that are in the repo root but not part of the pipeline. Not a doc bug; those are outside the longitudinal scope.
 - `docs/architecture.md` §"Component tree" and `contributing.md` §"Repo layout" both reference `ExportControls.jsx`/`AudienceToggle.jsx`/etc.; all 9 longitudinal components verified present under `dashboard/src/components/longitudinal/`.
 - Docs reference `numpy`, `openpyxl`, `jsonschema` as Python dependencies — no `requirements.txt` is committed, but contributing.md gives the `pip install` one-liner. Acceptable for a prototype; a follow-up could add a pinned `requirements.txt`.
+
+---
+
+## Phase 7 — GitHub Publication (Verifier 7)
+
+### Remote head vs local HEAD
+| Source | SHA |
+|---|---|
+| local `git rev-parse HEAD` | `ca2d9fc28bfdb35e068c8019ac7facd37ca50dd6` |
+| `git ls-remote https://github.com/Dan-II-Git/Finance_prof.git refs/heads/main` | `ca2d9fc28bfdb35e068c8019ac7facd37ca50dd6` |
+| Match | YES |
+
+Tracking branch: `* main ca2d9fc [origin/main] Execute agent tree: longitudinal + projection dashboard`. Working tree clean except for the Phase 7 addendum file (`?? AGENT_REPORT_PHASE7.md`), as expected.
+
+### CI workflow sanity (`.github/workflows/ci.yml`)
+- YAML parses cleanly (`yaml.safe_load` succeeded).
+- Triggers: `push.branches=[main]`, `pull_request.branches=[main]`.
+- Jobs present: `frontend`, `data-smoke`, `pii-scan`.
+- Runtime status on GitHub Actions cannot be observed from this host (no `gh` CLI, and an HTTP client isn't available here). Workflow file is present on origin (it's in the pushed commit) and is syntactically valid.
+
+### PII / secret scan (final, full repo)
+Pattern: `(\b\d{3}-\d{2}-\d{4}\b|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{36}|BEGIN (RSA\|OPENSSH) PRIVATE KEY)` excluding `.git/` and `node_modules/`. Result: **zero matches**.
+
+### .gitignore adequacy
+All spot-checked entries are present in `.gitignore`: `node_modules/`, `dashboard/dist/`, `.env`, `.env.local`, `__pycache__/`, `.venv/`. Also ignores `dist/`, `.claude/`, `*.zip`, `venv/`, and the known large source xlsx files at repo root.
+
+### Top-5 largest tracked files
+| Bytes | Path |
+|---:|---|
+| 59,300,475 | `dashboard/public/transactions.json` |
+| 21,731,269 | `SCDE Brand Guidelines (1).pdf` |
+|  5,199,460 | `dashboard/src/data/coaCombinations.json` |
+|  3,729,093 | `data/processed/districts_longitudinal.json` |
+|  3,729,093 | `dashboard/public/data/longitudinal.json` |
+
+Files over the GitHub 50 MB soft cap: only `dashboard/public/transactions.json` (~56.55 MB) — matches the warning noted in Phase 7. No *other* tracked file exceeds 50 MB. `SCDE Brand Guidelines (1).pdf` at ~20.7 MB is under the cap but worth noting.
+
+### Human-gate trace (`AGENT_REPORT_PHASE7.md`)
+§"Human-gate compliance" explicitly records:
+- (a) Push approval: "User confirmed `create repo + push`".
+- (b) Visibility choice: "visibility `public`".
+- (c) Repo target: recorded pivot from `scde-finance-dashboard` to `Dan-II-Git/Finance_prof` and remote reconfiguration.
+- "No push happened before explicit approval."
+
+### README screenshot reference
+`README.md` line 14: `![Longitudinal desktop screenshot](docs/screenshots/longitudinal-desktop.svg)`. `git ls-files` confirms `docs/screenshots/longitudinal-desktop.svg` is tracked (along with `longitudinal-drilldown.svg`).
+
+### PASS / FAIL matrix
+| # | Criterion | Result |
+|---|---|---|
+| 1 | Remote exists + head SHA matches local HEAD (adapted from `gh repo view`) | PASS |
+| 2 | CI workflow present, YAML valid, correct triggers + jobs (runtime status unobservable from host) | PASS (with observability caveat) |
+| 3 | No secrets or raw PII in repo | PASS |
+| 4 | Explicit user approval obtained before push | PASS |
+| — | Tracking branch set correctly | PASS |
+| — | .gitignore adequate | PASS |
+| — | Large-file census (only pre-flagged file >50 MB) | PASS |
+| — | Human-gate trace in addendum | PASS |
+| — | README screenshot reference tracked | PASS |
+
+Overall Phase 7 verdict: **PASS**.
+
+### Follow-up recommendations (non-blocking)
+- **`dashboard/public/transactions.json` (56.55 MB):** choose between (i) migrate to Git LFS (`git lfs track "dashboard/public/transactions.json"` + rewrite), (ii) regenerate at build time from source in `Auditing/` and add to `.gitignore`, or (iii) prune from history with `git filter-repo` if the file is no longer needed for the longitudinal dashboard. Option (ii) is lightest; option (iii) is the only one that reclaims clone-size.
+- **github.com metadata:** repo description and topics were not set by the publication step. Suggest setting description to match README tagline and adding topics like `finance-dashboard`, `react`, `vite`, `scde`. Cosmetic only.
+- **CI runtime visibility:** since there is no `gh` CLI on this host, a future run should either install `gh` or have the user paste the Actions run URL into the report so the green/red status is captured in writing.
+- **Pinned Python deps:** add a `requirements.txt` matching the `pip install openpyxl jsonschema numpy` line in `ci.yml` so local and CI environments stay in sync.
+- **`SCDE Brand Guidelines (1).pdf` (~20.7 MB):** under the cap but large for a git-tracked binary; consider LFS or moving to a release asset if the repo grows.
