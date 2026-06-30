@@ -11,6 +11,8 @@ Usage:
     python scripts/extract_longitudinal.py --districts all
     python scripts/extract_longitudinal.py --districts pilot
     python scripts/extract_longitudinal.py --districts "Greenville 01,Charleston 01"
+    python scripts/extract_longitudinal.py --exclude-fy FY2021-22
+    python scripts/extract_longitudinal.py --exclude-fy FY2021-22 --exclude-fy FY2022-23
 
 Outputs (relative to repo root):
     data/processed/districts_longitudinal.json
@@ -213,13 +215,15 @@ def compute_reconciliation(long_rows, totals):
 
 
 def compute_yoy_outliers(long_rows, threshold_pct=100.0):
-    """Flag |YoY %| > threshold_pct for each (district, statement, code) across 4 FYs."""
+    """Flag |YoY %| > threshold_pct for each (district, statement, code) across the FYs present."""
     series = defaultdict(dict)
+    present_fys = set()
     for r in long_rows:
         key = (r["district"], r["statement_type"], r["code"], r["code_description"])
         series[key][r["fiscal_year"]] = r["amount"]
+        present_fys.add(r["fiscal_year"])
 
-    fys = ["FY2021-22", "FY2022-23", "FY2023-24", "FY2024-25"]
+    fys = sorted(present_fys)
     outliers = []
     for key, by_fy in series.items():
         for i in range(1, len(fys)):
@@ -384,11 +388,23 @@ def main():
         default="pilot",
         help='"all" | "pilot" | comma-separated district names',
     )
+    ap.add_argument(
+        "--exclude-fy",
+        action="append",
+        default=[],
+        help='Fiscal year to exclude (e.g. "FY2021-22"). Repeat for multiple.',
+    )
     args = ap.parse_args()
 
-    # Pre-scan headers across all workbooks to build master district list
+    excluded = set(args.exclude_fy or [])
+    active_workbooks = [w for w in WORKBOOKS if w[3] not in excluded]
+    if excluded:
+        print(f"[extract] Excluding FYs: {sorted(excluded)}")
+        print(f"[extract] Active workbooks: {len(active_workbooks)} (of {len(WORKBOOKS)})")
+
+    # Pre-scan headers across all active workbooks to build master district list
     master_headers = []
-    for rel, sheet, *_ in WORKBOOKS:
+    for rel, sheet, *_ in active_workbooks:
         full = os.path.join(REPO_ROOT, rel)
         wb = openpyxl.load_workbook(full, data_only=True, read_only=True)
         ws = wb[sheet]
@@ -407,7 +423,7 @@ def main():
     all_long_rows = []
     all_totals = []
     missing_by_wb = {}
-    for rel, sheet, stmt, fy, trow in WORKBOOKS:
+    for rel, sheet, stmt, fy, trow in active_workbooks:
         print(f"[extract] {rel} ...")
         rows, totals, missing = extract_workbook(
             rel, sheet, stmt, fy, trow, district_scope
@@ -443,7 +459,7 @@ def main():
     unknown = unknown_codes(all_long_rows)
     write_quality_report(
         report_path, recon, outliers, unknown,
-        district_scope, len(WORKBOOKS), len(all_long_rows), missing_by_wb,
+        district_scope, len(active_workbooks), len(all_long_rows), missing_by_wb,
     )
     print(f"[extract] wrote {report_path}")
 

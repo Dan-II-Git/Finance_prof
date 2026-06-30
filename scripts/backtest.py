@@ -2,7 +2,7 @@
 Phase 3 — backtest
 ==================
 
-Holds out FY2024-25 for non-partial series, trains on FY2021-22..FY2023-24,
+Holds out FY2024-25 for non-partial series, trains on the pre-holdout FYs present in the active dataset (FY2022-23..FY2023-24 after FY2021-22 was excluded),
 and compares the predicted FY2024-25 value to actual.
 
 Outputs ``docs/modeling/backtest_report.md`` with per-district,
@@ -37,8 +37,12 @@ sys.path.insert(0, str(_ROOT))
 from models.projection import fit_and_project  # noqa: E402
 from scripts.run_projections import compute_partial_fy_flags  # noqa: E402
 
+# Full history list the script is aware of. The actual active FYs are
+# whatever appears in data/processed/districts_longitudinal.json —
+# FY2021-22 has been excluded from the active dataset; the lookup still
+# works because missing FYs just return None.
 HISTORY_FYS = ["FY2021-22", "FY2022-23", "FY2023-24", "FY2024-25"]
-TRAIN_FYS = HISTORY_FYS[:3]  # FY21-22..FY23-24
+TRAIN_FYS = HISTORY_FYS[:3]  # training window: pre-holdout years
 HOLDOUT_FY = HISTORY_FYS[3]  # FY24-25
 
 INPUT = _ROOT / "data" / "processed" / "districts_longitudinal.json"
@@ -189,9 +193,11 @@ def main():
     lines = []
     lines.append("# Phase 3 Backtest Report\n")
     lines.append("Held out FY2024-25 for non-partial series; trained on "
-                 "FY2021-22..FY2023-24 and projected one step ahead. "
+                 "FY2022-23..FY2023-24 and projected one step ahead. "
                  "Metrics are MAPE (unweighted over |actual|>0 rows) and "
-                 "dollar-weighted RMSE (weights = |actual|).\n")
+                 "dollar-weighted RMSE (weights = |actual|). With only 2 "
+                 "training points exp-smoothing is ineligible (needs ≥3), "
+                 "so the backtest method mix is linear + CAGR only.\n")
     lines.append(f"- Series scored: **{len(scored)}**")
     lines.append(f"- Skipped (partial-FY flag): **{skipped_partial}**")
     lines.append(f"- Skipped (no FY24-25 actual): **{skipped_no_actual}**")
@@ -203,6 +209,17 @@ def main():
     lines.append("## Overall\n")
     lines.append(f"- MAPE (n={n_mape}/{n_total}): **{overall_mape:.4f}**  (= {overall_mape*100:.2f}%)")
     lines.append(f"- Dollar-weighted RMSE: **${overall_wrmse:,.0f}**")
+    lines.append("")
+    lines.append(
+        "> **Reading MAPE in this report.** MAPE divides the error by the "
+        "actual value, so any series whose actual FY2024-25 amount is close "
+        "to zero produces enormous percentage errors even when the dollar "
+        "error is trivial. The headline MAPE is dominated by these "
+        "small-denominator rows. For the cleaner accuracy signal, read the "
+        "**dollar-weighted RMSE** — it answers \"how wrong, in dollars, "
+        "weighted by series size.\" Per-district MAPEs should be read the "
+        "same way: treat wRMSE as primary, MAPE as a tail-risk diagnostic."
+    )
     lines.append("")
 
     # Per district
@@ -277,7 +294,7 @@ def main():
             lines.append(f"- District: `{pick['district']}`")
             lines.append(f"- Statement: `{pick['statement_type']}`")
             lines.append(f"- Code: `{pick['code']}`")
-            lines.append(f"- Training values (FY21-22..FY23-24): `{pick['train']}`")
+            lines.append(f"- Training values (FY22-23..FY23-24): `{pick['train']}`")
             lines.append("- Method: `insufficient_data` (fewer than 2 non-null points)")
             lines.append("")
         else:

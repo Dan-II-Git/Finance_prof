@@ -4,10 +4,11 @@ How raw SCDE workbooks become the JSON artifacts the dashboard fetches. Every st
 
 ## Inputs
 
-- **Eight district financial Statements** under `Auditing/Statements/`:
+- **Eight district financial Statements** under `Auditing/Statements/` (FY2021-22 retained on disk but **excluded** from the active dataset — see `docs/discovery/requirements.md` decision record):
   - `Revenue FY2021-22.xlsx`, `Revenue FY2022-23.xlsx`, `Revenue FY2023-24.xlsx`, `Revenue FY2024-25.xlsx`
   - `Expenditure FY2021-22.xlsx`, `Expenditure FY2022-23.xlsx`, `Expenditure FY2023-24.xlsx`, `Expenditure FY2024-25.xlsx`
   - Each workbook: 111 district columns, 144 expenditure rows (or 274 revenue rows), two sheets (`<Type>` + `<Type> - Districts` summary).
+- **Active fiscal years:** FY2022-23, FY2023-24, FY2024-25 (3 years).
 - **Chart of Accounts** — `Chart of Accounts.xlsx` at the repo root. Authoritative function/revenue-source catalog (used for label mapping when widening scope).
 
 Full inventory: [discovery/data-inventory.md](discovery/data-inventory.md).
@@ -15,11 +16,12 @@ Full inventory: [discovery/data-inventory.md](discovery/data-inventory.md).
 ## Command recipe
 
 ```bash
-# Step 1: extract the 8 workbooks into canonical long format
-python scripts/extract_longitudinal.py
+# Step 1: extract workbooks into canonical long format
+#         (FY2021-22 excluded from the active dataset)
+python scripts/extract_longitudinal.py --exclude-fy FY2021-22
 #   Writes:
-#     data/processed/districts_longitudinal.json   (7,940 rows for pilot districts)
-#     data/processed/pilot_totals.json             (40 authoritative totals)
+#     data/processed/districts_longitudinal.json   (5,955 rows for pilot districts × 3 FYs)
+#     data/processed/pilot_totals.json             (30 authoritative totals)
 #     data/processed/quality_report.md             (reconciliation + YoY outliers)
 
 # Step 2: fit and project every series
@@ -41,8 +43,8 @@ cp data/processed/pilot_totals.json            dashboard/public/data/pilot_total
 
 | Artifact | Expected | Observed |
 |---|---|---|
-| Long-format rows (pilot) | 5 districts × 4 FYs × (264 revenue leaves + 133 expenditure leaves) = **7,940** | 7,940 |
-| Pilot totals | 5 × 4 × 2 = **40** | 40 |
+| Long-format rows (pilot, FY21-22 excluded) | 5 districts × 3 FYs × (264 revenue leaves + 133 expenditure leaves) = **5,955** | 5,955 |
+| Pilot totals | 5 × 3 × 2 = **30** | 30 |
 | Reconciliation max `pct_error` | ≤ 0.5% (acceptance) | 0.000000% |
 | Triples above threshold | 0 | 0 |
 | Projection series | 5 × 2 × (avg codes) = **1,980** | 1,980 |

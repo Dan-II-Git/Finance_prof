@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SCDE Transportation Office — Budget Dashboard FY 2025-26</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --dark:#2F3D4C; --white:#FFFFFF; --cream:#FCEFD8; --gold:#F1BA55;
+  --steel:#43718B; --lgray:#D8D8D8; --slblue:#A2B3C6; --mgray:#7F7F7F; --bg:#F4F6F8;
+  --green:#2a7a4b; --red:#b86000; --redbg:#fef3e2; --greenbg:#e8f4ee;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Source Sans 3',sans-serif;background:var(--bg);color:var(--dark);min-height:100vh;}
+
+/* HEADER */
+header{background:var(--dark);position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.25);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 32px;border-bottom:3px solid var(--gold);}
+.header-brand{display:flex;align-items:center;gap:14px;}
+.header-logo{width:38px;height:38px;background:var(--gold);border-radius:4px;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:900;font-size:16px;color:var(--dark);flex-shrink:0;}
+.header-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--white);letter-spacing:.3px;}
+.header-sub{font-size:11px;color:var(--slblue);text-transform:uppercase;letter-spacing:1.2px;margin-top:1px;}
+.header-meta .fy{font-size:22px;font-weight:700;color:var(--gold);font-family:'Playfair Display',serif;}
+.header-meta .asof{font-size:11px;color:var(--slblue);text-transform:uppercase;letter-spacing:1px;text-align:right;}
+
+/* NAV */
+nav{background:var(--dark);display:flex;padding:0 32px;}
+nav button{background:none;border:none;color:var(--slblue);font-family:'Source Sans 3',sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:10px 18px;cursor:pointer;border-bottom:3px solid transparent;transition:color .2s,border-color .2s;white-space:nowrap;}
+nav button:hover{color:var(--white);}
+nav button.active{color:var(--gold);border-bottom-color:var(--gold);}
+
+/* MAIN */
+main{padding:28px 32px 48px;max-width:1400px;margin:0 auto;}
+.tab-panel{display:none;}
+.tab-panel.active{display:block;}
+
+/* SECTION HEADING */
+.section-heading{display:flex;align-items:center;gap:12px;margin-bottom:20px;}
+.section-heading h2{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--dark);white-space:nowrap;}
+.accent-bar{height:3px;flex:1;background:var(--gold);border-radius:2px;}
+.badge{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;background:var(--steel);color:var(--white);padding:3px 10px;border-radius:20px;white-space:nowrap;}
+
+/* KPI CARDS */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:24px;}
+.kpi-card{background:var(--white);border-radius:10px;padding:18px 20px;border-top:4px solid var(--steel);box-shadow:0 1px 6px rgba(0,0,0,.07);transition:transform .18s,box-shadow .18s;}
+.kpi-card:hover{transform:translateY(-2px);box-shadow:0 4px 18px rgba(0,0,0,.12);}
+.kpi-card.gold{border-top-color:var(--gold);}
+.kpi-card.cream{border-top-color:#e8a820;background:#fffbf2;}
+.kpi-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.1px;color:var(--mgray);margin-bottom:6px;}
+.kpi-value{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--dark);line-height:1;}
+.kpi-sub{font-size:11px;color:var(--mgray);margin-top:5px;}
+.kpi-pct{font-size:11px;font-weight:700;margin-top:3px;}
+.kpi-pct.ok{color:var(--green);}
+.kpi-pct.warn{color:var(--red);}
+.prog-bar{margin-top:8px;height:5px;background:var(--lgray);border-radius:3px;overflow:hidden;}
+.prog-bar-fill{height:100%;border-radius:3px;background:var(--steel);}
+.prog-bar-fill.gold{background:var(--gold);}
+
+/* TABLES */
+.table-wrapper{background:var(--white);border-radius:10px;box-shadow:0 1px 6px rgba(0,0,0,.07);overflow:hidden;margin-bottom:24px;}
+.table-title{background:var(--dark);color:var(--white);padding:12px 20px;font-family:'Playfair Display',serif;font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;}
+.table-title .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);flex-shrink:0;}
+table{width:100%;border-collapse:collapse;}
+thead th{background:var(--steel);color:var(--white);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.9px;padding:10px 16px;text-align:right;}
+thead th:first-child{text-align:left;}
+tbody tr{border-bottom:1px solid #edf0f3;transition:background .15s;}
+tbody tr:hover{background:#f0f4f7;}
+tbody tr.section-header td{background:#f7f9fb;color:var(--steel);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:8px 16px;border-bottom:1px solid var(--lgray);}
+tbody tr.subtotal{background:var(--cream);font-weight:700;}
+tbody tr.grand-total{background:var(--dark);color:var(--white);font-weight:700;}
+tbody tr.grand-total td{border-bottom:none;}
+tbody td{padding:10px 16px;font-size:13px;text-align:right;}
+tbody td:first-child{text-align:left;font-weight:600;}
+tbody td.indent{text-indent:16px;font-weight:400;color:#444;}
+tbody td.indent2{text-indent:28px;font-weight:400;color:var(--mgray);}
+.pct-badge{display:inline-block;font-size:10px;font-weight:700;padding:2px 6px;border-radius:10px;background:var(--greenbg);color:var(--green);}
+.pct-badge.warn{background:var(--redbg);color:var(--red);}
+.pct-badge.dark{background:var(--steel);color:#fff;}
+.na-badge{display:inline-block;font-size:10px;font-weight:600;padding:2px 6px;border-radius:10px;background:#f0f4f7;color:var(--mgray);font-style:italic;}
+.placeholder-note{font-size:11px;color:var(--mgray);font-style:italic;}
+
+/* CHART GRID */
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:24px;}
+.chart-grid.wide-left{grid-template-columns:2fr 1fr;}
+.chart-grid.three{grid-template-columns:1fr 1fr 1fr;}
+@media(max-width:900px){.chart-grid,.chart-grid.wide-left,.chart-grid.three{grid-template-columns:1fr;}}
+.chart-card{background:var(--white);border-radius:10px;padding:20px;box-shadow:0 1px 6px rgba(0,0,0,.07);}
+.chart-card h3{font-family:'Playfair Display',serif;font-size:14px;font-weight:700;color:var(--dark);margin-bottom:3px;}
+.chart-sub{font-size:11px;color:var(--mgray);margin-bottom:14px;}
+
+/* SHOP TAB */
+.shop-controls{display:flex;align-items:center;gap:16px;margin-bottom:24px;flex-wrap:wrap;}
+.shop-controls label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.9px;color:var(--mgray);}
+.shop-select{font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:var(--dark);background:var(--white);border:2px solid var(--steel);border-radius:8px;padding:9px 14px;min-width:320px;cursor:pointer;outline:none;}
+.shop-select:focus{border-color:var(--gold);}
+.shop-summary-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px;}
+.shop-stat{background:var(--white);border-radius:8px;padding:14px 16px;border-left:4px solid var(--steel);box-shadow:0 1px 4px rgba(0,0,0,.06);}
+.shop-stat.gold{border-left-color:var(--gold);}
+.shop-stat-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--mgray);margin-bottom:4px;}
+.shop-stat-val{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--dark);}
+.shop-stat-pct{font-size:11px;font-weight:700;margin-top:2px;}
+
+/* FUND TOGGLE */
+.fund-toggle{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;}
+.fund-btn{font-family:'Source Sans 3',sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;padding:7px 14px;border-radius:20px;border:2px solid var(--lgray);background:var(--white);color:var(--mgray);cursor:pointer;transition:all .18s;}
+.fund-btn:hover{border-color:var(--steel);color:var(--steel);}
+.fund-btn.active{border-color:var(--steel);background:var(--steel);color:var(--white);}
+.fund-btn.all{border-color:var(--dark);background:var(--dark);color:var(--white);}
+
+/* PLACEHOLDER BANNER */
+.placeholder-banner{background:#f7f9fb;border:2px dashed var(--lgray);border-radius:8px;padding:16px 20px;margin-bottom:20px;display:flex;align-items:center;gap:12px;}
+.placeholder-banner .ph-icon{font-size:20px;}
+.placeholder-banner .ph-text{font-size:12px;color:var(--mgray);}
+.placeholder-banner .ph-text strong{color:var(--dark);}
+
+/* FOOTER */
+footer{background:var(--dark);border-top:3px solid var(--steel);color:var(--slblue);font-size:11px;padding:14px 32px;display:flex;justify-content:space-between;align-items:center;margin-top:40px;flex-wrap:wrap;gap:8px;}
+footer strong{color:var(--white);}
+
+/* ANIMATE */
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.tab-panel.active>*{animation:fadeUp .3s ease both;}
+.tab-panel.active>*:nth-child(2){animation-delay:.04s;}
+.tab-panel.active>*:nth-child(3){animation-delay:.08s;}
+.tab-panel.active>*:nth-child(4){animation-delay:.12s;}
+.tab-panel.active>*:nth-child(5){animation-delay:.16s;}
+.tab-panel.active>*:nth-child(6){animation-delay:.20s;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="header-brand">
+      <div class="header-logo">SC</div>
+      <div>
+        <div class="header-title">South Carolina Department of Education</div>
+        <div class="header-sub">Transportation Office &nbsp;·&nbsp; Budget Dashboard</div>
+      </div>
+    </div>
+    <div class="header-meta">
+      <div class="fy">FY 2025–26</div>
+      <div class="asof">As of May 31, 2026</div>
+    </div>
+  </div>
+  <nav>
+    <button class="active" onclick="showTab('overview',this)">Overview</button>
+    <button onclick="showTab('revenue',this)">Revenue</button>
+    <button onclick="showTab('expenditure',this)">Expenditures</button>
+    <button onclick="showTab('orf',this)">Operating Revenue Fund</button>
+    <button onclick="showTab('shops',this)">By Bus Shop</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ═══════════════════ TAB 1: OVERVIEW ═══════════════════ -->
+<div id="tab-overview" class="tab-panel active">
+
+  <div class="section-heading">
+    <h2>Revenues vs. Expenditures — All Funds</h2>
+    <div class="accent-bar"></div>
+    <div class="badge">FY 2025–26 YTD</div>
+  </div>
+
+  <!-- KPI row -->
+  <div class="kpi-grid">
+    <div class="kpi-card gold">
+      <div class="kpi-label">Total Revenues (All Funds)</div>
+      <div class="kpi-value">$285.2M</div>
+      <div class="kpi-sub">Approp + carry fwd + ORF earned</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total Expenditures YTD</div>
+      <div class="kpi-value">$202.1M</div>
+      <div class="kpi-sub">All categories, all shops</div>
+      <div class="kpi-pct ok">70.9% of revenues expended</div>
+      <div class="prog-bar"><div class="prog-bar-fill" style="width:70.9%"></div></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Encumbered</div>
+      <div class="kpi-value">$81.4M</div>
+      <div class="kpi-sub">Committed, not yet disbursed</div>
+    </div>
+    <div class="kpi-card cream">
+      <div class="kpi-label">Remaining Balance</div>
+      <div class="kpi-value">$48.3M</div>
+      <div class="kpi-sub">Unobligated as of 5/31/26</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">ORF Beginning Cash</div>
+      <div class="kpi-value">$4.91M</div>
+      <div class="kpi-sub">Carry-in to FY26 (ex. EPA)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">ORF Earned Revenue YTD</div>
+      <div class="kpi-value">$4.81M</div>
+      <div class="kpi-sub">Permits, gas sales, warranties…</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">EPA Rebate Revenue YTD</div>
+      <div class="kpi-value">$6.90M</div>
+      <div class="kpi-sub">Tracked separately (Fund 30350000)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Bus Shop Sites</div>
+      <div class="kpi-value">52</div>
+      <div class="kpi-sub">Active maintenance locations statewide</div>
+    </div>
+  </div>
+
+  <!-- Master Rev vs Exp Table -->
+  <div class="table-wrapper">
+    <div class="table-title"><span class="dot"></span>Revenues vs. Expenditures — Consolidated Summary, FY 2025–26</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Source / Category</th>
+          <th>Appropriations</th>
+          <th>Carry Forward / Begin Cash</th>
+          <th>YTD Actuals</th>
+          <th>Encumbered</th>
+          <th>Remaining</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- REVENUES -->
+        <tr class="section-header"><td colspan="6">REVENUES</td></tr>
+        <tr class="section-header" style="background:#edf4f8;"><td colspan="6" style="color:#2F3D4C;font-size:10px;font-style:italic;padding-left:20px;">General Fund (Fund 10010000)</td></tr>
+        <tr>
+          <td class="indent">GF Payroll &amp; Fringe</td>
+          <td>$14,812,872</td><td>—</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+          <td class="indent">GF Operating</td>
+          <td>$38,410,935</td><td>$13,226,458</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+          <td class="indent">Bus Shops Pass-Through</td>
+          <td>$99,950,077</td><td>—</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+          <td class="indent">EAA Transportation</td>
+          <td>$3,153,136</td><td>$7,907,207</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+          <td class="indent">EEDA Transportation</td>
+          <td>$608,657</td><td>$1,946,998</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+          <td class="indent">Bus Purchases</td>
+          <td>$8,015,506</td><td>$3,263,195</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+          <td class="indent">Bus Leases</td>
+          <td>$3,000,000</td><td>$5,002,741</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr class="section-header" style="background:#edf4f8;"><td colspan="6" style="color:#2F3D4C;font-size:10px;font-style:italic;padding-left:20px;">Education Improvement Act (Fund 49730000)</td></tr>
+        <tr>
+          <td class="indent">EIA Transportation Operating</td>
+          <td>$22,032,195</td><td>—</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr class="section-header" style="background:#edf4f8;"><td colspan="6" style="color:#2F3D4C;font-size:10px;font-style:italic;padding-left:20px;">Education Lottery Fund (Fund 43B10000)</td></tr>
+        <tr>
+          <td class="indent">School Bus Purchases</td>
+          <td>$8,841,213</td><td>$45,213,925</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr class="section-header" style="background:#edf4f8;"><td colspan="6" style="color:#2F3D4C;font-size:10px;font-style:italic;padding-left:20px;">Operating Revenue Fund — Earned Revenue (Fund 30350000)</td></tr>
+        <tr>
+          <td class="indent">ORF Beginning Cash Balance</td>
+          <td>—</td><td>$4,913,943</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+          <td class="indent">ORF Earned Revenue (ex. EPA)</td>
+          <td>—</td><td>—</td><td>$4,809,203</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+          <td class="indent">EPA Rebate Revenue</td>
+          <td>—</td><td>—</td><td>$6,900,000</td><td>—</td><td>—</td>
+        </tr>
+        <tr class="subtotal">
+          <td>TOTAL REVENUES</td>
+          <td>$198,824,591</td><td>$81,474,467</td><td>$11,709,203</td><td>—</td><td>—</td>
+        </tr>
+
+        <!-- EXPENDITURES -->
+        <tr class="section-header"><td colspan="6">EXPENDITURES (Source: Expenditure_Data — All Shops)</td></tr>
+        <tr>
+          <td class="indent">Personal Services</td>
+          <td>$21,700,800</td><td>—</td><td>$20,620,830</td><td>—</td><td>$1,079,970</td>
+        </tr>
+        <tr>
+          <td class="indent">Fringe Benefits</td>
+          <td>$10,998,995</td><td>—</td><td>$10,488,603</td><td>—</td><td>$510,392</td>
+        </tr>
+        <tr>
+          <td class="indent">Operating</td>
+          <td>$112,163,252</td><td>—</td><td>$64,367,240</td><td>$45,034,662</td><td>$2,761,350</td>
+        </tr>
+        <tr>
+          <td class="indent">Special Programs</td>
+          <td>$87,012,802</td><td>—</td><td>$33,921,176</td><td>$36,412,662</td><td>$16,679,000</td>
+        </tr>
+        <tr>
+          <td class="indent">Agency Pass-Through</td>
+          <td>$99,951,317</td><td>—</td><td>$72,668,044</td><td>—</td><td>$27,283,273</td>
+        </tr>
+        <tr class="subtotal">
+          <td>TOTAL EXPENDITURES</td>
+          <td>$331,827,166</td><td>—</td><td>$202,065,893</td><td>$81,447,324</td><td>$48,313,985</td>
+        </tr>
+        <tr class="grand-total">
+          <td>NET (Revenues less Expenditures — YTD Actuals)</td>
+          <td>—</td><td>—</td><td style="color:#F1BA55;font-weight:700;">−$190,356,690</td><td>—</td><td>—</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:11px;color:var(--mgray);margin-top:-18px;margin-bottom:24px;">
+    <em>Note: Revenue YTD actuals shown only for Operating Revenue Fund earned revenue. State appropriations and carry forward are funding authority, not cash receipts; they are not directly comparable to expenditure actuals. Net line reflects ORF earned revenue vs. total expenditures YTD.</em>
+  </p>
+
+  <!-- Charts -->
+  <div class="chart-grid">
+    <div class="chart-card">
+      <h3>Revenue Sources — Funding Authority by Type</h3>
+      <div class="chart-sub">Appropriations + carry forward by fund (FY26)</div>
+      <canvas id="overviewRevBar" height="260"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>Expenditure YTD — Category Mix</h3>
+      <div class="chart-sub">Share of $202.1M expended by category</div>
+      <canvas id="overviewExpDoughnut" height="260"></canvas>
+    </div>
+  </div>
+  <div class="chart-grid">
+    <div class="chart-card">
+      <h3>Expenditure Budget vs. YTD vs. Encumbered</h3>
+      <div class="chart-sub">Horizontal stacked utilization by category</div>
+      <canvas id="overviewExpStack" height="220"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>ORF Earned Revenue vs. Expenditures (FY23–FY27)</h3>
+      <div class="chart-sub">Operating Revenue Fund structural trend (ex. EPA)</div>
+      <canvas id="overviewORFLine" height="220"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<!-- ═══════════════════ TAB 2: REVENUE ═══════════════════ -->
+<div id="tab-revenue" class="tab-panel">
+
+  <div class="section-heading">
+    <h2>Sources of Revenue</h2>
+    <div class="accent-bar"></div>
+    <div class="badge">All Funds</div>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi-card gold">
+      <div class="kpi-label">GF Appropriations</div>
+      <div class="kpi-value">$168.0M</div>
+      <div class="kpi-sub">State general fund, FY26</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">GF Carry Forward</div>
+      <div class="kpi-value">$31.3M</div>
+      <div class="kpi-sub">Prior-year unspent authority</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">EIA Appropriation</div>
+      <div class="kpi-value">$22.0M</div>
+      <div class="kpi-sub">Fund 49730000, no carry fwd</div>
+    </div>
+    <div class="kpi-card cream">
+      <div class="kpi-label">Education Lottery</div>
+      <div class="kpi-value">$54.1M</div>
+      <div class="kpi-sub">$8.8M approp + $45.2M carry fwd</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">ORF Begin Cash (ex. EPA)</div>
+      <div class="kpi-value">$4.91M</div>
+      <div class="kpi-sub">Carried into FY26</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">ORF Earned Revenue YTD</div>
+      <div class="kpi-value">$4.81M</div>
+      <div class="kpi-sub">Permits, gas, warranties, etc.</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">EPA Rebate YTD</div>
+      <div class="kpi-value">$6.90M</div>
+      <div class="kpi-sub">Tracked separately</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Other Funds</div>
+      <div class="kpi-value">$0.06M</div>
+      <div class="kpi-sub">Capital reserve carry fwd + NR 2023</div>
+    </div>
+  </div>
+
+  <!-- GF + EIA + Special Items table -->
+  <div class="table-wrapper">
+    <div class="table-title"><span class="dot"></span>State-Appropriated Revenue — General Fund, EIA &amp; Special Items</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Program / Line Item</th>
+          <th>Fund</th>
+          <th>FY26 Appropriations</th>
+          <th>Carry Forward</th>
+          <th>Total Available</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="section-header"><td colspan="5">GENERAL FUND — Payroll &amp; Operating</td></tr>
+        <tr><td class="indent">Payroll &amp; Fringe</td><td>10010000</td><td>$14,812,872</td><td>—</td><td>$14,812,872</td></tr>
+        <tr><td class="indent">Operating</td><td>10010000</td><td>$38,410,935</td><td>$13,226,458</td><td>$51,637,393</td></tr>
+        <tr class="section-header"><td colspan="5">GENERAL FUND — Special Items &amp; Pass-Through</td></tr>
+        <tr><td class="indent">Bus Shops (Pass-Through)</td><td>10010000</td><td>$99,950,077</td><td>—</td><td>$99,950,077</td></tr>
+        <tr><td class="indent">EAA Transportation</td><td>10010000</td><td>$3,153,136</td><td>$7,907,207</td><td>$11,060,343</td></tr>
+        <tr><td class="indent">EEDA Transportation</td><td>10010000</td><td>$608,657</td><td>$1,946,998</td><td>$2,555,655</td></tr>
+        <tr><td class="indent">Bus Purchases</td><td>10010000</td><td>$8,015,506</td><td>$3,263,195</td><td>$11,278,701</td></tr>
+        <tr><td class="indent">Bus Leases</td><td>10010000</td><td>$3,000,000</td><td>$5,002,741</td><td>$8,002,741</td></tr>
+        <tr><td class="indent">School Buses (Non-Recurring 2023)</td><td>10050023</td><td>—</td><td>$56,645</td><td>$56,645</td></tr>
+        <tr class="subtotal"><td>General Fund Subtotal</td><td></td><td>$167,950,183</td><td>$31,402,244</td><td>$199,352,427</td></tr>
+        <tr class="section-header"><td colspan="5">EDUCATION IMPROVEMENT ACT</td></tr>
+        <tr><td class="indent">Transportation Operating</td><td>49730000</td><td>$22,032,195</td><td>—</td><td>$22,032,195</td></tr>
+        <tr class="section-header"><td colspan="5">EDUCATION LOTTERY FUND</td></tr>
+        <tr><td class="indent">School Bus Purchases</td><td>43B10000</td><td>$8,841,213</td><td>$45,213,925</td><td>$54,055,138</td></tr>
+        <tr class="section-header"><td colspan="5">OTHER FUNDS</td></tr>
+        <tr><td class="indent">Capital Reserve — School Buses</td><td>36340000</td><td>—</td><td>$42</td><td>$42</td></tr>
+        <tr class="grand-total">
+          <td>TOTAL STATE-APPROPRIATED REVENUES</td><td></td>
+          <td>$198,823,591</td><td>$76,616,211</td><td>$275,439,802</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ORF earned revenue -->
+  <div class="table-wrapper">
+    <div class="table-title"><span class="dot"></span>Operating Revenue Fund — Earned Revenue Detail (ex. EPA)</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Revenue Source</th>
+          <th>FY 2023</th>
+          <th>FY 2024</th>
+          <th>FY 2025</th>
+          <th>FY26 YTD</th>
+          <th>FY26 Projected</th>
+          <th>FY27 Projected</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>School Bus Use Permit</td><td>$3,498,842</td><td>$3,313,466</td><td>$2,971,589</td><td>$2,220,380</td><td>$2,405,412</td><td>$2,605,863</td></tr>
+        <tr><td>Bus Permit – Hazardous Transportation</td><td>$61,928</td><td>$223,303</td><td>—</td><td>$583,853</td><td>$632,508</td><td>$2,000,000</td></tr>
+        <tr><td>School Bus Use Permit Route</td><td>$736,793</td><td>$316,262</td><td>$307,754</td><td>$474,304</td><td>$513,829</td><td>$556,648</td></tr>
+        <tr><td>Sale of Gasoline</td><td>$825,406</td><td>$761,515</td><td>$696,270</td><td>$623,857</td><td>$675,845</td><td>$732,166</td></tr>
+        <tr><td>Warranty Payments</td><td>$239,446</td><td>$129,225</td><td>$307,503</td><td>$174,548</td><td>$189,093</td><td>$204,851</td></tr>
+        <tr><td>Vandalism Recoveries</td><td>$203,935</td><td>$171,408</td><td>$229,971</td><td>$231,842</td><td>$251,162</td><td>$272,092</td></tr>
+        <tr><td>Insurance Claims</td><td>$270,471</td><td>$177,202</td><td>$276,798</td><td>$191,356</td><td>$207,303</td><td>$224,578</td></tr>
+        <tr><td>Sale of Recycling Material</td><td>$4,402</td><td>$154,158</td><td>$166,838</td><td>$173,094</td><td>$187,518</td><td>$203,145</td></tr>
+        <tr><td>Bus Deadhead Miles – Driver Return</td><td>—</td><td>—</td><td>—</td><td>$27,651</td><td>$29,955</td><td>$32,451</td></tr>
+        <tr><td>Other Operating Grants (Restricted)</td><td>—</td><td>—</td><td>—</td><td>$101,224</td><td>$109,659</td><td>$118,797</td></tr>
+        <tr><td>Sale of Recycle Oil</td><td>$12,835</td><td>$13,091</td><td>$10,786</td><td>$2,258</td><td>$2,446</td><td>$2,650</td></tr>
+        <tr><td>Rent – State Owned Property</td><td>$3,000</td><td>$3,000</td><td>$3,000</td><td>$3,000</td><td>$3,250</td><td>$3,521</td></tr>
+        <tr><td>Misc. Revenue &amp; Other</td><td>$2,444</td><td>$2,707</td><td>$2,217</td><td>$5,837</td><td>$2,141</td><td>$2,155</td></tr>
+        <tr class="grand-total"><td>TOTAL ORF EARNED REVENUE</td><td>$5,859,502</td><td>$5,265,938</td><td>$4,972,724</td><td>$4,809,203</td><td>$5,209,970</td><td>$6,958,917</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- EPA table -->
+  <div class="table-wrapper">
+    <div class="table-title"><span class="dot"></span>EPA Rebate Program Revenue (Fund 30350000 — Separate Track)</div>
+    <table>
+      <thead>
+        <tr><th>Item</th><th>FY 2023</th><th>FY 2024</th><th>FY 2025</th><th>FY26 YTD</th><th>FY26 Projected</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>EPA Rebate</td><td>—</td><td>$65,662,560</td><td>$40,000</td><td>$6,900,000</td><td>$6,900,000</td></tr>
+        <tr><td>Dept of Environmental Svcs Bus Purchase</td><td>—</td><td>—</td><td>$140,000</td><td>—</td><td>—</td></tr>
+        <tr class="grand-total"><td>TOTAL EPA REVENUE</td><td>—</td><td>$65,662,560</td><td>$180,000</td><td>$6,900,000</td><td>$6,900,000</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="chart-grid wide-left">
+    <div class="chart-card">
+      <h3>ORF Earned Revenue — Source Trend (FY23–FY26 YTD)</h3>
+      <div class="chart-sub">Year-over-year comparison of major earned revenue streams</div>
+      <canvas id="revTrendBar" height="280"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>FY26 Earned Revenue Mix</h3>
+      <div class="chart-sub">Share by source (YTD actuals)</div>
+      <canvas id="revPie" height="280"></canvas>
+    </div>
+  </div>
+
+  <div class="chart-grid">
+    <div class="chart-card">
+      <h3>State Revenue — Funding Authority by Fund</h3>
+      <div class="chart-sub">Appropriations vs. carry forward by fund type</div>
+      <canvas id="stateRevBar" height="220"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>ORF Revenue Trajectory (FY23–FY27 Projected)</h3>
+      <div class="chart-sub">Earned revenue trend excluding EPA</div>
+      <canvas id="revLine" height="220"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<!-- ═══════════════════ TAB 3: EXPENDITURES ═══════════════════ -->
+<div id="tab-expenditure" class="tab-panel">
+
+  <div class="section-heading">
+    <h2>Expenditure Analysis</h2>
+    <div class="accent-bar"></div>
+    <div class="badge">All Shops · All Categories</div>
+  </div>
+
+  <!-- Fund filter -->
+  <div class="placeholder-banner">
+    <div class="ph-icon">🗂️</div>
+    <div class="ph-text">
+      <strong>Fund-Level Expenditure Breakdown — Placeholder:</strong> Fund-level detail is currently available only for the Operating Revenue Fund (Fund 30350000). Expenditure data for General Fund (10010000), EIA (49730000), and Education Lottery (43B10000) by fund is not yet available in this extract. The view below reflects all expenditures aggregated. When fund-level data becomes available, filters will activate below.
+    </div>
+  </div>
+
+  <div class="fund-toggle" id="fundToggle">
+    <button class="fund-btn all active" onclick="filterFund('all',this)">All Funds</button>
+    <button class="fund-btn" onclick="filterFund('gf',this)" title="Data not yet available" disabled style="opacity:.45;cursor:not-allowed;">General Fund (10010000) — Pending</button>
+    <button class="fund-btn" onclick="filterFund('eia',this)" title="Data not yet available" disabled style="opacity:.45;cursor:not-allowed;">EIA (49730000) — Pending</button>
+    <button class="fund-btn" onclick="filterFund('lottery',this)" title="Data not yet available" disabled style="opacity:.45;cursor:not-allowed;">Lottery (43B10000) — Pending</button>
+    <button class="fund-btn" onclick="filterFund('orf',this)">ORF (30350000)</button>
+  </div>
+
+  <div class="kpi-grid" id="expKpiGrid">
+    <div class="kpi-card gold">
+      <div class="kpi-label">Total Expended YTD</div>
+      <div class="kpi-value">$202.1M</div>
+      <div class="kpi-sub">All funds, all categories</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Personnel (PS + Fringe)</div>
+      <div class="kpi-value">$31.1M</div>
+      <div class="kpi-sub">15.4% of total YTD spend</div>
+      <div class="prog-bar"><div class="prog-bar-fill" style="width:95%"></div></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Operating Costs</div>
+      <div class="kpi-value">$64.4M</div>
+      <div class="kpi-sub">31.9% of total YTD spend</div>
+      <div class="prog-bar"><div class="prog-bar-fill" style="width:57%"></div></div>
+    </div>
+    <div class="kpi-card cream">
+      <div class="kpi-label">Agency Pass-Through</div>
+      <div class="kpi-value">$72.7M</div>
+      <div class="kpi-sub">36.0% of total YTD spend</div>
+      <div class="prog-bar"><div class="prog-bar-fill gold" style="width:72.7%"></div></div>
+    </div>
+  </div>
+
+  <!-- ORF detail view (shown when ORF filter active) -->
+  <div id="expAllView">
+    <div class="table-wrapper">
+      <div class="table-title"><span class="dot"></span>Expenditures by Category — All Transportation Shops (All Funds)</div>
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Budget</th><th>YTD Actuals</th><th>Encumbered</th><th>Remaining</th><th>% Utilized</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Personal Services</td><td>$21,700,800</td><td>$20,620,830</td><td>—</td><td>$1,079,970</td><td><span class="pct-badge">95.0%</span></td></tr>
+          <tr><td>Fringe Benefits</td><td>$10,998,995</td><td>$10,488,603</td><td>—</td><td>$510,392</td><td><span class="pct-badge">95.4%</span></td></tr>
+          <tr><td>Operating</td><td>$112,163,252</td><td>$64,367,240</td><td>$45,034,662</td><td>$2,761,350</td><td><span class="pct-badge">57.4%</span></td></tr>
+          <tr><td>Special Programs</td><td>$87,012,802</td><td>$33,921,176</td><td>$36,412,662</td><td>$16,679,000</td><td><span class="pct-badge">39.0%</span></td></tr>
+          <tr><td>Agency Pass-Through</td><td>$99,951,317</td><td>$72,668,044</td><td>—</td><td>$27,283,273</td><td><span class="pct-badge">72.7%</span></td></tr>
+          <tr class="grand-total">
+            <td>TOTAL</td><td>$331,827,166</td><td>$202,065,893</td><td>$81,447,324</td><td>$48,313,985</td>
+            <td><span class="pct-badge dark">60.9%</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ORF-only view (hidden by default) -->
+  <div id="expORFView" style="display:none;">
+    <div class="table-wrapper">
+      <div class="table-title"><span class="dot"></span>Expenditures — Operating Revenue Fund (Fund 30350000) Only</div>
+      <table>
+        <thead>
+          <tr><th>Category</th><th>FY 2023</th><th>FY 2024</th><th>FY 2025</th><th>FY26 YTD</th><th>FY26 Projected</th><th>FY27 Projected</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Salaries</td><td>$3,754,206</td><td>$3,864,577</td><td>$3,888,347</td><td>$3,968,909</td><td>$4,299,651</td><td>$4,751,114</td></tr>
+          <tr><td>Fringe Benefits</td><td>$1,637,067</td><td>$1,831,121</td><td>$1,862,196</td><td>$1,902,441</td><td>$2,060,978</td><td>$2,232,726</td></tr>
+          <tr><td>Contractual Services</td><td>$32,318</td><td>$26,198</td><td>$209,722</td><td>$14,762</td><td>$15,992</td><td>$17,325</td></tr>
+          <tr><td>Supplies &amp; Materials</td><td>$215,807</td><td>$11,080</td><td>$49,965</td><td>$10,379</td><td>$11,244</td><td>$12,181</td></tr>
+          <tr><td>Travel ⚠️</td><td>$41,465</td><td>$38,492</td><td>$54,581</td><td>$125,457</td><td>$135,912</td><td>$75,000</td></tr>
+          <tr><td>Fixed Charges</td><td>—</td><td>$600</td><td>—</td><td>$140</td><td>$140</td><td>$140</td></tr>
+          <tr><td>Other (Land, Equipment, Utilities, etc.)</td><td>$1,230</td><td>$1,969</td><td>$188,107</td><td>$1,924</td><td>—</td><td>—</td></tr>
+          <tr class="grand-total"><td>TOTAL ORF EXPENDITURES</td><td>$5,683,092</td><td>$5,776,133</td><td>$6,252,917</td><td>$6,023,012</td><td>$6,523,917</td><td>$7,088,487</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="chart-grid wide-left">
+    <div class="chart-card">
+      <h3>Budget vs. YTD vs. Encumbered by Category</h3>
+      <div class="chart-sub">Horizontal stacked — where money is committed</div>
+      <canvas id="expHBar" height="240"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>YTD Expenditure Mix</h3>
+      <div class="chart-sub">Share of $202.1M by category</div>
+      <canvas id="expDoughnut" height="240"></canvas>
+    </div>
+  </div>
+
+  <div class="chart-grid">
+    <div class="chart-card">
+      <h3>ORF Expenditure Trend (FY23–FY27)</h3>
+      <div class="chart-sub">Salary growth driving structural deficit</div>
+      <canvas id="expORFLine" height="220"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>ORF Expenditure Composition by Year</h3>
+      <div class="chart-sub">Stacked — salaries dominate</div>
+      <canvas id="expORFStack" height="220"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<!-- ═══════════════════ TAB 4: ORF DETAIL ═══════════════════ -->
+<div id="tab-orf" class="tab-panel">
+
+  <div class="section-heading">
+    <h2>Operating Revenue Fund — Cash Flow Detail</h2>
+    <div class="accent-bar"></div>
+    <div class="badge">Fund 30350000</div>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi-card gold"><div class="kpi-label">FY26 Beginning Cash</div><div class="kpi-value">$4.91M</div><div class="kpi-sub">Carried in from FY25 (ex. EPA)</div></div>
+    <div class="kpi-card"><div class="kpi-label">YTD Earned Revenue</div><div class="kpi-value">$4.81M</div><div class="kpi-sub">Through 5/31/26</div></div>
+    <div class="kpi-card"><div class="kpi-label">YTD Expenditures</div><div class="kpi-value">$6.02M</div><div class="kpi-sub">Actuals through 5/31/26</div></div>
+    <div class="kpi-card cream"><div class="kpi-label">Net (Rev − Exp) YTD</div><div class="kpi-value" style="color:var(--red);">−$1.21M</div><div class="kpi-sub">Structural deficit continues</div></div>
+    <div class="kpi-card"><div class="kpi-label">Projected Ending Cash</div><div class="kpi-value">$3.60M</div><div class="kpi-sub">FY26 close projection</div></div>
+    <div class="kpi-card"><div class="kpi-label">EPA Fund Balance</div><div class="kpi-value">$11.04M</div><div class="kpi-sub">Separate EPA track ending cash</div></div>
+    <div class="kpi-card"><div class="kpi-label">Travel Variance ⚠️</div><div class="kpi-value">+$71K</div><div class="kpi-sub">YTD vs. prior-year avg; flagged in source</div></div>
+    <div class="kpi-card"><div class="kpi-label">Transportation FTE</div><div class="kpi-value">77</div><div class="kpi-sub">75 FTE + 2 temp (ORF only)</div></div>
+  </div>
+
+  <div class="table-wrapper">
+    <div class="table-title"><span class="dot"></span>ORF Cash Flow — FY23 through FY27 Projected (Excl. EPA)</div>
+    <table>
+      <thead>
+        <tr><th>Line Item</th><th>FY 2023</th><th>FY 2024</th><th>FY 2025</th><th>FY26 YTD</th><th>FY26 Projected</th><th>FY27 Projected</th></tr>
+      </thead>
+      <tbody>
+        <tr class="section-header"><td colspan="7">POSITION</td></tr>
+        <tr><td class="indent">Beginning Cash</td><td>$5,422,520</td><td>$6,401,595</td><td>$6,031,676</td><td>$4,913,943</td><td>$4,913,943</td><td>$3,599,996</td></tr>
+        <tr class="section-header"><td colspan="7">REVENUE</td></tr>
+        <tr><td class="indent">Total Earned Revenue</td><td>$5,859,502</td><td>$5,265,938</td><td>$4,972,724</td><td>$4,809,203</td><td>$5,209,970</td><td>$6,958,917</td></tr>
+        <tr class="section-header"><td colspan="7">EXPENDITURES</td></tr>
+        <tr><td class="indent">Salaries</td><td>$3,754,206</td><td>$3,864,577</td><td>$3,888,347</td><td>$3,968,909</td><td>$4,299,651</td><td>$4,751,114</td></tr>
+        <tr><td class="indent">Fringe Benefits</td><td>$1,637,067</td><td>$1,831,121</td><td>$1,862,196</td><td>$1,902,441</td><td>$2,060,978</td><td>$2,232,726</td></tr>
+        <tr><td class="indent">All Other Operating</td><td>$291,820</td><td>$80,434</td><td>$502,375</td><td>$151,663</td><td>$163,288</td><td>$104,647</td></tr>
+        <tr class="subtotal"><td>Total Expenditures</td><td>$5,683,092</td><td>$5,776,133</td><td>$6,252,917</td><td>$6,023,012</td><td>$6,523,917</td><td>$7,088,487</td></tr>
+        <tr class="section-header"><td colspan="7">NET &amp; CLOSING</td></tr>
+        <tr><td class="indent">Revenue less Expenditures</td>
+          <td style="color:var(--green);font-weight:700">$176,409</td>
+          <td style="color:var(--red);font-weight:700">−$510,195</td>
+          <td style="color:var(--red);font-weight:700">−$1,280,193</td>
+          <td style="color:var(--red);font-weight:700">−$1,213,809</td>
+          <td style="color:var(--red);font-weight:700">−$1,313,947</td>
+          <td style="color:var(--red);font-weight:700">−$129,569</td>
+        </tr>
+        <tr class="grand-total"><td>Ending Cash Balance</td><td>$6,401,595</td><td>$6,031,676</td><td>$4,913,943</td><td>$3,700,134</td><td>$3,599,996</td><td>$3,470,426</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="chart-grid">
+    <div class="chart-card">
+      <h3>Revenue vs. Expenditure Gap (FY23–FY27)</h3>
+      <div class="chart-sub">Structural deficit widening, then narrowing in FY27</div>
+      <canvas id="gapLine" height="240"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>Cash Balance Drawdown</h3>
+      <div class="chart-sub">Beginning cash eroded by annual deficits</div>
+      <canvas id="cashDown" height="240"></canvas>
+    </div>
+  </div>
+
+  <div class="section-heading" style="margin-top:8px;">
+    <h2>EPA Rebate Program</h2>
+    <div class="accent-bar"></div>
+    <div class="badge">Separate Track</div>
+  </div>
+  <div class="table-wrapper">
+    <div class="table-title"><span class="dot"></span>EPA Rebate Cash Flow Summary</div>
+    <table>
+      <thead><tr><th>Line Item</th><th>FY 2023</th><th>FY 2024</th><th>FY 2025</th><th>FY26 YTD</th><th>FY26 Projected</th></tr></thead>
+      <tbody>
+        <tr><td>Beginning Cash</td><td>$5,422,520</td><td>$1,759,936</td><td>$54,594,057</td><td>$4,642,243</td><td>$4,642,243</td></tr>
+        <tr><td>EPA Rebate Revenue</td><td>—</td><td>$65,662,560</td><td>$40,000</td><td>$6,900,000</td><td>$6,900,000</td></tr>
+        <tr><td>Bus Purchases &amp; Equipment</td><td>$41,465</td><td>$12,527,297</td><td>$48,535,705</td><td>—</td><td>—</td></tr>
+        <tr><td>Other Expenditures</td><td>$5,639,398</td><td>$301,143</td><td>$1,596,109</td><td>$492,783</td><td>$657,045</td></tr>
+        <tr class="grand-total"><td>Ending Cash Balance</td><td>—</td><td>$54,594,057</td><td>$4,642,243</td><td>$11,038,433</td><td>$10,874,172</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ═══════════════════ TAB 5: BY BUS SHOP ═══════════════════ -->
+<div id="tab-shops" class="tab-panel">
+
+  <div class="section-heading">
+    <h2>Expenditures by Bus Shop</h2>
+    <div class="accent-bar"></div>
+    <div class="badge">52 Locations</div>
+  </div>
+
+  <div class="shop-controls">
+    <label for="shopSelect">Select Shop:</label>
+    <select id="shopSelect" class="shop-select" onchange="renderShop()">
+      <option value="">— Choose a bus shop —</option>
+    </select>
+  </div>
+
+  <div id="shopContent" style="display:none;">
+    <div class="shop-summary-bar">
+      <div class="shop-stat gold">
+        <div class="shop-stat-label">Budget</div>
+        <div class="shop-stat-val" id="ssBudget">—</div>
+      </div>
+      <div class="shop-stat">
+        <div class="shop-stat-label">YTD Actuals</div>
+        <div class="shop-stat-val" id="ssYTD">—</div>
+        <div class="shop-stat-pct" id="ssYTDpct"></div>
+      </div>
+      <div class="shop-stat">
+        <div class="shop-stat-label">Encumbered</div>
+        <div class="shop-stat-val" id="ssEnc">—</div>
+      </div>
+      <div class="shop-stat">
+        <div class="shop-stat-label">Remaining</div>
+        <div class="shop-stat-val" id="ssRem">—</div>
+        <div class="shop-stat-pct" id="ssRemPct"></div>
+      </div>
+    </div>
+
+    <div class="chart-grid">
+      <div class="chart-card">
+        <h3 id="shopBarTitle">Budget vs. Actuals vs. Encumbered</h3>
+        <div class="chart-sub">By expenditure category</div>
+        <canvas id="shopCatBar" height="240"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>YTD Spend Mix</h3>
+        <div class="chart-sub">Category composition</div>
+        <canvas id="shopCatDoughnut" height="240"></canvas>
+      </div>
+    </div>
+
+    <div class="table-wrapper">
+      <div class="table-title"><span class="dot"></span><span id="shopTableTitle">Shop Detail</span></div>
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Budget</th><th>YTD Actuals</th><th>Encumbered</th><th>Remaining</th><th>% Utilized</th></tr>
+        </thead>
+        <tbody id="shopTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="shopPlaceholder" style="padding:40px 0;text-align:center;color:var(--mgray);">
+    <div style="font-size:36px;margin-bottom:12px;">🔍</div>
+    <div style="font-size:15px;font-weight:600;color:var(--dark);margin-bottom:6px;">Select a bus shop from the dropdown above</div>
+    <div style="font-size:12px;">52 locations available — YTD actuals, budget, and category breakdown</div>
+  </div>
+
+  <!-- All shops ranked table -->
+  <div style="margin-top:32px;">
+    <div class="section-heading">
+      <h2>All Shops — Ranked by YTD Actuals</h2>
+      <div class="accent-bar"></div>
+    </div>
+    <div class="table-wrapper">
+      <div class="table-title"><span class="dot"></span>All 52 Transportation Shop Locations — Summary</div>
+      <table>
+        <thead>
+          <tr><th>#</th><th>Shop Name</th><th>Budget</th><th>YTD Actuals</th><th>Encumbered</th><th>Remaining</th><th>% Utilized</th></tr>
+        </thead>
+        <tbody id="allShopsBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+</main>
+
+<footer>
+  <div><strong>SCDE Transportation Office</strong> &nbsp;·&nbsp; FY 2025–26 Budget Dashboard</div>
+  <div>Sources: Expenditure_Data · Revenue_GF_EIA · Revenue_SpecialItems · Revenue_Expenditure_ORF</div>
+  <div>As of May 31, 2026</div>
+</footer>
+
+<script>
+// ── PALETTE ──
+const C={dark:'#2F3D4C',gold:'#F1BA55',steel:'#43718B',cream:'#FCEFD8',slblue:'#A2B3C6',mgray:'#7F7F7F',lgray:'#D8D8D8',green:'#27AE60',red:'#C0392B'};
+const FONT="'Source Sans 3',sans-serif";
+Chart.defaults.font.family=FONT; Chart.defaults.color=C.dark;
+
+function fmt(v,d=0){if(v===null||v===undefined||isNaN(v))return'—';const a=Math.abs(v);let s;if(a>=1e6)s='$'+(v/1e6).toFixed(d===0?1:d)+'M';else if(a>=1000)s='$'+(v/1e3).toFixed(0)+'K';else s='$'+v.toFixed(0);return s;}
+function fmtFull(v){if(v===null||v===undefined)return'—';const neg=v<0;const a=Math.abs(v);const s='$'+a.toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:0});return neg?'('+s+')':s;}
+function pct(a,b){if(!b)return'';return(a/b*100).toFixed(1)+'%';}
+
+const tip={backgroundColor:C.dark,titleColor:C.gold,bodyColor:'#fff',padding:10,cornerRadius:6,callbacks:{label:ctx=>' '+fmt(ctx.raw,1)}};
+const grid={grid:{color:'#E8EDF2'},ticks:{font:{family:FONT,size:11}}};
+
+// ── TABS ──
+function showTab(name,btn){
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+name).classList.add('active');
+  if(btn)btn.classList.add('active');
+}
+
+// ── FUND FILTER ──
+function filterFund(fund,btn){
+  document.querySelectorAll('.fund-btn').forEach(b=>{b.classList.remove('active','all');});
+  btn.classList.add('active');
+  if(fund==='all')btn.classList.add('all');
+  document.getElementById('expAllView').style.display=(fund==='orf')?'none':'block';
+  document.getElementById('expORFView').style.display=(fund==='orf')?'block':'none';
+}
+
+// ── CHART HELPERS ──
+const charts={};
+function makeChart(id,type,data,opts){
+  if(charts[id]){charts[id].destroy();}
+  const ctx=document.getElementById(id);
+  if(!ctx)return;
+  charts[id]=new Chart(ctx,{type,data,options:{responsive:true,plugins:{legend:{labels:{font:{family:FONT},boxWidth:12}},tooltip:tip},...opts}});
+}
+
+// ══ OVERVIEW CHARTS ══
+makeChart('overviewRevBar','bar',{
+  labels:['GF Payroll','GF Operating','GF Pass-Through/Special','EIA','Ed Lottery','ORF Earned Rev'],
+  datasets:[
+    {label:'Appropriations',data:[14812872,38410935,167950183-14812872-38410935,22032195,8841213,4809203],backgroundColor:C.steel,borderRadius:3},
+    {label:'Carry Forward / Begin Cash',data:[0,13226458,31402244-13226458,0,45213925,4913943],backgroundColor:C.gold,borderRadius:3},
+  ]
+},{scales:{x:{stacked:true,...grid},y:{stacked:true,...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+makeChart('overviewExpDoughnut','doughnut',{
+  labels:['Personal Services','Fringe Benefits','Operating','Special Programs','Agency Pass-Through'],
+  datasets:[{data:[20620830,10488603,64367240,33921176,72668044],backgroundColor:[C.steel,C.gold,'#5a9ab5','#8ab4c8',C.slblue],borderWidth:2,borderColor:'#fff',hoverOffset:6}]
+},{cutout:'62%',plugins:{legend:{position:'bottom',labels:{font:{family:FONT,size:11},boxWidth:12,padding:10}},tooltip:tip}});
+
+makeChart('overviewExpStack','bar',{
+  labels:['Personal Services','Fringe Benefits','Operating','Special Programs','Agency Pass-Through'],
+  datasets:[
+    {label:'YTD Actuals',data:[20620830,10488603,64367240,33921176,72668044],backgroundColor:C.steel,borderRadius:2},
+    {label:'Encumbered',data:[0,0,45034662,36412662,0],backgroundColor:C.gold,borderRadius:2},
+    {label:'Remaining',data:[1079970,510392,2761350,16679000,27283273],backgroundColor:C.slblue,borderRadius:2},
+  ]
+},{indexAxis:'y',scales:{x:{stacked:true,...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}},y:{stacked:true,...grid}}});
+
+makeChart('overviewORFLine','line',{
+  labels:['FY23','FY24','FY25','FY26 YTD','FY26 Proj','FY27 Proj'],
+  datasets:[
+    {label:'Revenue',data:[5859502,5265938,4972724,4809203,5209970,6958917],borderColor:C.steel,fill:false,tension:.35,pointRadius:5},
+    {label:'Expenditures',data:[5683092,5776133,6252917,6023012,6523917,7088487],borderColor:C.dark,fill:false,tension:.35,pointRadius:5},
+  ]
+},{scales:{x:grid,y:{...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+// ══ REVENUE CHARTS ══
+makeChart('revTrendBar','bar',{
+  labels:['FY23','FY24','FY25','FY26 YTD'],
+  datasets:[
+    {label:'Bus Permits (all)',data:[3498842+61928+736793,3313466+223303+316262,2971589+307754,2220380+583853+474304],backgroundColor:C.steel,borderRadius:3},
+    {label:'Sale of Gasoline',data:[825406,761515,696270,623857],backgroundColor:C.gold,borderRadius:3},
+    {label:'Warranty/Insurance/Vandalism',data:[239446+270471+203935,129225+177202+171408,307503+276798+229971,174548+191356+231842],backgroundColor:'#8ab4c8',borderRadius:3},
+    {label:'Recycling & Other',data:[4402+12835+3000+2307,154158+13091+3000+2602,166838+10786+3000+2164,173094+2258+3000+1836+27651+101224],backgroundColor:C.slblue,borderRadius:3},
+  ]
+},{scales:{x:{stacked:true,...grid},y:{stacked:true,...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+makeChart('revPie','pie',{
+  labels:['Bus Permits','Hazardous Permit','Permit Route','Sale of Gasoline','Vandalism','Insurance','Warranty','Recycling','Other'],
+  datasets:[{data:[2220380,583853,474304,623857,231842,191356,174548,173094,135769],
+    backgroundColor:[C.steel,C.gold,'#5a9ab5','#8ab4c8','#c4d6e2','#2f5c74','#f8d98a','#b0bec5','#e0e8ef'],
+    borderWidth:2,borderColor:'#fff',hoverOffset:5}]
+},{plugins:{legend:{position:'bottom',labels:{font:{family:FONT,size:10},boxWidth:12,padding:6}},tooltip:tip}});
+
+makeChart('stateRevBar','bar',{
+  labels:['GF Payroll','GF Operating','GF Bus Shops','GF EAA','GF EEDA','GF Bus Purch','GF Bus Lease','EIA','Ed Lottery'],
+  datasets:[
+    {label:'Appropriations',data:[14812872,38410935,99950077,3153136,608657,8015506,3000000,22032195,8841213],backgroundColor:C.steel,borderRadius:3},
+    {label:'Carry Forward',data:[0,13226458,0,7907207,1946998,3263195,5002741,0,45213925],backgroundColor:C.gold,borderRadius:3},
+  ]
+},{scales:{x:{stacked:true,...grid,ticks:{...grid.ticks,maxRotation:40,font:{size:10}}},y:{stacked:true,...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+makeChart('revLine','line',{
+  labels:['FY23','FY24','FY25','FY26 YTD','FY26 Proj','FY27 Proj'],
+  datasets:[{label:'ORF Earned Revenue',data:[5859502,5265938,4972724,4809203,5209970,6958917],
+    borderColor:C.steel,backgroundColor:C.steel+'22',tension:.35,fill:true,pointRadius:5,pointBackgroundColor:C.steel}]
+},{scales:{x:grid,y:{...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+// ══ EXPENDITURE CHARTS ══
+makeChart('expHBar','bar',{
+  labels:['Personal Services','Fringe Benefits','Operating','Special Programs','Agency Pass-Through'],
+  datasets:[
+    {label:'YTD Actuals',data:[20620830,10488603,64367240,33921176,72668044],backgroundColor:C.steel,borderRadius:2},
+    {label:'Encumbered',data:[0,0,45034662,36412662,0],backgroundColor:C.gold,borderRadius:2},
+    {label:'Remaining',data:[1079970,510392,2761350,16679000,27283273],backgroundColor:C.slblue,borderRadius:2},
+  ]
+},{indexAxis:'y',scales:{x:{stacked:true,...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}},y:{stacked:true,...grid}}});
+
+makeChart('expDoughnut','doughnut',{
+  labels:['Personal Services','Fringe Benefits','Operating','Special Programs','Agency Pass-Through'],
+  datasets:[{data:[20620830,10488603,64367240,33921176,72668044],
+    backgroundColor:[C.steel,C.gold,'#5a9ab5','#8ab4c8',C.slblue],borderWidth:2,borderColor:'#fff',hoverOffset:6}]
+},{cutout:'62%',plugins:{legend:{position:'bottom',labels:{font:{family:FONT,size:11},boxWidth:12,padding:10}},tooltip:tip}});
+
+makeChart('expORFLine','line',{
+  labels:['FY23','FY24','FY25','FY26 YTD','FY26 Proj','FY27 Proj'],
+  datasets:[
+    {label:'Total',data:[5683092,5776133,6252917,6023012,6523917,7088487],borderColor:C.dark,fill:false,tension:.35,pointRadius:5},
+    {label:'Salaries',data:[3754206,3864577,3888347,3968909,4299651,4751114],borderColor:C.steel,fill:false,tension:.35,pointRadius:4,borderDash:[4,3]},
+    {label:'Fringe',data:[1637067,1831121,1862196,1902441,2060978,2232726],borderColor:C.gold,fill:false,tension:.35,pointRadius:4,borderDash:[4,3]},
+  ]
+},{scales:{x:grid,y:{...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+makeChart('expORFStack','bar',{
+  labels:['FY23','FY24','FY25','FY26 YTD','FY26 Proj','FY27 Proj'],
+  datasets:[
+    {label:'Salaries',data:[3754206,3864577,3888347,3968909,4299651,4751114],backgroundColor:C.dark,borderRadius:2},
+    {label:'Fringe',data:[1637067,1831121,1862196,1902441,2060978,2232726],backgroundColor:C.steel,borderRadius:2},
+    {label:'Other Ops',data:[291820,80434,502375,151663,163288,104647],backgroundColor:C.gold,borderRadius:2},
+  ]
+},{scales:{x:{stacked:true,...grid},y:{stacked:true,...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+// ══ ORF CHARTS ══
+makeChart('gapLine','line',{
+  labels:['FY23','FY24','FY25','FY26 YTD','FY26 Proj','FY27 Proj'],
+  datasets:[
+    {label:'Revenue',data:[5859502,5265938,4972724,4809203,5209970,6958917],borderColor:C.steel,fill:false,tension:.35,pointRadius:5},
+    {label:'Expenditures',data:[5683092,5776133,6252917,6023012,6523917,7088487],borderColor:C.dark,fill:false,tension:.35,pointRadius:5},
+    {label:'Net',data:[176409,-510195,-1280193,-1213809,-1313947,-129569],borderColor:C.gold,fill:true,backgroundColor:C.gold+'25',tension:.35,pointRadius:5,borderDash:[5,3]},
+  ]
+},{scales:{x:grid,y:{...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+makeChart('cashDown','bar',{
+  labels:['FY23','FY24','FY25','FY26 Proj','FY27 Proj'],
+  datasets:[{label:'Ending Cash',data:[6401595,6031676,4913943,3599996,3470426],
+    backgroundColor:[C.steel,C.steel,'#8ab4c8',C.gold,'#f8d98a'],borderRadius:4}]
+},{scales:{x:grid,y:{...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+// ══════════════════════════════════════════════
+// BUS SHOP DATA
+// ══════════════════════════════════════════════
+const SHOPS = [{"name":"Abbeville Bus Shop - H630BUS002","budget":794338.6,"ytd":746520.0,"enc":2510.4,"rem":45308.2,"categories":{"Personal Services":{"budget":365124.0,"ytd":350153.02,"enc":0,"rem":14970.98},"Fringe Benefits":{"budget":177648.6,"ytd":171076.62,"enc":0,"rem":6571.98},"Operating":{"budget":251566.0,"ytd":225290.36,"enc":2510.4,"rem":23765.24}}},{"name":"Aiken Bus Shop - H630BUS003","budget":1572873.12,"ytd":1516252.24,"enc":43545.76,"rem":13075.12,"categories":{"Personal Services":{"budget":510767.0,"ytd":493676.59,"enc":0,"rem":17090.41},"Fringe Benefits":{"budget":269739.12,"ytd":261255.35,"enc":0,"rem":8483.77},"Operating":{"budget":792367.0,"ytd":761320.3,"enc":43545.76,"rem":-12499.06}}},{"name":"Anderson Bus Shop - H630BUS004","budget":1623067.18,"ytd":1572369.44,"enc":23342.05,"rem":27355.69,"categories":{"Personal Services":{"budget":682236.0,"ytd":652958.98,"enc":0,"rem":29277.02},"Fringe Benefits":{"budget":381265.18,"ytd":365220.69,"enc":0,"rem":16044.49},"Operating":{"budget":559566.0,"ytd":554189.77,"enc":23342.05,"rem":-17965.82}}},{"name":"Beaufort Bus Shop - H630BUS005","budget":1445614.46,"ytd":1363487.2,"enc":63102.76,"rem":19024.5,"categories":{"Personal Services":{"budget":413854.0,"ytd":391451.08,"enc":0,"rem":22402.92},"Fringe Benefits":{"budget":216995.46,"ytd":204253.97,"enc":0,"rem":12741.49},"Operating":{"budget":814765.0,"ytd":767782.15,"enc":63102.76,"rem":-16119.91}}},{"name":"Berkeley Bus Shop - H630BUS006","budget":1431697.71,"ytd":1397847.31,"enc":44500.58,"rem":-10650.18,"categories":{"Personal Services":{"budget":450655.0,"ytd":434320.17,"enc":0,"rem":16334.83},"Fringe Benefits":{"budget":204641.71,"ytd":197539.08,"enc":0,"rem":7102.63},"Operating":{"budget":776401.0,"ytd":765988.06,"enc":44500.58,"rem":-34087.64}}},{"name":"Blackville Bus Shop - H630BUS007","budget":7500.0,"ytd":4035.6,"enc":30.66,"rem":3433.74,"categories":{"Operating":{"budget":7500.0,"ytd":4035.6,"enc":30.66,"rem":3433.74}}},{"name":"Brunson Bus Shop - H630BUS008","budget":888607.61,"ytd":913264.25,"enc":20009.9,"rem":-44666.54,"categories":{"Personal Services":{"budget":358253.0,"ytd":344203.96,"enc":0,"rem":14049.03},"Fringe Benefits":{"budget":199328.61,"ytd":191590.35,"enc":0,"rem":7738.25},"Operating":{"budget":331026.0,"ytd":377469.94,"enc":20009.9,"rem":-66453.84}}},{"name":"Calhoun Bus Shop - H630BUS009","budget":740843.69,"ytd":711367.72,"enc":13348.23,"rem":16127.74,"categories":{"Personal Services":{"budget":264171.0,"ytd":252242.04,"enc":0,"rem":11928.96},"Fringe Benefits":{"budget":123794.69,"ytd":117689.28,"enc":0,"rem":6105.41},"Operating":{"budget":352878.0,"ytd":341436.4,"enc":13348.23,"rem":-1906.62}}},{"name":"Central Shop Rebuild - H630BUS010","budget":11615.0,"ytd":9773.63,"enc":0,"rem":1841.37,"categories":{"Operating":{"budget":11615.0,"ytd":9773.63,"enc":0,"rem":1841.37}}},{"name":"Charleston Bus Shop - H630BUS011","budget":1340051.01,"ytd":1279701.71,"enc":138204.44,"rem":-77855.13,"categories":{"Personal Services":{"budget":495206.0,"ytd":394769.09,"enc":0,"rem":100436.91},"Fringe Benefits":{"budget":176869.01,"ytd":169497.54,"enc":0,"rem":7371.46},"Operating":{"budget":667976.0,"ytd":715435.08,"enc":138204.44,"rem":-185663.52}}},{"name":"Cherokee Bus Shop - H630BUS012","budget":1109351.92,"ytd":1019879.82,"enc":30121.77,"rem":59350.33,"categories":{"Personal Services":{"budget":408632.0,"ytd":385146.5,"enc":0,"rem":23485.49},"Fringe Benefits":{"budget":217880.92,"ytd":201788.76,"enc":0,"rem":16092.16},"Operating":{"budget":482839.0,"ytd":432944.56,"enc":30121.77,"rem":19772.67}}},{"name":"Chester Bus Shop - H630BUS013","budget":1419850.21,"ytd":1376686.91,"enc":19452.9,"rem":23710.4,"categories":{"Personal Services":{"budget":524853.0,"ytd":489568.89,"enc":0,"rem":35284.11},"Fringe Benefits":{"budget":227038.21,"ytd":213660.65,"enc":0,"rem":13377.56},"Operating":{"budget":667959.0,"ytd":673457.37,"enc":19452.9,"rem":-24951.27}}},{"name":"Chesterfield Bus Shop - H630BUS014","budget":745891.59,"ytd":743969.7,"enc":24939.39,"rem":-23017.5,"categories":{"Personal Services":{"budget":324285.0,"ytd":310979.12,"enc":0,"rem":13305.88},"Fringe Benefits":{"budget":167789.59,"ytd":160841.12,"enc":0,"rem":6948.46},"Operating":{"budget":253817.0,"ytd":272149.46,"enc":24939.39,"rem":-43271.85}}},{"name":"Clarendon Bus Shop - H630BUS015","budget":14300.0,"ytd":10667.45,"enc":1059.3,"rem":2573.25,"categories":{"Operating":{"budget":14300.0,"ytd":10667.45,"enc":1059.3,"rem":2573.25}}},{"name":"Colleton Body Prog - H630BUS016","budget":94222.23,"ytd":73322.87,"enc":0,"rem":20899.36,"categories":{"Personal Services":{"budget":46032.0,"ytd":44286.43,"enc":0,"rem":1745.56},"Fringe Benefits":{"budget":30190.23,"ytd":29036.44,"enc":0,"rem":1153.79},"Operating":{"budget":18000.0,"ytd":0.0,"enc":0,"rem":18000.0}}},{"name":"Colleton Bus Shop - H630BUS017","budget":1242909.89,"ytd":1204905.56,"enc":15976.68,"rem":22027.64,"categories":{"Personal Services":{"budget":506195.0,"ytd":488077.25,"enc":0,"rem":18117.75},"Fringe Benefits":{"budget":274013.89,"ytd":264107.82,"enc":0,"rem":9906.06},"Operating":{"budget":462701.0,"ytd":452720.49,"enc":15976.68,"rem":-5996.17}}},{"name":"Converse Bus Shop - H630BUS018","budget":1478866.53,"ytd":1404614.01,"enc":39556.92,"rem":34695.6,"categories":{"Personal Services":{"budget":563664.0,"ytd":537108.98,"enc":0,"rem":26555.02},"Fringe Benefits":{"budget":283027.53,"ytd":269203.38,"enc":0,"rem":13824.15},"Operating":{"budget":632175.0,"ytd":598301.65,"enc":39556.92,"rem":-5683.56}}},{"name":"Darlington Bus Shop - H630BUS019","budget":1026635.82,"ytd":977721.06,"enc":4615.68,"rem":44299.08,"categories":{"Personal Services":{"budget":373951.0,"ytd":357368.71,"enc":0,"rem":16582.29},"Fringe Benefits":{"budget":199589.82,"ytd":190179.63,"enc":0,"rem":9410.18},"Operating":{"budget":453095.0,"ytd":430172.72,"enc":4615.68,"rem":18306.6}}},{"name":"Dorchester Bus Shop - H630BUS020","budget":1041324.65,"ytd":992053.06,"enc":23470.55,"rem":25801.03,"categories":{"Personal Services":{"budget":443342.0,"ytd":421913.74,"enc":0,"rem":21428.25},"Fringe Benefits":{"budget":215644.65,"ytd":206237.69,"enc":0,"rem":9406.95},"Operating":{"budget":382338.0,"ytd":363901.63,"enc":23470.55,"rem":-5034.18}}},{"name":"EAA Transportation - H630BUS049","budget":11060342.58,"ytd":8022444.0,"enc":0,"rem":3037898.58,"categories":{"Special Programs":{"budget":11060342.58,"ytd":8022444.0,"enc":0,"rem":3037898.58}}},{"name":"EEDA Transportation - H630BUS048","budget":2555654.66,"ytd":0.0,"enc":0,"rem":2555654.66,"categories":{"Special Programs":{"budget":2555654.66,"ytd":0.0,"enc":0,"rem":2555654.66}}},{"name":"Fairfield Bus Shop - H630BUS021","budget":1008973.76,"ytd":962085.56,"enc":18753.52,"rem":28134.68,"categories":{"Personal Services":{"budget":353187.0,"ytd":336040.39,"enc":0,"rem":17146.61},"Fringe Benefits":{"budget":175959.76,"ytd":164143.45,"enc":0,"rem":11816.31},"Operating":{"budget":479827.0,"ytd":461901.72,"enc":18753.52,"rem":-828.24}}},{"name":"Florence Bus Shop - H630BUS022","budget":1653898.73,"ytd":1585959.3,"enc":15620.74,"rem":52318.69,"categories":{"Personal Services":{"budget":612457.0,"ytd":594815.23,"enc":0,"rem":17641.77},"Fringe Benefits":{"budget":358231.73,"ytd":344385.45,"enc":0,"rem":13846.28},"Operating":{"budget":683210.0,"ytd":646758.62,"enc":15620.74,"rem":20830.64}}},{"name":"Georgetown Bus Shop - H630BUS023","budget":924837.11,"ytd":907459.24,"enc":13459.35,"rem":3918.52,"categories":{"Personal Services":{"budget":406511.0,"ytd":388536.93,"enc":0,"rem":17974.07},"Fringe Benefits":{"budget":211455.11,"ytd":201545.15,"enc":0,"rem":9909.96},"Operating":{"budget":306871.0,"ytd":317377.16,"enc":13459.35,"rem":-23965.51}}},{"name":"Greenville Bus Shop - H630BUS024","budget":2152669.39,"ytd":2031068.4,"enc":77821.03,"rem":43779.96,"categories":{"Personal Services":{"budget":692096.0,"ytd":659269.01,"enc":0,"rem":32826.99},"Fringe Benefits":{"budget":308135.39,"ytd":293958.73,"enc":0,"rem":14176.66},"Operating":{"budget":1152438.0,"ytd":1077840.66,"enc":77821.03,"rem":-3223.69}}},{"name":"Greenwood Bus Shop - H630BUS025","budget":822661.72,"ytd":783840.85,"enc":5331.95,"rem":33488.92,"categories":{"Personal Services":{"budget":318238.0,"ytd":304122.84,"enc":0,"rem":14115.16},"Fringe Benefits":{"budget":178758.72,"ytd":171773.76,"enc":0,"rem":6984.95},"Operating":{"budget":325665.0,"ytd":307944.25,"enc":5331.95,"rem":12388.8}}},{"name":"Horry Bus Shop - H630BUS026","budget":1952224.85,"ytd":1873963.8,"enc":71149.86,"rem":7111.19,"categories":{"Personal Services":{"budget":725526.0,"ytd":688738.17,"enc":0,"rem":36787.83},"Fringe Benefits":{"budget":381415.85,"ytd":365497.54,"enc":0,"rem":15918.31},"Operating":{"budget":845283.0,"ytd":819728.09,"enc":71149.86,"rem":-45594.95}}},{"name":"Johnston Bus Shop - H630BUS027","budget":1495653.19,"ytd":1434134.15,"enc":13273.33,"rem":48245.71,"categories":{"Personal Services":{"budget":613605.0,"ytd":591611.07,"enc":0,"rem":21993.93},"Fringe Benefits":{"budget":309352.19,"ytd":299348.57,"enc":0,"rem":10003.62},"Operating":{"budget":572696.0,"ytd":543174.51,"enc":13273.33,"rem":16248.16}}},{"name":"Kershaw Bus Shop - H630BUS028","budget":945670.36,"ytd":898278.49,"enc":8520.82,"rem":38871.05,"categories":{"Personal Services":{"budget":400722.0,"ytd":389200.55,"enc":0,"rem":11521.45},"Fringe Benefits":{"budget":198272.36,"ytd":189423.7,"enc":0,"rem":8848.65},"Operating":{"budget":346676.0,"ytd":319654.24,"enc":8520.82,"rem":18500.94}}},{"name":"Lancaster Bus Shop - H630BUS029","budget":1118188.98,"ytd":1073784.68,"enc":1548.57,"rem":42855.73,"categories":{"Personal Services":{"budget":464668.0,"ytd":445969.4,"enc":0,"rem":18698.6},"Fringe Benefits":{"budget":256859.98,"ytd":246842.36,"enc":0,"rem":10017.62},"Operating":{"budget":396661.0,"ytd":380972.92,"enc":1548.57,"rem":14139.51}}},{"name":"Latta Bus Shop - H630BUS030","budget":989162.98,"ytd":978140.65,"enc":15331.09,"rem":-4308.76,"categories":{"Personal Services":{"budget":453942.0,"ytd":435773.3,"enc":0,"rem":18168.69},"Fringe Benefits":{"budget":270494.98,"ytd":260092.95,"enc":0,"rem":10402.03},"Operating":{"budget":264726.0,"ytd":282274.4,"enc":15331.09,"rem":-32879.49}}},{"name":"Laurens Bus Shop - H630BUS031","budget":760531.26,"ytd":738814.96,"enc":20286.99,"rem":1429.3,"categories":{"Personal Services":{"budget":296435.0,"ytd":283441.52,"enc":0,"rem":12993.47},"Fringe Benefits":{"budget":168279.26,"ytd":161758.84,"enc":0,"rem":6520.42},"Operating":{"budget":295817.0,"ytd":293614.6,"enc":20286.99,"rem":-18084.59}}},{"name":"Lee Bus Shop - H630BUS032","budget":223118.42,"ytd":213662.68,"enc":6822.25,"rem":2633.48,"categories":{"Personal Services":{"budget":97058.0,"ytd":92679.37,"enc":0,"rem":4378.62},"Fringe Benefits":{"budget":58709.42,"ytd":56255.56,"enc":0,"rem":2453.85},"Operating":{"budget":67351.0,"ytd":64727.75,"enc":6822.25,"rem":-4199.0}}},{"name":"Lexington Bus Shop - H630BUS033","budget":2722378.17,"ytd":2585347.38,"enc":43529.26,"rem":93501.53,"categories":{"Personal Services":{"budget":926589.0,"ytd":885429.53,"enc":0,"rem":41159.47},"Fringe Benefits":{"budget":418838.17,"ytd":399584.24,"enc":0,"rem":19253.93},"Operating":{"budget":1376951.0,"ytd":1300333.61,"enc":43529.26,"rem":33088.13}}},{"name":"Lower Richland Bus Shop - H630BUS034","budget":1076432.03,"ytd":1026550.54,"enc":18637.12,"rem":31244.36,"categories":{"Personal Services":{"budget":395588.0,"ytd":376285.07,"enc":0,"rem":19302.93},"Fringe Benefits":{"budget":194451.03,"ytd":186368.52,"enc":0,"rem":8082.51},"Operating":{"budget":486393.0,"ytd":463896.95,"enc":18637.12,"rem":3858.92}}},{"name":"Maintenance Of School - H630JGB001","budget":2996203.0,"ytd":2996203.0,"enc":0,"rem":0,"categories":{"Agency Pass-Through":{"budget":2996203.0,"ytd":2996203.0,"enc":0,"rem":0}}},{"name":"Marlboro Bus Shop - H630BUS035","budget":606553.05,"ytd":600273.19,"enc":6758.36,"rem":-478.49,"categories":{"Personal Services":{"budget":254952.0,"ytd":243673.71,"enc":0,"rem":11278.29},"Fringe Benefits":{"budget":145354.05,"ytd":140933.39,"enc":0,"rem":4420.66},"Operating":{"budget":206247.0,"ytd":215666.09,"enc":6758.36,"rem":-16177.45}}},{"name":"Newberry Bus Shop - H630BUS036","budget":1095094.72,"ytd":1078374.62,"enc":3537.53,"rem":13182.57,"categories":{"Personal Services":{"budget":388602.0,"ytd":372248.0,"enc":0,"rem":16354.0},"Fringe Benefits":{"budget":223233.72,"ytd":214490.34,"enc":0,"rem":8743.37},"Operating":{"budget":483259.0,"ytd":491636.28,"enc":3537.53,"rem":-11914.81}}},{"name":"Oconee Bus Shop - H630BUS037","budget":975518.67,"ytd":943162.25,"enc":27465.33,"rem":4891.09,"categories":{"Personal Services":{"budget":347770.0,"ytd":325043.35,"enc":0,"rem":22726.65},"Fringe Benefits":{"budget":211006.67,"ytd":198166.73,"enc":0,"rem":12839.94},"Operating":{"budget":416742.0,"ytd":419952.17,"enc":27465.33,"rem":-30675.5}}},{"name":"Orangeburg Bus Shop - H630BUS038","budget":1180313.3,"ytd":1150344.43,"enc":33608.73,"rem":-3639.86,"categories":{"Personal Services":{"budget":492819.0,"ytd":464752.51,"enc":0,"rem":28066.49},"Fringe Benefits":{"budget":241790.3,"ytd":228574.0,"enc":0,"rem":13216.29},"Operating":{"budget":445704.0,"ytd":457017.92,"enc":33608.73,"rem":-44922.65}}},{"name":"Pickens Bus Shop - H630BUS039","budget":1162522.37,"ytd":1137634.93,"enc":12669.99,"rem":12217.45,"categories":{"Personal Services":{"budget":460813.0,"ytd":441084.03,"enc":0,"rem":19728.97},"Fringe Benefits":{"budget":235792.37,"ytd":226447.15,"enc":0,"rem":9345.22},"Operating":{"budget":465917.0,"ytd":470103.75,"enc":12669.99,"rem":-16856.74}}},{"name":"Richland Bus Shop - H630BUS040","budget":2141519.43,"ytd":2189649.81,"enc":61569.92,"rem":-109700.3,"categories":{"Personal Services":{"budget":656254.0,"ytd":627178.65,"enc":0,"rem":29075.34},"Fringe Benefits":{"budget":316825.43,"ytd":303901.52,"enc":0,"rem":12923.91},"Operating":{"budget":1168440.0,"ytd":1258569.64,"enc":61569.92,"rem":-151699.56}}},{"name":"Schl Bus Maintenance - H630BUS001","budget":258916953.73,"ytd":136941495.7,"enc":80154028.12,"rem":41821429.91,"categories":{"Personal Services":{"budget":49437.0,"ytd":47364.79,"enc":0,"rem":2072.21},"Fringe Benefits":{"budget":24012.23,"ytd":23063.94,"enc":0,"rem":948.28},"Operating":{"budget":88491585.46,"ytd":41300493.47,"enc":43741365.68,"rem":3449726.31},"Agency Pass-Through":{"budget":96955114.0,"ytd":69671841.19,"enc":0,"rem":27283272.81},"Special Programs":{"budget":73396805.04,"ytd":25898732.31,"enc":36412662.44,"rem":11085410.29}}},{"name":"Socastee Bus Shop - H630BUS041","budget":1286788.45,"ytd":1222932.51,"enc":88404.59,"rem":-24548.65,"categories":{"Personal Services":{"budget":503469.0,"ytd":471411.84,"enc":0,"rem":32057.16},"Fringe Benefits":{"budget":238972.45,"ytd":221600.45,"enc":0,"rem":17372.0},"Operating":{"budget":544347.0,"ytd":529920.22,"enc":88404.59,"rem":-73977.81}}},{"name":"Spartanburg Bus Shop - H630BUS042","budget":1376933.24,"ytd":1299065.19,"enc":16391.25,"rem":61476.8,"categories":{"Personal Services":{"budget":487306.0,"ytd":452622.16,"enc":0,"rem":34683.84},"Fringe Benefits":{"budget":242512.24,"ytd":226751.5,"enc":0,"rem":15760.74},"Operating":{"budget":647115.0,"ytd":619691.53,"enc":16391.25,"rem":11032.22}}},{"name":"Summerville Bus Shop - H630BUS043","budget":2255494.8,"ytd":2125656.66,"enc":51759.13,"rem":78079.0,"categories":{"Personal Services":{"budget":694884.0,"ytd":642694.76,"enc":0,"rem":52189.23},"Fringe Benefits":{"budget":324342.8,"ytd":303022.79,"enc":0,"rem":21320.01},"Operating":{"budget":1236268.0,"ytd":1179939.11,"enc":51759.13,"rem":4569.75}}},{"name":"Sumter Bus Shop - H630BUS044","budget":1429390.16,"ytd":1375947.78,"enc":47422.63,"rem":6019.75,"categories":{"Personal Services":{"budget":585170.0,"ytd":560296.65,"enc":0,"rem":24873.35},"Fringe Benefits":{"budget":304582.16,"ytd":292627.36,"enc":0,"rem":11954.8},"Operating":{"budget":539638.0,"ytd":523023.77,"enc":47422.63,"rem":-30808.4}}},{"name":"Taylors Bus Shop - H630BUS045","budget":1736022.43,"ytd":1649235.9,"enc":47095.83,"rem":39690.7,"categories":{"Personal Services":{"budget":593184.0,"ytd":567157.88,"enc":0,"rem":26026.12},"Fringe Benefits":{"budget":288328.43,"ytd":272137.39,"enc":0,"rem":16191.04},"Operating":{"budget":854510.0,"ytd":809940.63,"enc":47095.83,"rem":-2526.46}}},{"name":"Transportation - H630BU0010","budget":2461066.25,"ytd":2361981.51,"enc":0,"rem":99084.74,"categories":{"Personal Services":{"budget":1668385.0,"ytd":1602536.04,"enc":0,"rem":65848.95},"Fringe Benefits":{"budget":792681.25,"ytd":759445.47,"enc":0,"rem":33235.78}}},{"name":"Williamsburg Bus Shop - H630BUS046","budget":980391.41,"ytd":933529.38,"enc":16666.68,"rem":30195.35,"categories":{"Personal Services":{"budget":417857.0,"ytd":402460.59,"enc":0,"rem":15396.41},"Fringe Benefits":{"budget":232556.41,"ytd":216077.04,"enc":0,"rem":16479.37},"Operating":{"budget":329978.0,"ytd":314991.75,"enc":16666.68,"rem":-1680.42}}},{"name":"York Bus Shop - H630BUS047","budget":1734442.45,"ytd":1626432.15,"enc":42072.04,"rem":65938.26,"categories":{"Personal Services":{"budget":612056.0,"ytd":580168.36,"enc":0,"rem":31887.64},"Fringe Benefits":{"budget":322333.45,"ytd":307206.63,"enc":0,"rem":15126.82},"Operating":{"budget":800053.0,"ytd":739057.16,"enc":42072.04,"rem":18923.8}}}];
+
+// Populate dropdown
+const sel=document.getElementById('shopSelect');
+const sorted=[...SHOPS].sort((a,b)=>a.name.localeCompare(b.name));
+sorted.forEach((s,i)=>{
+  const o=document.createElement('option');
+  o.value=i; o.textContent=s.name;
+  sel.appendChild(o);
+});
+
+// Populate all-shops ranked table
+const allShopsBody=document.getElementById('allShopsBody');
+const ranked=[...SHOPS].sort((a,b)=>b.ytd-a.ytd);
+ranked.forEach((s,i)=>{
+  const utilPct=s.budget>0?(s.ytd/s.budget*100):0;
+  const over=utilPct>100||s.rem<0;
+  const tr=document.createElement('tr');
+  tr.innerHTML=`<td style="color:var(--mgray);font-size:11px;">${i+1}</td>
+    <td style="font-weight:600;font-size:12px;">${s.name}</td>
+    <td>${fmtFull(s.budget)}</td>
+    <td>${fmtFull(s.ytd)}</td>
+    <td>${s.enc>0?fmtFull(s.enc):'—'}</td>
+    <td style="${s.rem<0?'color:var(--red);font-weight:700;':''}">${fmtFull(s.rem)}</td>
+    <td><span class="pct-badge${over?' warn':''}">${utilPct.toFixed(1)}%</span></td>`;
+  allShopsBody.appendChild(tr);
+});
+
+// Render selected shop
+function renderShop(){
+  const idx=parseInt(sel.value);
+  if(isNaN(idx)){document.getElementById('shopContent').style.display='none';document.getElementById('shopPlaceholder').style.display='block';return;}
+  const s=sorted[idx];
+  document.getElementById('shopContent').style.display='block';
+  document.getElementById('shopPlaceholder').style.display='none';
+  document.getElementById('shopBarTitle').textContent=s.name;
+  document.getElementById('shopTableTitle').textContent=s.name+' — Expenditure Detail';
+
+  const utilPct=s.budget>0?(s.ytd/s.budget*100):0;
+  const over=utilPct>100||s.rem<0;
+  document.getElementById('ssBudget').textContent=fmtFull(s.budget);
+  document.getElementById('ssYTD').textContent=fmtFull(s.ytd);
+  document.getElementById('ssYTDpct').textContent=utilPct.toFixed(1)+'% of budget';
+  document.getElementById('ssYTDpct').style.color=over?'var(--red)':'var(--green)';
+  document.getElementById('ssEnc').textContent=s.enc>0?fmtFull(s.enc):'—';
+  document.getElementById('ssRem').textContent=fmtFull(s.rem);
+  document.getElementById('ssRem').style.color=s.rem<0?'var(--red)':'var(--dark)';
+  document.getElementById('ssRemPct').textContent=s.budget>0?(s.rem/s.budget*100).toFixed(1)+'% remaining':'';
+  document.getElementById('ssRemPct').style.color=s.rem<0?'var(--red)':'var(--green)';
+
+  const cats=Object.keys(s.categories);
+  const catColors=[C.steel,C.gold,'#5a9ab5','#8ab4c8',C.slblue,'#2f5c74'];
+
+  // Bar chart
+  makeChart('shopCatBar','bar',{
+    labels:cats,
+    datasets:[
+      {label:'YTD Actuals',data:cats.map(c=>s.categories[c].ytd),backgroundColor:C.steel,borderRadius:3},
+      {label:'Encumbered',data:cats.map(c=>s.categories[c].enc||0),backgroundColor:C.gold,borderRadius:3},
+      {label:'Remaining',data:cats.map(c=>Math.max(0,s.categories[c].rem||0)),backgroundColor:C.slblue,borderRadius:3},
+    ]
+  },{scales:{x:{stacked:true,...grid},y:{stacked:true,...grid,ticks:{...grid.ticks,callback:v=>fmt(v)}}}});
+
+  // Doughnut
+  makeChart('shopCatDoughnut','doughnut',{
+    labels:cats,
+    datasets:[{data:cats.map(c=>Math.max(0,s.categories[c].ytd)),backgroundColor:catColors.slice(0,cats.length),borderWidth:2,borderColor:'#fff',hoverOffset:6}]
+  },{cutout:'60%',plugins:{legend:{position:'bottom',labels:{font:{family:FONT,size:11},boxWidth:12,padding:8}},tooltip:tip}});
+
+  // Table
+  const tbody=document.getElementById('shopTableBody');
+  tbody.innerHTML='';
+  cats.forEach(cat=>{
+    const cv=s.categories[cat];
+    const p=cv.budget>0?(cv.ytd/cv.budget*100):0;
+    const ov=p>100||cv.rem<0;
+    const tr=document.createElement('tr');
+    tr.innerHTML=`<td>${cat}</td><td>${fmtFull(cv.budget)}</td><td>${fmtFull(cv.ytd)}</td>
+      <td>${cv.enc>0?fmtFull(cv.enc):'—'}</td>
+      <td style="${cv.rem<0?'color:var(--red);font-weight:700;':''}">${fmtFull(cv.rem)}</td>
+      <td><span class="pct-badge${ov?' warn':''}">${p.toFixed(1)}%</span></td>`;
+    tbody.appendChild(tr);
+  });
+  // Total row
+  const tr=document.createElement('tr');
+  tr.className='grand-total';
+  const totalUtil=s.budget>0?(s.ytd/s.budget*100):0;
+  tr.innerHTML=`<td>TOTAL</td><td>${fmtFull(s.budget)}</td><td>${fmtFull(s.ytd)}</td>
+    <td>${s.enc>0?fmtFull(s.enc):'—'}</td><td>${fmtFull(s.rem)}</td>
+    <td><span class="pct-badge dark">${totalUtil.toFixed(1)}%</span></td>`;
+  tbody.appendChild(tr);
+}
+</script>
+</body>
+</html>
